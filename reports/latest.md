@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-11-27T12:30:31.191471-05:00
+Updated: 2026-11-30T09:31:01.584431-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -8,9 +8,9 @@ Updated: 2026-11-27T12:30:31.191471-05:00
 
 | Rank | Bot | Status | Strategy | Equity | Return | Cash | Peak | Realized P/L | Unrealized P/L | Open positions |
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | BOT_D | ACTIVE | Conservative Confirmation | $9,894.14 | -1.06% | $7,886.46 | $10,051.61 | $-141.92 | $36.07 | AAPL |
+| 1 | BOT_D | ACTIVE | Conservative Confirmation | $9,900.56 | -0.99% | $7,886.46 | $10,051.61 | $-141.92 | $42.49 | AAPL |
 | 2 | BOT_A | ACTIVE | Trend / Breakout | $9,674.23 | -3.26% | $9,674.23 | $10,000.00 | $-325.77 | $0.00 | — |
-| 3 | BOT_C | ACTIVE | News + Momentum | $9,228.86 | -7.71% | $6,898.65 | $10,007.62 | $-801.80 | $30.66 | AAPL |
+| 3 | BOT_C | ACTIVE | News + Momentum | $9,235.14 | -7.65% | $9,235.14 | $10,007.62 | $-764.86 | $0.00 | — |
 | 4 | BOT_B | COOLDOWN | Dip / Mean Reversion | $8,374.65 | -16.25% | $8,374.65 | $10,009.55 | $-1,625.35 | $0.00 | — |
 
 ## Portfolio risk rules
@@ -25,14 +25,14 @@ Updated: 2026-11-27T12:30:31.191471-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $357.89 | $349.22 | $343.52 | 66.1 | 4.22% | $360.81 | 1.34 | +1 |
-| NVDA | $149.23 | $169.28 | $202.27 | 35.3 | 18.77% | $209.97 | -0.92 | -1 |
-| AMD | $418.15 | $481.70 | $545.76 | 46.7 | -1.45% | $593.93 | -1.26 | +0 |
-| MSFT | $491.70 | $515.31 | $519.49 | 31.4 | 1.31% | $559.12 | -1.24 | -1 |
+| AAPL | $359.04 | $349.94 | $343.99 | 59.8 | 2.76% | $360.81 | 1.35 | -2 |
+| NVDA | $147.66 | $166.54 | $200.83 | 37.7 | -10.61% | $209.97 | -0.92 | +1 |
+| AMD | $431.67 | $478.25 | $543.29 | 40.1 | -4.71% | $593.93 | -0.92 | +0 |
+| MSFT | $494.35 | $514.00 | $519.55 | 22.9 | 0.28% | $559.12 | -1.01 | +1 |
 
 ## Actions this run
 
-- No virtual trades this run.
+- BOT_C SELL AAPL @ 358.86 — negative news
 
 ## Notes
 
