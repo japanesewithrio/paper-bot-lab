@@ -513,6 +513,49 @@ def maybe_resume(bot_name: str, bot: dict[str, Any], equity: float, today: str, 
         actions.append(f"{bot_name} RESUMED after cooldown at ${equity:,.2f}")
 
 
+BENCH_START = "2026-10-07"
+
+
+def update_benchmark(state: dict[str, Any], stock: Any, bars_by_symbol: dict[str, pd.DataFrame], prices: dict[str, float]) -> None:
+    """Buy-and-hold comparison: $10,000 split equally over the watchlist, bought at the first close on/after BENCH_START."""
+    bench = state.get("benchmark")
+    if not bench or not bench.get("start_prices"):
+        start_prices: dict[str, float] = {}
+        for symbol, df in bars_by_symbol.items():
+            try:
+                idx = pd.to_datetime(df.index.get_level_values(-1) if isinstance(df.index, pd.MultiIndex) else df.index)
+                sel = df[idx >= pd.Timestamp(BENCH_START, tz="UTC")]
+                if len(sel):
+                    start_prices[symbol] = float(sel["close"].iloc[0])
+            except Exception as exc:  # benchmark must never break trading
+                logging.warning("Benchmark start for %s failed: %s", symbol, exc)
+        if len(start_prices) == len(WATCHLIST):
+            bench = {"start_date": BENCH_START, "start_prices": start_prices, "start_cash": 10000.0}
+            state["benchmark"] = bench
+    if bench and bench.get("start_prices"):
+        per = _f(bench["start_cash"], 10000.0) / len(WATCHLIST)
+        value = sum(per * prices[s] / bench["start_prices"][s] for s in WATCHLIST if s in prices and s in bench["start_prices"])
+        bench["last_equity"] = round(value, 2)
+
+
+def _benchmark_lines(state: dict[str, Any], rows: list) -> list[str]:
+    bench = state.get("benchmark")
+    if not bench or "last_equity" not in bench:
+        return []
+    eq = _f(bench["last_equity"])
+    ret = (eq / _f(bench["start_cash"], 10000.0) - 1) * 100
+    out = [
+        f"**Buy & hold benchmark** (equal split of $10,000 over {', '.join(WATCHLIST)} since {bench['start_date']}): "
+        f"${eq:,.2f} ({ret:+.2f}%)",
+        "",
+    ]
+    for _, name, _, m in rows:
+        diff = m["return_pct"] - ret
+        out.append(f"- {name}: {m['return_pct']:+.2f}% vs benchmark {ret:+.2f}% → {'ahead' if diff > 0 else 'behind'} by {abs(diff):.2f} points")
+    out.append("")
+    return out
+
+
 def write_report(
     state: dict[str, Any],
     prices: dict[str, float],
@@ -552,6 +595,7 @@ def write_report(
 
     lines += [
         "",
+        *_benchmark_lines(state, rows),
         "## Portfolio risk rules",
         "",
         f"- Stop at {HARD_FLOOR_PCT:.0%} of the equity at the last (re)start, or after a {MAX_PEAK_DRAWDOWN_PCT:.0%} drawdown from the peak.",
@@ -729,6 +773,7 @@ def run() -> int:
         bot["last_equity"] = round(m["equity"], 8)
         bot["peak_equity"] = round(max(_f(bot.get("peak_equity")), m["equity"]), 8)
 
+    update_benchmark(state, stock, bars_by_symbol, prices)
     state["last_run"] = now_et.isoformat()
     state["last_prices"] = {k: round(v, 6) for k, v in prices.items()}
     state["last_signals"] = {
