@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8307.79,
+    "last_equity": 8296.4,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.85,
-    "AMD": 459.78,
-    "MSFT": 477.37,
-    "NVDA": 158.505
+    "AAPL": 350.635,
+    "AMD": 459.11,
+    "MSFT": 478.635,
+    "NVDA": 157.255
   },
-  "last_run": "2026-12-01T11:00:32.295744-05:00",
+  "last_run": "2026-12-01T11:30:31.967549-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -111,43 +111,43 @@
         "Apple Launches New (RED) Collection for World AIDS Day"
       ],
       "news_score": 2,
-      "price": 350.85,
+      "price": 350.635,
       "prior20_high": 360.815,
-      "ret5_pct": -0.957,
-      "rsi14": 52.7922,
-      "sma20": 350.2615,
-      "sma50": 344.1076,
-      "zscore20": 0.0986
+      "ret5_pct": -1.0177,
+      "rsi14": 52.4516,
+      "sma20": 350.2465,
+      "sma50": 344.1016,
+      "zscore20": 0.0651
     },
     "AMD": {
       "news_headlines": [
         "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane"
       ],
       "news_score": 0,
-      "price": 459.78,
+      "price": 459.11,
       "prior20_high": 593.93,
-      "ret5_pct": 11.2972,
-      "rsi14": 43.4258,
-      "sma20": 477.7665,
-      "sma50": 540.1244,
-      "zscore20": -0.3519
+      "ret5_pct": 11.135,
+      "rsi14": 43.272,
+      "sma20": 477.71,
+      "sma50": 540.1018,
+      "zscore20": -0.3638
     },
     "MSFT": {
       "news_headlines": [
+        "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
         "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI",
         "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams",
         "TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation",
-        "Densitas Launches radVox® Assist for Dragon Copilot on Microsoft Marketplace",
-        "Microsoft Threat Intelligence Reports on AI-Powered Hacking Framework"
+        "Densitas Launches radVox® Assist for Dragon Copilot on Microsoft Marketplace"
       ],
       "news_score": 3,
-      "price": 477.37,
+      "price": 478.635,
       "prior20_high": 559.12,
-      "ret5_pct": -3.7851,
-      "rsi14": 20.9307,
-      "sma20": 512.1785,
-      "sma50": 518.9257,
-      "zscore20": -1.6358
+      "ret5_pct": -3.5302,
+      "rsi14": 20.6456,
+      "sma20": 512.11425,
+      "sma50": 518.9,
+      "zscore20": -1.5658
     },
     "NVDA": {
       "news_headlines": [
@@ -158,13 +158,13 @@
         "NVIDIA Announces Massive AI Infrastructure Buildout in Israel"
       ],
       "news_score": 2,
-      "price": 158.505,
+      "price": 157.255,
       "prior20_high": 209.09,
-      "ret5_pct": 1.9456,
-      "rsi14": 45.7926,
-      "sma20": 164.55775,
-      "sma50": 199.5329,
-      "zscore20": -0.3233
+      "ret5_pct": 1.1416,
+      "rsi14": 45.2319,
+      "sma20": 164.49725,
+      "sma50": 199.5087,
+      "zscore20": -0.3864
     }
   },
   "schema_version": 2,
