@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8243.36,
+    "last_equity": 8307.79,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.505,
-    "AMD": 447.065,
-    "MSFT": 477.49,
-    "NVDA": 157.25
+    "AAPL": 350.85,
+    "AMD": 459.78,
+    "MSFT": 477.37,
+    "NVDA": 158.505
   },
-  "last_run": "2026-12-01T10:30:31.824131-05:00",
+  "last_run": "2026-12-01T11:00:32.295744-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -111,26 +111,26 @@
         "Apple Launches New (RED) Collection for World AIDS Day"
       ],
       "news_score": 2,
-      "price": 350.505,
+      "price": 350.85,
       "prior20_high": 360.815,
-      "ret5_pct": -1.0544,
-      "rsi14": 51.7615,
-      "sma20": 350.2155,
-      "sma50": 344.0892,
-      "zscore20": 0.0485
+      "ret5_pct": -0.957,
+      "rsi14": 52.7922,
+      "sma20": 350.2615,
+      "sma50": 344.1076,
+      "zscore20": 0.0986
     },
     "AMD": {
       "news_headlines": [
         "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane"
       ],
       "news_score": 0,
-      "price": 447.065,
+      "price": 459.78,
       "prior20_high": 593.93,
-      "ret5_pct": 8.2194,
-      "rsi14": 41.5101,
-      "sma20": 477.084,
-      "sma50": 539.8514,
-      "zscore20": -0.5837
+      "ret5_pct": 11.2972,
+      "rsi14": 43.4258,
+      "sma20": 477.7665,
+      "sma50": 540.1244,
+      "zscore20": -0.3519
     },
     "MSFT": {
       "news_headlines": [
@@ -141,13 +141,13 @@
         "Microsoft Threat Intelligence Reports on AI-Powered Hacking Framework"
       ],
       "news_score": 3,
-      "price": 477.49,
+      "price": 477.37,
       "prior20_high": 559.12,
-      "ret5_pct": -3.761,
-      "rsi14": 20.6917,
-      "sma20": 512.12475,
-      "sma50": 518.9042,
-      "zscore20": -1.6212
+      "ret5_pct": -3.7851,
+      "rsi14": 20.9307,
+      "sma20": 512.1785,
+      "sma50": 518.9257,
+      "zscore20": -1.6358
     },
     "NVDA": {
       "news_headlines": [
@@ -158,13 +158,13 @@
         "NVIDIA Announces Massive AI Infrastructure Buildout in Israel"
       ],
       "news_score": 2,
-      "price": 157.25,
+      "price": 158.505,
       "prior20_high": 209.09,
-      "ret5_pct": 1.1384,
-      "rsi14": 45.0392,
-      "sma20": 164.47675,
-      "sma50": 199.5005,
-      "zscore20": -0.3854
+      "ret5_pct": 1.9456,
+      "rsi14": 45.7926,
+      "sma20": 164.55775,
+      "sma50": 199.5329,
+      "zscore20": -0.3233
     }
   },
   "schema_version": 2,
