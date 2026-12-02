@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8220.14,
+    "last_equity": 8226.16,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.745,
-    "AMD": 455.16,
-    "MSFT": 475.595,
-    "NVDA": 152.75
+    "AAPL": 351.245,
+    "AMD": 465.045,
+    "MSFT": 472.83,
+    "NVDA": 150.575
   },
-  "last_run": "2026-12-02T09:31:01.216524-05:00",
+  "last_run": "2026-12-02T10:00:32.702958-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Partners with Global News Publishers for Siri AI"
       ],
       "news_score": 3,
-      "price": 350.745,
+      "price": 351.245,
       "prior20_high": 360.815,
-      "ret5_pct": -1.3598,
-      "rsi14": 42.9163,
-      "sma20": 351.18825,
-      "sma50": 344.3153,
-      "zscore20": -0.1058
+      "ret5_pct": -1.2191,
+      "rsi14": 43.7564,
+      "sma20": 351.2265,
+      "sma50": 344.3306,
+      "zscore20": 0.0044
     },
     "AMD": {
       "news_headlines": [
@@ -128,30 +128,30 @@
         "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane"
       ],
       "news_score": 2,
-      "price": 455.16,
+      "price": 465.045,
       "prior20_high": 593.93,
-      "ret5_pct": 12.1747,
-      "rsi14": 37.6484,
-      "sma20": 476.56325,
-      "sma50": 536.8452,
-      "zscore20": -0.4177
+      "ret5_pct": 14.6109,
+      "rsi14": 38.4959,
+      "sma20": 476.9655,
+      "sma50": 537.0061,
+      "zscore20": -0.2332
     },
     "MSFT": {
       "news_headlines": [
+        "AU10TIX Expands Microsoft Entra Integration",
         "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
         "Microsoft to Issue SLA Credits Following November Outlook Outage",
         "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
-        "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI",
-        "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams"
+        "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI"
       ],
       "news_score": 3,
-      "price": 475.595,
+      "price": 472.83,
       "prior20_high": 559.12,
-      "ret5_pct": -2.9378,
-      "rsi14": 23.4078,
-      "sma20": 509.7275,
-      "sma50": 518.4021,
-      "zscore20": -1.4922
+      "ret5_pct": -3.5021,
+      "rsi14": 22.3928,
+      "sma20": 509.577,
+      "sma50": 518.3419,
+      "zscore20": -1.5904
     },
     "NVDA": {
       "news_headlines": [
@@ -162,13 +162,13 @@
         "NVIDIA Announces New Infrastructure and Software for AI Agents"
       ],
       "news_score": 1,
-      "price": 152.75,
+      "price": 150.575,
       "prior20_high": 206.79,
-      "ret5_pct": 2.2971,
-      "rsi14": 40.8996,
-      "sma20": 161.7725,
-      "sma50": 197.9731,
-      "zscore20": -0.5567
+      "ret5_pct": 0.8405,
+      "rsi14": 40.1616,
+      "sma20": 161.667,
+      "sma50": 197.9309,
+      "zscore20": -0.6817
     }
   },
   "schema_version": 2,
