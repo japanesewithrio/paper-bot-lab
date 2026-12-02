@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8178.63,
+    "last_equity": 8205.36,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.64,
-    "AMD": 457.205,
-    "MSFT": 471.78,
-    "NVDA": 149.84
+    "AAPL": 351.19,
+    "AMD": 458.345,
+    "MSFT": 472.81,
+    "NVDA": 151.11
   },
-  "last_run": "2026-12-02T10:30:32.869923-05:00",
+  "last_run": "2026-12-02T11:00:32.313170-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Partners with Global News Publishers for Siri AI"
       ],
       "news_score": 3,
-      "price": 350.64,
+      "price": 351.19,
       "prior20_high": 360.815,
-      "ret5_pct": -1.3893,
-      "rsi14": 44.3619,
-      "sma20": 351.2505,
-      "sma50": 344.3402,
-      "zscore20": -0.1459
+      "ret5_pct": -1.2346,
+      "rsi14": 44.1328,
+      "sma20": 351.2425,
+      "sma50": 344.337,
+      "zscore20": -0.0125
     },
     "AMD": {
       "news_headlines": [
@@ -128,13 +128,13 @@
         "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane"
       ],
       "news_score": 2,
-      "price": 457.205,
+      "price": 458.345,
       "prior20_high": 593.93,
-      "ret5_pct": 12.6787,
-      "rsi14": 37.395,
-      "sma20": 476.43125,
-      "sma50": 536.7924,
-      "zscore20": -0.3748
+      "ret5_pct": 12.9596,
+      "rsi14": 37.9636,
+      "sma20": 476.725,
+      "sma50": 536.9099,
+      "zscore20": -0.3591
     },
     "MSFT": {
       "news_headlines": [
@@ -145,13 +145,13 @@
         "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI"
       ],
       "news_score": 3,
-      "price": 471.78,
+      "price": 472.81,
       "prior20_high": 559.12,
-      "ret5_pct": -3.7164,
-      "rsi14": 22.1786,
-      "sma20": 509.535,
-      "sma50": 518.3251,
-      "zscore20": -1.6292
+      "ret5_pct": -3.5062,
+      "rsi14": 22.5431,
+      "sma20": 509.606,
+      "sma50": 518.3535,
+      "zscore20": -1.5957
     },
     "NVDA": {
       "news_headlines": [
@@ -162,13 +162,13 @@
         "NVIDIA Announces New Infrastructure and Software for AI Agents"
       ],
       "news_score": 1,
-      "price": 149.84,
+      "price": 151.11,
       "prior20_high": 206.79,
-      "ret5_pct": 0.3482,
-      "rsi14": 39.7773,
-      "sma20": 161.6105,
-      "sma50": 197.9083,
-      "zscore20": -0.7216
+      "ret5_pct": 1.1988,
+      "rsi14": 40.3029,
+      "sma20": 161.6875,
+      "sma50": 197.9391,
+      "zscore20": -0.6506
     }
   },
   "schema_version": 2,
