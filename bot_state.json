@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8296.4,
+    "last_equity": 8220.14,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-01",
+      "risk_date": "2026-12-02",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-01",
+      "risk_date": "2026-12-02",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -764.85651412,
-      "risk_date": "2026-12-01",
+      "risk_date": "2026-12-02",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -77,7 +77,7 @@
     },
     "BOT_D": {
       "cash": 9841.80689465,
-      "day_start_equity": 9887.32603425,
+      "day_start_equity": 9841.80689465,
       "entry_paused_date": null,
       "last_equity": 9841.80689465,
       "last_exit_date": {
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -158.19309677,
-      "risk_date": "2026-12-01",
+      "risk_date": "2026-12-02",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,74 +97,78 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.635,
-    "AMD": 459.11,
-    "MSFT": 478.635,
-    "NVDA": 157.255
+    "AAPL": 350.745,
+    "AMD": 455.16,
+    "MSFT": 475.595,
+    "NVDA": 152.75
   },
-  "last_run": "2026-12-01T11:30:31.967549-05:00",
+  "last_run": "2026-12-02T09:31:01.216524-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+        "Apple Explores Enabling Hardware Purchases Through AI Agents",
+        "Apple Launches (RED) Donation Campaign for World AIDS Day",
         "Apple Updates Legal Complaint Against OpenAI",
-        "Apple Partners with Global News Publishers for Siri AI",
-        "Apple Launches New (RED) Collection for World AIDS Day"
+        "Apple Partners with Global News Publishers for Siri AI"
       ],
-      "news_score": 2,
-      "price": 350.635,
+      "news_score": 3,
+      "price": 350.745,
       "prior20_high": 360.815,
-      "ret5_pct": -1.0177,
-      "rsi14": 52.4516,
-      "sma20": 350.2465,
-      "sma50": 344.1016,
-      "zscore20": 0.0651
+      "ret5_pct": -1.3598,
+      "rsi14": 42.9163,
+      "sma20": 351.18825,
+      "sma50": 344.3153,
+      "zscore20": -0.1058
     },
     "AMD": {
       "news_headlines": [
+        "AMD and HPE Expand AI Infrastructure Collaboration",
+        "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet",
         "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane"
       ],
-      "news_score": 0,
-      "price": 459.11,
+      "news_score": 2,
+      "price": 455.16,
       "prior20_high": 593.93,
-      "ret5_pct": 11.135,
-      "rsi14": 43.272,
-      "sma20": 477.71,
-      "sma50": 540.1018,
-      "zscore20": -0.3638
+      "ret5_pct": 12.1747,
+      "rsi14": 37.6484,
+      "sma20": 476.56325,
+      "sma50": 536.8452,
+      "zscore20": -0.4177
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
+        "Microsoft to Issue SLA Credits Following November Outlook Outage",
         "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central",
         "Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI",
-        "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams",
-        "TierPoint Earns Microsoft Azure Expert Managed Services Provider Designation",
-        "Densitas Launches radVox® Assist for Dragon Copilot on Microsoft Marketplace"
+        "AnywhereNow Launches Tendfor 3.21 for Microsoft Teams"
       ],
       "news_score": 3,
-      "price": 478.635,
+      "price": 475.595,
       "prior20_high": 559.12,
-      "ret5_pct": -3.5302,
-      "rsi14": 20.6456,
-      "sma20": 512.11425,
-      "sma50": 518.9,
-      "zscore20": -1.5658
+      "ret5_pct": -2.9378,
+      "rsi14": 23.4078,
+      "sma20": 509.7275,
+      "sma50": 518.4021,
+      "zscore20": -1.4922
     },
     "NVDA": {
       "news_headlines": [
+        "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
+        "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI",
+        "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
         "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
-        "NVIDIA Announces New Infrastructure and Software for AI Agents",
-        "NVIDIA Launches Space Computing Platform with SpaceX",
-        "NVIDIA Unveils Nemotron 4 Open Model Family",
-        "NVIDIA Announces Massive AI Infrastructure Buildout in Israel"
+        "NVIDIA Announces New Infrastructure and Software for AI Agents"
       ],
-      "news_score": 2,
-      "price": 157.255,
-      "prior20_high": 209.09,
-      "ret5_pct": 1.1416,
-      "rsi14": 45.2319,
-      "sma20": 164.49725,
-      "sma50": 199.5087,
-      "zscore20": -0.3864
+      "news_score": 1,
+      "price": 152.75,
+      "prior20_high": 206.79,
+      "ret5_pct": 2.2971,
+      "rsi14": 40.8996,
+      "sma20": 161.7725,
+      "sma50": 197.9731,
+      "zscore20": -0.5567
     }
   },
   "schema_version": 2,
