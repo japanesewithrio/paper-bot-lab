@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8180.58,
+    "last_equity": 8225.96,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -57,7 +57,7 @@
       "cash": 6926.35760462,
       "day_start_equity": 9235.14347282,
       "entry_paused_date": null,
-      "last_equity": 9234.8134909,
+      "last_equity": 9277.50748248,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-11-20",
@@ -105,12 +105,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 345.955,
-    "AMD": 476.355,
-    "MSFT": 466.205,
-    "NVDA": 148.79
+    "AAPL": 344.59,
+    "AMD": 485.165,
+    "MSFT": 467.14,
+    "NVDA": 150.405
   },
-  "last_run": "2026-12-03T10:30:31.637560-05:00",
+  "last_run": "2026-12-03T11:00:32.300692-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -121,13 +121,13 @@
         "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language"
       ],
       "news_score": 0,
-      "price": 345.955,
+      "price": 344.59,
       "prior20_high": 360.815,
-      "ret5_pct": -3.5181,
-      "rsi14": 39.8787,
-      "sma20": 351.066,
-      "sma50": 344.5201,
-      "zscore20": -1.1846
+      "ret5_pct": -3.8988,
+      "rsi14": 38.3537,
+      "sma20": 350.98075,
+      "sma50": 344.486,
+      "zscore20": -1.4439
     },
     "AMD": {
       "news_headlines": [
@@ -136,13 +136,13 @@
         "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet"
       ],
       "news_score": 3,
-      "price": 476.355,
+      "price": 485.165,
       "prior20_high": 593.93,
-      "ret5_pct": 12.4009,
-      "rsi14": 35.5682,
-      "sma20": 476.046,
-      "sma50": 534.1157,
-      "zscore20": 0.006
+      "ret5_pct": 14.4797,
+      "rsi14": 36.8771,
+      "sma20": 476.43525,
+      "sma50": 534.2714,
+      "zscore20": 0.1706
     },
     "MSFT": {
       "news_headlines": [
@@ -153,13 +153,13 @@
         "Microsoft Evaluates Energy Investments in Mexico for Data Center Operations"
       ],
       "news_score": 1,
-      "price": 466.205,
+      "price": 467.14,
       "prior20_high": 557.605,
-      "ret5_pct": -5.3698,
-      "rsi14": 19.8187,
-      "sma20": 505.31225,
-      "sma50": 517.745,
-      "zscore20": -1.7753
+      "ret5_pct": -5.18,
+      "rsi14": 19.84,
+      "sma20": 505.31725,
+      "sma50": 517.747,
+      "zscore20": -1.7337
     },
     "NVDA": {
       "news_headlines": [
@@ -170,13 +170,13 @@
         "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe"
       ],
       "news_score": -2,
-      "price": 148.79,
+      "price": 150.405,
       "prior20_high": 196.17,
-      "ret5_pct": -1.2019,
-      "rsi14": 42.1419,
-      "sma20": 159.13575,
-      "sma50": 196.4094,
-      "zscore20": -0.747
+      "ret5_pct": -0.1295,
+      "rsi14": 43.0753,
+      "sma20": 159.2565,
+      "sma50": 196.4577,
+      "zscore20": -0.6429
     }
   },
   "schema_version": 2,
