@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-12-03T15:00:31.611228-05:00
+Updated: 2026-12-03T15:30:32.236704-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -10,15 +10,15 @@ Updated: 2026-12-03T15:00:31.611228-05:00
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | BOT_D | ACTIVE | Conservative Confirmation | $9,841.81 | -1.58% | $9,841.81 | $10,051.61 | $-158.19 | $0.00 | — |
 | 2 | BOT_A | ACTIVE | Trend / Breakout | $9,674.23 | -3.26% | $9,674.23 | $10,000.00 | $-325.77 | $0.00 | — |
-| 3 | BOT_C | ACTIVE | News + Momentum | $9,282.64 | -7.17% | $6,926.36 | $10,007.62 | $-764.86 | $47.50 | AMD |
+| 3 | BOT_C | ACTIVE | News + Momentum | $9,303.99 | -6.96% | $6,926.36 | $10,007.62 | $-764.86 | $68.85 | AMD |
 | 4 | BOT_B | COOLDOWN | Dip / Mean Reversion | $8,374.65 | -16.25% | $8,374.65 | $10,009.55 | $-1,625.35 | $0.00 | — |
 
-**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $8,226.32 (-17.74%)
+**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $8,255.70 (-17.44%)
 
-- BOT_D: -1.58% vs benchmark -17.74% → ahead by 16.15 points
-- BOT_A: -3.26% vs benchmark -17.74% → ahead by 14.48 points
-- BOT_C: -7.17% vs benchmark -17.74% → ahead by 10.56 points
-- BOT_B: -16.25% vs benchmark -17.74% → ahead by 1.48 points
+- BOT_D: -1.58% vs benchmark -17.44% → ahead by 15.86 points
+- BOT_A: -3.26% vs benchmark -17.44% → ahead by 14.19 points
+- BOT_C: -6.96% vs benchmark -17.44% → ahead by 10.48 points
+- BOT_B: -16.25% vs benchmark -17.44% → ahead by 1.19 points
 
 ## Portfolio risk rules
 
@@ -32,10 +32,10 @@ Updated: 2026-12-03T15:00:31.611228-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $346.19 | $351.07 | $344.52 | 39.9 | -3.45% | $360.81 | -1.13 | +0 |
-| NVDA | $148.51 | $159.13 | $196.41 | 42.1 | -1.39% | $196.17 | -0.77 | -2 |
-| AMD | $486.23 | $476.41 | $534.26 | 36.8 | 14.73% | $593.93 | 0.19 | +3 |
-| MSFT | $468.06 | $505.38 | $517.77 | 20.1 | -4.99% | $557.61 | -1.70 | +1 |
+| AAPL | $346.51 | $351.06 | $344.52 | 39.7 | -3.36% | $360.81 | -1.05 | +0 |
+| NVDA | $149.80 | $159.19 | $196.43 | 42.6 | -0.53% | $196.17 | -0.68 | -2 |
+| AMD | $490.63 | $476.68 | $534.37 | 37.7 | 15.77% | $593.93 | 0.27 | +3 |
+| MSFT | $467.28 | $505.33 | $517.75 | 19.9 | -5.15% | $557.61 | -1.73 | +1 |
 
 ## Actions this run
 
