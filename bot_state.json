@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8207.77,
+    "last_equity": 8171.88,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-02",
+      "risk_date": "2026-12-03",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-02",
+      "risk_date": "2026-12-03",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -54,10 +54,10 @@
       "trade_count": 16
     },
     "BOT_C": {
-      "cash": 9235.14347282,
+      "cash": 6926.35760462,
       "day_start_equity": 9235.14347282,
       "entry_paused_date": null,
-      "last_equity": 9235.14347282,
+      "last_equity": 9233.98965678,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-11-20",
@@ -65,15 +65,23 @@
         "NVDA": "2026-10-07"
       },
       "peak_equity": 10007.62053054,
-      "positions": {},
+      "positions": {
+        "AMD": {
+          "avg_price": 476.423092,
+          "entry_notional": 2308.79,
+          "entry_time": "2026-12-03T10:27:03.895719-05:00",
+          "imported": false,
+          "qty": 4.8460830395
+        }
+      },
       "realized_pl": -764.85651412,
-      "risk_date": "2026-12-02",
+      "risk_date": "2026-12-03",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
       "stopped_at": null,
       "strategy": "News + Momentum",
-      "trade_count": 30
+      "trade_count": 31
     },
     "BOT_D": {
       "cash": 9841.80689465,
@@ -86,7 +94,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -158.19309677,
-      "risk_date": "2026-12-02",
+      "risk_date": "2026-12-03",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,79 +105,78 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 351.405,
-    "AMD": 458.31,
-    "MSFT": 471.985,
-    "NVDA": 151.57
+    "AAPL": 346.09,
+    "AMD": 476.185,
+    "MSFT": 466.24,
+    "NVDA": 147.915
   },
-  "last_run": "2026-12-02T12:00:32.349391-05:00",
+  "last_run": "2026-12-03T10:27:03.895719-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
-        "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-        "Apple Explores Enabling Hardware Purchases Through AI Agents",
-        "Apple Launches (RED) Donation Campaign for World AIDS Day",
-        "Apple Updates Legal Complaint Against OpenAI",
-        "Apple Partners with Global News Publishers for Siri AI"
+        "Apple Announces Winners of the 2026 App Store Awards",
+        "Apple Denied Appeal in Apple Pay Antitrust Class Action",
+        "Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration",
+        "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts",
+        "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language"
       ],
-      "news_score": 3,
-      "price": 351.405,
+      "news_score": 0,
+      "price": 346.09,
       "prior20_high": 360.815,
-      "ret5_pct": -1.1741,
-      "rsi14": 44.3761,
-      "sma20": 351.251,
-      "sma50": 344.3404,
-      "zscore20": 0.0368
+      "ret5_pct": -3.4805,
+      "rsi14": 39.8045,
+      "sma20": 351.062,
+      "sma50": 344.5185,
+      "zscore20": -1.1512
     },
     "AMD": {
       "news_headlines": [
         "AMD CTO Discusses Supply Chain and 2027 Outlook",
         "AMD and HPE Expand AI Infrastructure Collaboration",
-        "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet",
-        "AMD Ventures Participates in $140 Million Funding Round for Quantum Startup Riverlane"
+        "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet"
       ],
       "news_score": 3,
-      "price": 458.31,
+      "price": 476.185,
       "prior20_high": 593.93,
-      "ret5_pct": 12.951,
-      "rsi14": 37.7594,
-      "sma20": 476.6205,
-      "sma50": 536.8681,
-      "zscore20": -0.3575
+      "ret5_pct": 12.3608,
+      "rsi14": 35.3183,
+      "sma20": 475.9735,
+      "sma50": 534.0867,
+      "zscore20": 0.0041
     },
     "MSFT": {
       "news_headlines": [
-        "Lunit Showcases FMS Integration with Microsoft Dragon Copilot",
-        "AU10TIX Expands Microsoft Entra Integration",
-        "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
-        "Microsoft to Issue SLA Credits Following November Outlook Outage",
-        "Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central"
+        "CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
+        "Snowflake Expands Partnership with Microsoft",
+        "Microsoft Declares Quarterly Dividend",
+        "Lunit FMS Now Available on Microsoft Marketplace",
+        "Microsoft Evaluates Energy Investments in Mexico for Data Center Operations"
       ],
-      "news_score": 2,
-      "price": 471.985,
-      "prior20_high": 559.12,
-      "ret5_pct": -3.6746,
-      "rsi14": 22.2153,
-      "sma20": 509.54225,
-      "sma50": 518.328,
-      "zscore20": -1.6215
+      "news_score": 1,
+      "price": 466.24,
+      "prior20_high": 557.605,
+      "ret5_pct": -5.3627,
+      "rsi14": 19.7361,
+      "sma20": 505.29275,
+      "sma50": 517.7372,
+      "zscore20": -1.77
     },
     "NVDA": {
       "news_headlines": [
-        "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
-        "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI",
-        "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
-        "NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives",
-        "NVIDIA Announces New Infrastructure and Software for AI Agents"
+        "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
+        "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
+        "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference",
+        "ALICE Collaborates With NVIDIA to Release Seven Open Evaluation Datasets for Frontier Safety",
+        "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe"
       ],
-      "news_score": 1,
-      "price": 151.57,
-      "prior20_high": 206.79,
-      "ret5_pct": 1.5068,
-      "rsi14": 40.4313,
-      "sma20": 161.706,
-      "sma50": 197.9465,
-      "zscore20": -0.6239
+      "news_score": -2,
+      "price": 147.915,
+      "prior20_high": 196.17,
+      "ret5_pct": -1.7829,
+      "rsi14": 41.8844,
+      "sma20": 159.1015,
+      "sma50": 196.3957,
+      "zscore20": -0.8061
     }
   },
   "schema_version": 2,
@@ -855,6 +862,17 @@
       "reason": "price<SMA20",
       "symbol": "AAPL",
       "timestamp": "2026-12-01T09:31:01.445481-05:00"
+    },
+    {
+      "action": "BUY",
+      "bot": "BOT_C",
+      "fill_price": 476.423092,
+      "notional": 2308.79,
+      "qty": 4.8460830395,
+      "realized_pl": 0.0,
+      "reason": "News + Momentum entry rule satisfied",
+      "symbol": "AMD",
+      "timestamp": "2026-12-03T10:27:03.895719-05:00"
     }
   ]
 }
