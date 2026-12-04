@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7894.64,
+    "last_equity": 7910.51,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 346.02,
-    "AMD": 450.775,
-    "MSFT": 448.25,
-    "NVDA": 139.04
+    "AAPL": 345.905,
+    "AMD": 453.895,
+    "MSFT": 449.715,
+    "NVDA": 138.825
   },
-  "last_run": "2026-12-04T14:00:32.131407-05:00",
+  "last_run": "2026-12-04T14:30:32.589202-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,28 +113,27 @@
         "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language"
       ],
       "news_score": 0,
-      "price": 346.02,
+      "price": 345.905,
       "prior20_high": 360.815,
-      "ret5_pct": -1.8578,
-      "rsi14": 37.4518,
-      "sma20": 351.168,
-      "sma50": 344.7353,
-      "zscore20": -1.2304
+      "ret5_pct": -1.8904,
+      "rsi14": 37.2812,
+      "sma20": 351.1585,
+      "sma50": 344.7315,
+      "zscore20": -1.252
     },
     "AMD": {
       "news_headlines": [
         "AMD CTO Discusses Supply Chain and 2027 Outlook",
-        "AMD and HPE Expand AI Infrastructure Collaboration",
-        "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet"
+        "AMD and HPE Expand AI Infrastructure Collaboration"
       ],
-      "news_score": 3,
-      "price": 450.775,
+      "news_score": 2,
+      "price": 453.895,
       "prior20_high": 593.93,
-      "ret5_pct": 5.405,
-      "rsi14": 38.9496,
-      "sma20": 479.0805,
-      "sma50": 530.8178,
-      "zscore20": -0.5796
+      "ret5_pct": 6.1345,
+      "rsi14": 39.2454,
+      "sma20": 479.2225,
+      "sma50": 530.8746,
+      "zscore20": -0.5194
     },
     "MSFT": {
       "news_headlines": [
@@ -145,13 +144,13 @@
         "Microsoft Declares Quarterly Dividend"
       ],
       "news_score": 2,
-      "price": 448.25,
+      "price": 449.715,
       "prior20_high": 548.27,
-      "ret5_pct": -7.7941,
-      "rsi14": 15.6227,
-      "sma20": 500.924,
-      "sma50": 516.7638,
-      "zscore20": -2.1871
+      "ret5_pct": -7.4927,
+      "rsi14": 15.9677,
+      "sma20": 501.0435,
+      "sma50": 516.8116,
+      "zscore20": -2.1543
     },
     "NVDA": {
       "news_headlines": [
@@ -162,13 +161,13 @@
         "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference"
       ],
       "news_score": -1,
-      "price": 139.04,
+      "price": 138.825,
       "prior20_high": 194.89,
-      "ret5_pct": -8.7604,
-      "rsi14": 39.8701,
-      "sma20": 157.10225,
-      "sma50": 194.7362,
-      "zscore20": -1.3428
+      "ret5_pct": -8.9015,
+      "rsi14": 39.9159,
+      "sma20": 157.109,
+      "sma50": 194.7389,
+      "zscore20": -1.3602
     }
   },
   "schema_version": 2,
