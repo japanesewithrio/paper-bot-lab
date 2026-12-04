@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7888.24,
+    "last_equity": 7866.18,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 347.395,
-    "AMD": 445.53,
-    "MSFT": 453.115,
-    "NVDA": 137.21
+    "AAPL": 346.955,
+    "AMD": 441.725,
+    "MSFT": 452.21,
+    "NVDA": 137.23
   },
-  "last_run": "2026-12-04T10:30:32.858397-05:00",
+  "last_run": "2026-12-04T11:00:32.151673-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Icelandic Organizations Launch Campaign for Apple to Support Icelandic Language"
       ],
       "news_score": 0,
-      "price": 347.395,
+      "price": 346.955,
       "prior20_high": 360.815,
-      "ret5_pct": -1.4678,
-      "rsi14": 39.4553,
-      "sma20": 351.2515,
-      "sma50": 344.7687,
-      "zscore20": -0.9417
+      "ret5_pct": -1.5926,
+      "rsi14": 38.5969,
+      "sma20": 351.2225,
+      "sma50": 344.7571,
+      "zscore20": -1.0351
     },
     "AMD": {
       "news_headlines": [
@@ -128,13 +128,13 @@
         "Waymo Selects AMD Chips to Power Autonomous Ride-Hailing Fleet"
       ],
       "news_score": 3,
-      "price": 445.53,
+      "price": 441.725,
       "prior20_high": 593.93,
-      "ret5_pct": 4.1786,
-      "rsi14": 38.3753,
-      "sma20": 478.7985,
-      "sma50": 530.705,
-      "zscore20": -0.6787
+      "ret5_pct": 3.2888,
+      "rsi14": 38.087,
+      "sma20": 478.65375,
+      "sma50": 530.6471,
+      "zscore20": -0.7518
     },
     "MSFT": {
       "news_headlines": [
@@ -145,13 +145,13 @@
         "Microsoft Declares Quarterly Dividend"
       ],
       "news_score": 2,
-      "price": 453.115,
+      "price": 452.21,
       "prior20_high": 548.27,
-      "ret5_pct": -6.7933,
-      "rsi14": 16.2606,
-      "sma20": 501.141,
-      "sma50": 516.8506,
-      "zscore20": -2.0331
+      "ret5_pct": -6.9795,
+      "rsi14": 16.1542,
+      "sma20": 501.106,
+      "sma50": 516.8366,
+      "zscore20": -2.0636
     },
     "NVDA": {
       "news_headlines": [
@@ -162,13 +162,13 @@
         "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference"
       ],
       "news_score": -1,
-      "price": 137.21,
+      "price": 137.23,
       "prior20_high": 194.89,
-      "ret5_pct": -9.9613,
-      "rsi14": 39.3836,
-      "sma20": 157.0295,
-      "sma50": 194.7071,
-      "zscore20": -1.4624
+      "ret5_pct": -9.9482,
+      "rsi14": 39.3144,
+      "sma20": 157.019,
+      "sma50": 194.7029,
+      "zscore20": -1.4585
     }
   },
   "schema_version": 2,
