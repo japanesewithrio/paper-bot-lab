@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-12-04T09:31:01.071121-05:00
+Updated: 2026-12-04T10:00:32.843697-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -13,12 +13,12 @@ Updated: 2026-12-04T09:31:01.071121-05:00
 | 3 | BOT_C | ACTIVE | News + Momentum | $9,110.68 | -8.89% | $9,110.68 | $10,007.62 | $-889.32 | $0.00 | — |
 | 4 | BOT_B | COOLDOWN | Dip / Mean Reversion | $8,374.65 | -16.25% | $8,374.65 | $10,009.55 | $-1,625.35 | $0.00 | — |
 
-**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,955.29 (-20.45%)
+**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,953.28 (-20.47%)
 
-- BOT_D: -1.58% vs benchmark -20.45% → ahead by 18.87 points
-- BOT_A: -3.26% vs benchmark -20.45% → ahead by 17.19 points
-- BOT_C: -8.89% vs benchmark -20.45% → ahead by 11.55 points
-- BOT_B: -16.25% vs benchmark -20.45% → ahead by 4.19 points
+- BOT_D: -1.58% vs benchmark -20.47% → ahead by 18.89 points
+- BOT_A: -3.26% vs benchmark -20.47% → ahead by 17.21 points
+- BOT_C: -8.89% vs benchmark -20.47% → ahead by 11.57 points
+- BOT_B: -16.25% vs benchmark -20.47% → ahead by 4.21 points
 
 ## Portfolio risk rules
 
@@ -32,14 +32,14 @@ Updated: 2026-12-04T09:31:01.071121-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $348.22 | $351.29 | $344.78 | 40.5 | -1.23% | $360.81 | -0.75 | +0 |
-| NVDA | $139.28 | $157.13 | $194.75 | 40.1 | -8.60% | $194.89 | -1.33 | -1 |
-| AMD | $450.97 | $479.54 | $531.00 | 39.9 | 5.45% | $593.93 | -0.59 | +3 |
-| MSFT | $456.94 | $501.40 | $516.95 | 17.1 | -6.01% | $548.27 | -1.92 | +2 |
+| AAPL | $348.92 | $351.31 | $344.79 | 41.1 | -1.04% | $360.81 | -0.59 | +0 |
+| NVDA | $138.88 | $157.13 | $194.75 | 40.0 | -8.86% | $194.89 | -1.36 | -1 |
+| AMD | $450.88 | $479.01 | $530.79 | 38.8 | 5.43% | $593.93 | -0.58 | +3 |
+| MSFT | $456.38 | $501.34 | $516.93 | 16.9 | -6.12% | $548.27 | -1.94 | +2 |
 
 ## Actions this run
 
-- BOT_C SELL AMD @ 450.74 — price<SMA20
+- No virtual trades this run.
 
 ## Notes
 
