@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7875.29,
+    "last_equity": 7744.32,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-04",
+      "risk_date": "2026-12-07",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-04",
+      "risk_date": "2026-12-07",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -55,7 +55,7 @@
     },
     "BOT_C": {
       "cash": 9110.67873561,
-      "day_start_equity": 9303.99132629,
+      "day_start_equity": 9110.67873561,
       "entry_paused_date": null,
       "last_equity": 9110.67873561,
       "last_exit_date": {
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-04",
+      "risk_date": "2026-12-07",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -158.19309677,
-      "risk_date": "2026-12-04",
+      "risk_date": "2026-12-07",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,77 +97,66 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.885,
-    "AMD": 452.07,
-    "MSFT": 447.83,
-    "NVDA": 137.715
+    "AAPL": 348.635,
+    "AMD": 425.61,
+    "MSFT": 455.76,
+    "NVDA": 128.805
   },
-  "last_run": "2026-12-04T15:30:31.515260-05:00",
+  "last_run": "2026-12-07T09:31:00.838744-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
-        "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
-        "Apple Announces Winners of the 2026 App Store Awards",
-        "Apple Denied Appeal in Apple Pay Antitrust Class Action",
-        "Apple Joins Tech Industry Call for Post-Quantum Cryptography Migration",
-        "Apple Retail Stores Facing Shortages of iPhone Duo Repair Parts"
+        "Apple Explores Potential App Store for AI Agents",
+        "Apple Announces 400,000 Apps Optimized for iPhone Duo",
+        "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs"
       ],
-      "news_score": -2,
-      "price": 344.885,
+      "news_score": -1,
+      "price": 348.635,
       "prior20_high": 360.815,
-      "ret5_pct": -2.1797,
-      "rsi14": 36.2471,
-      "sma20": 351.099,
-      "sma50": 344.7077,
-      "zscore20": -1.4521
+      "ret5_pct": -0.7219,
+      "rsi14": 44.5399,
+      "sma20": 351.4515,
+      "sma50": 344.8765,
+      "zscore20": -0.7494
     },
     "AMD": {
-      "news_headlines": [
-        "AMD CTO Discusses Supply Chain and 2027 Outlook",
-        "AMD and HPE Expand AI Infrastructure Collaboration"
-      ],
-      "news_score": 2,
-      "price": 452.07,
+      "news_headlines": [],
+      "news_score": 0,
+      "price": 425.61,
       "prior20_high": 593.93,
-      "ret5_pct": 5.7078,
-      "rsi14": 38.8455,
-      "sma20": 479.03,
-      "sma50": 530.7976,
-      "zscore20": -0.5517
+      "ret5_pct": -8.2203,
+      "rsi14": 39.3601,
+      "sma20": 477.936,
+      "sma50": 526.6999,
+      "zscore20": -1.0504
     },
     "MSFT": {
       "news_headlines": [
-        "Microsoft Dynamics 365 Recognized as a Champion in 2026 ERP Emotional Footprint Report",
-        "American Council of the Blind and Microsoft Collaborate on Accessibility Training",
-        "CGI Collaborates with Microsoft to Advance Azure Trusted Research Environment",
-        "Snowflake Expands Partnership with Microsoft",
-        "Microsoft Declares Quarterly Dividend"
+        "Microsoft Addresses December 2026 Exchange Server Vulnerability",
+        "Microsoft Releases Preview of MAI-Transcribe-2.5 Speech Model",
+        "Microsoft and Other Tech Leaders Endorse Quantum-Resistant Cryptographic Standards"
       ],
-      "news_score": 2,
-      "price": 447.83,
+      "news_score": 1,
+      "price": 455.76,
       "prior20_high": 548.27,
-      "ret5_pct": -7.8804,
-      "rsi14": 15.4856,
-      "sma20": 500.875,
-      "sma50": 516.7442,
-      "zscore20": -2.1927
+      "ret5_pct": -4.1081,
+      "rsi14": 20.378,
+      "sma20": 497.2365,
+      "sma50": 515.5773,
+      "zscore20": -1.668
     },
     "NVDA": {
       "news_headlines": [
-        "US Senator Elizabeth Warren Initiates Process for Criminal Referral of NVIDIA CEO Jensen Huang",
-        "NVIDIA CEO Comments on New Chip Export Rules",
-        "Reports Surface Regarding NVIDIA's Past Mellanox Deal Approval Conditions",
-        "NVIDIA Executives Testify Before Congress Regarding AI Chip Exports",
-        "Jensen Huang Makes Surprise Appearance at NVIDIA GTC Conference"
+        "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
       ],
-      "news_score": -1,
-      "price": 137.715,
-      "prior20_high": 194.89,
-      "ret5_pct": -9.6299,
-      "rsi14": 39.3936,
-      "sma20": 157.031,
-      "sma50": 194.7077,
-      "zscore20": -1.4255
+      "news_score": 0,
+      "price": 128.805,
+      "prior20_high": 179.91,
+      "ret5_pct": -17.8278,
+      "rsi14": 38.734,
+      "sma20": 154.19275,
+      "sma50": 192.8056,
+      "zscore20": -1.9516
     }
   },
   "schema_version": 2,
