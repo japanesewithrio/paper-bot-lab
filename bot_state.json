@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7760.22,
+    "last_equity": 7770.21,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.475,
-    "AMD": 424.43,
-    "MSFT": 456.185,
-    "NVDA": 129.26
+    "AAPL": 348.255,
+    "AMD": 427.915,
+    "MSFT": 456.305,
+    "NVDA": 130.44
   },
-  "last_run": "2026-12-07T10:00:32.227876-05:00",
+  "last_run": "2026-12-07T10:30:32.253444-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -111,24 +111,24 @@
         "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs"
       ],
       "news_score": -1,
-      "price": 350.475,
+      "price": 348.255,
       "prior20_high": 360.815,
-      "ret5_pct": -0.1979,
-      "rsi14": 47.576,
-      "sma20": 351.5695,
-      "sma50": 344.9237,
-      "zscore20": -0.2962
+      "ret5_pct": -0.8301,
+      "rsi14": 45.2121,
+      "sma20": 351.4765,
+      "sma50": 344.8865,
+      "zscore20": -0.8615
     },
     "AMD": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 424.43,
+      "price": 427.915,
       "prior20_high": 593.93,
-      "ret5_pct": -8.4748,
-      "rsi14": 39.0543,
-      "sma20": 477.79,
-      "sma50": 526.6415,
-      "zscore20": -1.0677
+      "ret5_pct": -7.7232,
+      "rsi14": 39.7772,
+      "sma20": 478.1315,
+      "sma50": 526.7781,
+      "zscore20": -1.0121
     },
     "MSFT": {
       "news_headlines": [
@@ -137,26 +137,26 @@
         "Microsoft and Other Tech Leaders Endorse Quantum-Resistant Cryptographic Standards"
       ],
       "news_score": 1,
-      "price": 456.185,
+      "price": 456.305,
       "prior20_high": 548.27,
-      "ret5_pct": -4.0186,
-      "rsi14": 21.7222,
-      "sma20": 497.3285,
-      "sma50": 515.6141,
-      "zscore20": -1.665
+      "ret5_pct": -3.9934,
+      "rsi14": 21.3106,
+      "sma20": 497.3,
+      "sma50": 515.6027,
+      "zscore20": -1.6558
     },
     "NVDA": {
       "news_headlines": [
         "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
       ],
       "news_score": 0,
-      "price": 129.26,
+      "price": 130.44,
       "prior20_high": 179.91,
-      "ret5_pct": -17.5375,
-      "rsi14": 38.8365,
-      "sma20": 154.20875,
-      "sma50": 192.812,
-      "zscore20": -1.9225
+      "ret5_pct": -16.7847,
+      "rsi14": 39.2012,
+      "sma20": 154.265,
+      "sma50": 192.8345,
+      "zscore20": -1.8511
     }
   },
   "schema_version": 2,
