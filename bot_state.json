@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7791.27,
+    "last_equity": 7779.4,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.49,
-    "AMD": 416.02,
-    "MSFT": 467.93,
-    "NVDA": 130.025
+    "AAPL": 350.34,
+    "AMD": 415.73,
+    "MSFT": 467.385,
+    "NVDA": 129.355
   },
-  "last_run": "2026-12-08T11:00:32.089027-05:00",
+  "last_run": "2026-12-08T11:30:32.284035-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -112,58 +112,59 @@
         "Apple Explores Potential App Store for AI Agents"
       ],
       "news_score": 0,
-      "price": 350.49,
+      "price": 350.34,
       "prior20_high": 360.815,
-      "ret5_pct": -0.1666,
-      "rsi14": 48.4284,
-      "sma20": 351.50875,
-      "sma50": 345.142,
-      "zscore20": -0.2739
+      "ret5_pct": -0.2094,
+      "rsi14": 48.1146,
+      "sma20": 351.496,
+      "sma50": 345.1369,
+      "zscore20": -0.3105
     },
     "AMD": {
       "news_headlines": [
         "AMD Expands into Physical AI with Robotec Deal"
       ],
       "news_score": 1,
-      "price": 416.02,
+      "price": 415.73,
       "prior20_high": 593.93,
-      "ret5_pct": -9.0885,
-      "rsi14": 38.5461,
-      "sma20": 473.49875,
-      "sma50": 522.9409,
-      "zscore20": -1.1302
+      "ret5_pct": -9.1519,
+      "rsi14": 38.5886,
+      "sma20": 473.51975,
+      "sma50": 522.9493,
+      "zscore20": -1.1368
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
         "Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects",
         "Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability",
         "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
-        "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography",
-        "Microsoft Addresses December 2026 Exchange Server Vulnerability"
+        "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography"
       ],
       "news_score": -1,
-      "price": 467.93,
+      "price": 467.385,
       "prior20_high": 544.19,
-      "ret5_pct": -1.8305,
-      "rsi14": 32.3516,
-      "sma20": 493.5725,
-      "sma50": 514.8289,
-      "zscore20": -1.1284
+      "ret5_pct": -1.9448,
+      "rsi14": 32.3453,
+      "sma20": 493.572,
+      "sma50": 514.8287,
+      "zscore20": -1.1523
     },
     "NVDA": {
       "news_headlines": [
+        "Reco Announces Integration with NVIDIA OpenShell",
         "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
         "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
         "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
       ],
-      "news_score": -1,
-      "price": 130.025,
+      "news_score": 0,
+      "price": 129.355,
       "prior20_high": 177.515,
-      "ret5_pct": -14.3615,
-      "rsi14": 39.2553,
-      "sma20": 151.847,
-      "sma50": 190.8623,
-      "zscore20": -1.7312
+      "ret5_pct": -14.8027,
+      "rsi14": 39.1082,
+      "sma20": 151.8245,
+      "sma50": 190.8533,
+      "zscore20": -1.777
     }
   },
   "schema_version": 2,
