@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7854.04,
+    "last_equity": 7875.91,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,41 +97,42 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 352.465,
-    "AMD": 419.405,
-    "MSFT": 473.025,
-    "NVDA": 131.065
+    "AAPL": 352.34,
+    "AMD": 421.105,
+    "MSFT": 475.38,
+    "NVDA": 131.55
   },
-  "last_run": "2026-12-08T14:00:32.163056-05:00",
+  "last_run": "2026-12-08T14:30:32.154454-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware",
         "Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment",
         "Apple Releases Release Candidate Versions for iOS 27.3 and Related Software",
         "Morgan Stanley Adjusts Apple Price Target to $373",
         "Apple Explores Potential App Store for AI Agents"
       ],
       "news_score": 0,
-      "price": 352.465,
+      "price": 352.34,
       "prior20_high": 360.815,
-      "ret5_pct": 0.3959,
-      "rsi14": 50.546,
-      "sma20": 351.599,
-      "sma50": 345.1781,
-      "zscore20": 0.2329
+      "ret5_pct": 0.3603,
+      "rsi14": 50.4219,
+      "sma20": 351.5935,
+      "sma50": 345.1759,
+      "zscore20": 0.2008
     },
     "AMD": {
       "news_headlines": [
         "AMD Expands into Physical AI with Robotec Deal"
       ],
       "news_score": 1,
-      "price": 419.405,
+      "price": 421.105,
       "prior20_high": 593.93,
-      "ret5_pct": -8.3488,
-      "rsi14": 38.9677,
-      "sma20": 473.70475,
-      "sma50": 523.0233,
-      "zscore20": -1.0724
+      "ret5_pct": -7.9773,
+      "rsi14": 38.9817,
+      "sma20": 473.7115,
+      "sma50": 523.026,
+      "zscore20": -1.0391
     },
     "MSFT": {
       "news_headlines": [
@@ -142,29 +143,30 @@
         "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography"
       ],
       "news_score": -1,
-      "price": 473.025,
+      "price": 475.38,
       "prior20_high": 544.19,
-      "ret5_pct": -0.7616,
-      "rsi14": 35.4866,
-      "sma20": 493.83525,
-      "sma50": 514.934,
-      "zscore20": -0.9267
+      "ret5_pct": -0.2675,
+      "rsi14": 36.8837,
+      "sma20": 493.96075,
+      "sma50": 514.9842,
+      "zscore20": -0.8315
     },
     "NVDA": {
       "news_headlines": [
+        "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
         "Reco Announces Integration with NVIDIA OpenShell",
         "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
         "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
         "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
       ],
-      "news_score": 0,
-      "price": 131.065,
+      "news_score": -1,
+      "price": 131.55,
       "prior20_high": 177.515,
-      "ret5_pct": -13.6765,
-      "rsi14": 39.6591,
-      "sma20": 151.904,
-      "sma50": 190.8851,
-      "zscore20": -1.6661
+      "ret5_pct": -13.357,
+      "rsi14": 39.8918,
+      "sma20": 151.927,
+      "sma50": 190.8943,
+      "zscore20": -1.6342
     }
   },
   "schema_version": 2,
