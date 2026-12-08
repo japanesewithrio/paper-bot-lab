@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7818.7,
+    "last_equity": 7818.3,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 351.82,
-    "AMD": 418.84,
-    "MSFT": 469.75,
-    "NVDA": 129.84
+    "AAPL": 351.78,
+    "AMD": 417.79,
+    "MSFT": 470.4,
+    "NVDA": 129.925
   },
-  "last_run": "2026-12-08T12:00:32.171116-05:00",
+  "last_run": "2026-12-08T12:30:32.120649-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -112,26 +112,26 @@
         "Apple Explores Potential App Store for AI Agents"
       ],
       "news_score": 0,
-      "price": 351.82,
+      "price": 351.78,
       "prior20_high": 360.815,
-      "ret5_pct": 0.2122,
-      "rsi14": 49.6934,
-      "sma20": 351.56175,
-      "sma50": 345.1632,
-      "zscore20": 0.0695
+      "ret5_pct": 0.2008,
+      "rsi14": 49.977,
+      "sma20": 351.574,
+      "sma50": 345.1681,
+      "zscore20": 0.0555
     },
     "AMD": {
       "news_headlines": [
         "AMD Expands into Physical AI with Robotec Deal"
       ],
       "news_score": 1,
-      "price": 418.84,
+      "price": 417.79,
       "prior20_high": 593.93,
-      "ret5_pct": -8.4723,
-      "rsi14": 38.6562,
-      "sma20": 473.553,
-      "sma50": 522.9626,
-      "zscore20": -1.0771
+      "ret5_pct": -8.7017,
+      "rsi14": 38.8831,
+      "sma20": 473.66375,
+      "sma50": 523.0069,
+      "zscore20": -1.1026
     },
     "MSFT": {
       "news_headlines": [
@@ -142,13 +142,13 @@
         "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography"
       ],
       "news_score": -1,
-      "price": 469.75,
+      "price": 470.4,
       "prior20_high": 544.19,
-      "ret5_pct": -1.4486,
-      "rsi14": 33.6402,
-      "sma20": 493.6775,
-      "sma50": 514.8709,
-      "zscore20": -1.0582
+      "ret5_pct": -1.3123,
+      "rsi14": 33.9875,
+      "sma20": 493.7065,
+      "sma50": 514.8825,
+      "zscore20": -1.0321
     },
     "NVDA": {
       "news_headlines": [
@@ -158,13 +158,13 @@
         "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
       ],
       "news_score": 0,
-      "price": 129.84,
+      "price": 129.925,
       "prior20_high": 177.515,
-      "ret5_pct": -14.4833,
-      "rsi14": 39.1832,
-      "sma20": 151.836,
-      "sma50": 190.8579,
-      "zscore20": -1.7423
+      "ret5_pct": -14.4273,
+      "rsi14": 39.3572,
+      "sma20": 151.8625,
+      "sma50": 190.8685,
+      "zscore20": -1.7441
     }
   },
   "schema_version": 2,
