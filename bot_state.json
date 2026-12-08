@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7763.34,
+    "last_equity": 7781.97,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-07",
+      "risk_date": "2026-12-08",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-07",
+      "risk_date": "2026-12-08",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-07",
+      "risk_date": "2026-12-08",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -158.19309677,
-      "risk_date": "2026-12-07",
+      "risk_date": "2026-12-08",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,66 +97,73 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 347.325,
-    "AMD": 427.29,
-    "MSFT": 453.21,
-    "NVDA": 132.06
+    "AAPL": 341.07,
+    "AMD": 422.62,
+    "MSFT": 474.145,
+    "NVDA": 130.575
   },
-  "last_run": "2026-12-07T11:00:31.521746-05:00",
+  "last_run": "2026-12-08T09:31:00.615898-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
-        "Apple Explores Potential App Store for AI Agents",
-        "Apple Announces 400,000 Apps Optimized for iPhone Duo",
-        "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs"
+        "Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment",
+        "Apple Releases Release Candidate Versions for iOS 27.3 and Related Software",
+        "Morgan Stanley Adjusts Apple Price Target to $373",
+        "Apple Explores Potential App Store for AI Agents"
       ],
-      "news_score": -1,
-      "price": 347.325,
+      "news_score": 0,
+      "price": 341.07,
       "prior20_high": 360.815,
-      "ret5_pct": -1.0949,
-      "rsi14": 43.401,
-      "sma20": 351.4105,
-      "sma50": 344.8601,
-      "zscore20": -1.0761
+      "ret5_pct": -2.8498,
+      "rsi14": 46.0544,
+      "sma20": 351.41025,
+      "sma50": 345.1026,
+      "zscore20": -2.7437
     },
     "AMD": {
-      "news_headlines": [],
-      "news_score": 0,
-      "price": 427.29,
+      "news_headlines": [
+        "AMD Expands into Physical AI with Robotec Deal"
+      ],
+      "news_score": 1,
+      "price": 422.62,
       "prior20_high": 593.93,
-      "ret5_pct": -7.858,
-      "rsi14": 39.7611,
-      "sma20": 478.124,
-      "sma50": 526.7751,
-      "zscore20": -1.0244
+      "ret5_pct": -7.6462,
+      "rsi14": 40.046,
+      "sma20": 474.18325,
+      "sma50": 523.2147,
+      "zscore20": -1.0278
     },
     "MSFT": {
       "news_headlines": [
-        "Microsoft Addresses December 2026 Exchange Server Vulnerability",
-        "Microsoft Releases Preview of MAI-Transcribe-2.5 Speech Model",
-        "Microsoft and Other Tech Leaders Endorse Quantum-Resistant Cryptographic Standards"
+        "Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects",
+        "Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability",
+        "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
+        "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography",
+        "Microsoft Addresses December 2026 Exchange Server Vulnerability"
       ],
-      "news_score": 1,
-      "price": 453.21,
-      "prior20_high": 548.27,
-      "ret5_pct": -4.6446,
-      "rsi14": 19.1634,
-      "sma20": 497.156,
-      "sma50": 515.5451,
-      "zscore20": -1.7575
+      "news_score": -1,
+      "price": 474.145,
+      "prior20_high": 544.19,
+      "ret5_pct": -0.5266,
+      "rsi14": 29.5197,
+      "sma20": 493.35525,
+      "sma50": 514.742,
+      "zscore20": -0.8356
     },
     "NVDA": {
       "news_headlines": [
+        "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
+        "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
         "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
       ],
-      "news_score": 0,
-      "price": 132.06,
-      "prior20_high": 179.91,
-      "ret5_pct": -15.7512,
-      "rsi14": 39.8363,
-      "sma20": 154.3605,
-      "sma50": 192.8727,
-      "zscore20": -1.7562
+      "news_score": -1,
+      "price": 130.575,
+      "prior20_high": 177.515,
+      "ret5_pct": -13.9992,
+      "rsi14": 39.8464,
+      "sma20": 151.9225,
+      "sma50": 190.8925,
+      "zscore20": -1.711
     }
   },
   "schema_version": 2,
