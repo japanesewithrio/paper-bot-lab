@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7875.91,
+    "last_equity": 7820.25,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-08",
+      "risk_date": "2026-12-09",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-08",
+      "risk_date": "2026-12-09",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-08",
+      "risk_date": "2026-12-09",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -77,7 +77,7 @@
     },
     "BOT_D": {
       "cash": 9830.15339702,
-      "day_start_equity": 9841.80689465,
+      "day_start_equity": 9830.15339702,
       "entry_paused_date": null,
       "last_equity": 9830.15339702,
       "last_exit_date": {
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-08",
+      "risk_date": "2026-12-09",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,76 +97,77 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 352.34,
-    "AMD": 421.105,
-    "MSFT": 475.38,
-    "NVDA": 131.55
+    "AAPL": 352.105,
+    "AMD": 416.71,
+    "MSFT": 467.26,
+    "NVDA": 131.685
   },
-  "last_run": "2026-12-08T14:30:32.154454-05:00",
+  "last_run": "2026-12-09T09:31:01.011080-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
-        "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware",
-        "Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment",
-        "Apple Releases Release Candidate Versions for iOS 27.3 and Related Software",
-        "Morgan Stanley Adjusts Apple Price Target to $373",
-        "Apple Explores Potential App Store for AI Agents"
+        "Apple Restores Services Following Brief Outage",
+        "Apple Challenges EU's $2 Billion Antitrust Fine",
+        "Apple Developing Robotic Smart Display Device",
+        "Apple Launches Managed Financing for iPhone in South Africa",
+        "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware"
       ],
       "news_score": 0,
-      "price": 352.34,
+      "price": 352.105,
       "prior20_high": 360.815,
-      "ret5_pct": 0.3603,
-      "rsi14": 50.4219,
-      "sma20": 351.5935,
-      "sma50": 345.1759,
-      "zscore20": 0.2008
+      "ret5_pct": 1.5209,
+      "rsi14": 50.1172,
+      "sma20": 351.87925,
+      "sma50": 345.6684,
+      "zscore20": 0.0613
     },
     "AMD": {
       "news_headlines": [
+        "AMD Announces Executive Appointments and Organizational Changes",
         "AMD Expands into Physical AI with Robotec Deal"
       ],
-      "news_score": 1,
-      "price": 421.105,
+      "news_score": 0,
+      "price": 416.71,
       "prior20_high": 593.93,
-      "ret5_pct": -7.9773,
-      "rsi14": 38.9817,
-      "sma20": 473.7115,
-      "sma50": 523.026,
-      "zscore20": -1.0391
+      "ret5_pct": -15.056,
+      "rsi14": 34.1567,
+      "sma20": 468.859,
+      "sma50": 519.2333,
+      "zscore20": -1.0211
     },
     "MSFT": {
       "news_headlines": [
+        "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
         "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027",
         "Microsoft Reportedly Ending NDAs with Local Officials for Data Center Projects",
         "Microsoft, Nvidia, and OpenAI Collaborate on AI Agent Data Interoperability",
-        "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act",
-        "Microsoft Graph API Found Unprepared for Post-Quantum Cryptography"
+        "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act"
       ],
       "news_score": -1,
-      "price": 475.38,
-      "prior20_high": 544.19,
-      "ret5_pct": -0.2675,
-      "rsi14": 36.8837,
-      "sma20": 493.96075,
-      "sma50": 514.9842,
-      "zscore20": -0.8315
+      "price": 467.26,
+      "prior20_high": 534.5,
+      "ret5_pct": 0.0268,
+      "rsi14": 34.1203,
+      "sma20": 490.85525,
+      "sma50": 514.2272,
+      "zscore20": -1.1251
     },
     "NVDA": {
       "news_headlines": [
+        "NVIDIA and Nokia Advance Distributed Intelligence Networks",
+        "Nokia and SK Telecom Advance AI-RAN Collaboration Using NVIDIA Technology",
+        "NVIDIA Cooperating with Law Enforcement and US Government",
         "DOJ Charges Three Defendants in Conspiracy to Divert NVIDIA Technology to China",
-        "Reco Announces Integration with NVIDIA OpenShell",
-        "NVIDIA Investor Files Complaint Against Board Over CEO Reinstatement",
-        "NVIDIA Files Form NT 10-Q Disclosing Material Weaknesses in Financial Reporting",
-        "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony"
+        "Reco Announces Integration with NVIDIA OpenShell"
       ],
       "news_score": -1,
-      "price": 131.55,
+      "price": 131.685,
       "prior20_high": 177.515,
-      "ret5_pct": -13.357,
-      "rsi14": 39.8918,
-      "sma20": 151.927,
-      "sma50": 190.8943,
-      "zscore20": -1.6342
+      "ret5_pct": -12.5017,
+      "rsi14": 41.4152,
+      "sma20": 149.953,
+      "sma50": 188.9357,
+      "zscore20": -1.4314
     }
   },
   "schema_version": 2,
