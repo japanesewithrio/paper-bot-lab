@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7820.25,
+    "last_equity": 7845.73,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 352.105,
-    "AMD": 416.71,
-    "MSFT": 467.26,
-    "NVDA": 131.685
+    "AAPL": 351.81,
+    "AMD": 425.77,
+    "MSFT": 464.755,
+    "NVDA": 132.105
   },
-  "last_run": "2026-12-09T09:31:01.011080-05:00",
+  "last_run": "2026-12-09T10:00:32.188325-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware"
       ],
       "news_score": 0,
-      "price": 352.105,
+      "price": 351.81,
       "prior20_high": 360.815,
-      "ret5_pct": 1.5209,
-      "rsi14": 50.1172,
-      "sma20": 351.87925,
-      "sma50": 345.6684,
-      "zscore20": 0.0613
+      "ret5_pct": 1.4359,
+      "rsi14": 50.777,
+      "sma20": 351.90975,
+      "sma50": 345.6806,
+      "zscore20": -0.027
     },
     "AMD": {
       "news_headlines": [
@@ -127,13 +127,13 @@
         "AMD Expands into Physical AI with Robotec Deal"
       ],
       "news_score": 0,
-      "price": 416.71,
+      "price": 425.77,
       "prior20_high": 593.93,
-      "ret5_pct": -15.056,
-      "rsi14": 34.1567,
-      "sma20": 468.859,
-      "sma50": 519.2333,
-      "zscore20": -1.0211
+      "ret5_pct": -13.2091,
+      "rsi14": 35.223,
+      "sma20": 469.14775,
+      "sma50": 519.3488,
+      "zscore20": -0.8538
     },
     "MSFT": {
       "news_headlines": [
@@ -144,13 +144,13 @@
         "European Commission Designates Microsoft Azure as a Gatekeeper Under the Digital Markets Act"
       ],
       "news_score": -1,
-      "price": 467.26,
+      "price": 464.755,
       "prior20_high": 534.5,
-      "ret5_pct": 0.0268,
-      "rsi14": 34.1203,
-      "sma20": 490.85525,
-      "sma50": 514.2272,
-      "zscore20": -1.1251
+      "ret5_pct": -0.5095,
+      "rsi14": 33.2574,
+      "sma20": 490.697,
+      "sma50": 514.1639,
+      "zscore20": -1.2271
     },
     "NVDA": {
       "news_headlines": [
@@ -161,13 +161,13 @@
         "Reco Announces Integration with NVIDIA OpenShell"
       ],
       "news_score": -1,
-      "price": 131.685,
+      "price": 132.105,
       "prior20_high": 177.515,
-      "ret5_pct": -12.5017,
-      "rsi14": 41.4152,
-      "sma20": 149.953,
-      "sma50": 188.9357,
-      "zscore20": -1.4314
+      "ret5_pct": -12.2226,
+      "rsi14": 41.9648,
+      "sma20": 150.008,
+      "sma50": 188.9577,
+      "zscore20": -1.4116
     }
   },
   "schema_version": 2,
