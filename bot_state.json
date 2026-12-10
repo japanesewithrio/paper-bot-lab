@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7857.57,
+    "last_equity": 7731.62,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 350.74,
-    "AMD": 442.13,
-    "MSFT": 458.12,
-    "NVDA": 130.945
+    "AAPL": 347.96,
+    "AMD": 423.05,
+    "MSFT": 455.795,
+    "NVDA": 129.0
   },
-  "last_run": "2026-12-10T10:00:32.358425-05:00",
+  "last_run": "2026-12-10T10:30:32.495926-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware"
       ],
       "news_score": 0,
-      "price": 350.74,
+      "price": 347.96,
       "prior20_high": 360.815,
-      "ret5_pct": 1.4491,
-      "rsi14": 52.1792,
-      "sma20": 351.64075,
-      "sma50": 346.0244,
-      "zscore20": -0.2519
+      "ret5_pct": 0.645,
+      "rsi14": 49.2412,
+      "sma20": 351.50625,
+      "sma50": 345.9706,
+      "zscore20": -0.9726
     },
     "AMD": {
       "news_headlines": [
@@ -129,13 +129,13 @@
         "AMD Expands into Physical AI with Robotec Deal"
       ],
       "news_score": -1,
-      "price": 442.13,
+      "price": 423.05,
       "prior20_high": 593.93,
-      "ret5_pct": -1.896,
-      "rsi14": 42.8889,
-      "sma20": 464.25725,
-      "sma50": 516.216,
-      "zscore20": -0.4722
+      "ret5_pct": -6.1297,
+      "rsi14": 40.4286,
+      "sma20": 463.34425,
+      "sma50": 515.8508,
+      "zscore20": -0.8491
     },
     "MSFT": {
       "news_headlines": [
@@ -146,13 +146,13 @@
         "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027"
       ],
       "news_score": -2,
-      "price": 458.12,
+      "price": 455.795,
       "prior20_high": 529.51,
-      "ret5_pct": 1.7592,
-      "rsi14": 33.8428,
-      "sma20": 487.141,
-      "sma50": 512.8959,
-      "zscore20": -1.3429
+      "ret5_pct": 1.2428,
+      "rsi14": 32.8544,
+      "sma20": 486.9775,
+      "sma50": 512.8305,
+      "zscore20": -1.4278
     },
     "NVDA": {
       "news_headlines": [
@@ -163,13 +163,13 @@
         "NVIDIA and Nokia Advance Distributed Intelligence Networks"
       ],
       "news_score": -2,
-      "price": 130.945,
+      "price": 129.0,
       "prior20_high": 171.47,
-      "ret5_pct": -5.564,
-      "rsi14": 43.6737,
-      "sma20": 147.933,
-      "sma50": 187.0389,
-      "zscore20": -1.4168
+      "ret5_pct": -6.9667,
+      "rsi14": 42.5296,
+      "sma20": 147.77875,
+      "sma50": 186.9772,
+      "zscore20": -1.5369
     }
   },
   "schema_version": 2,
