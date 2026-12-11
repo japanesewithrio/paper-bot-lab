@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7731.62,
+    "last_equity": 7537.61,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-10",
+      "risk_date": "2026-12-11",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-10",
+      "risk_date": "2026-12-11",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-10",
+      "risk_date": "2026-12-11",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-10",
+      "risk_date": "2026-12-11",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,79 +97,78 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 347.96,
-    "AMD": 423.05,
-    "MSFT": 455.795,
-    "NVDA": 129.0
+    "AAPL": 341.58,
+    "AMD": 407.76,
+    "MSFT": 443.605,
+    "NVDA": 126.16
   },
-  "last_run": "2026-12-10T10:30:32.495926-05:00",
+  "last_run": "2026-12-11T09:31:01.069197-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple Pay Support Returns to Walmart App and Website",
         "Apple Restores Services Following Brief Outage",
         "Apple Challenges EU's $2 Billion Antitrust Fine",
         "Apple Developing Robotic Smart Display Device",
-        "Apple Launches Managed Financing for iPhone in South Africa",
-        "Apple Expands Self Service Repair Program to Include Mac Accessories and New Hardware"
+        "Apple Launches Managed Financing for iPhone in South Africa"
       ],
       "news_score": 0,
-      "price": 347.96,
+      "price": 341.58,
       "prior20_high": 360.815,
-      "ret5_pct": 0.645,
-      "rsi14": 49.2412,
-      "sma20": 351.50625,
-      "sma50": 345.9706,
-      "zscore20": -0.9726
+      "ret5_pct": -2.2409,
+      "rsi14": 48.0718,
+      "sma20": 350.48775,
+      "sma50": 346.0514,
+      "zscore20": -1.9266
     },
     "AMD": {
       "news_headlines": [
         "Citigroup Adjusts Price Target on Advanced Micro Devices to $720",
         "Fei-Fei Li Appointed as AMD Executive Vice President and Chief Scientist",
-        "AMD Announces Executive Appointments and Organizational Changes",
-        "AMD Expands into Physical AI with Robotec Deal"
+        "AMD Announces Executive Appointments and Organizational Changes"
       ],
-      "news_score": -1,
-      "price": 423.05,
-      "prior20_high": 593.93,
-      "ret5_pct": -6.1297,
-      "rsi14": 40.4286,
-      "sma20": 463.34425,
-      "sma50": 515.8508,
-      "zscore20": -0.8491
+      "news_score": -2,
+      "price": 407.76,
+      "prior20_high": 571.0,
+      "ret5_pct": -4.8668,
+      "rsi14": 47.3693,
+      "sma20": 453.67625,
+      "sma50": 511.3818,
+      "zscore20": -1.1348
     },
     "MSFT": {
       "news_headlines": [
-        "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations",
-        "Microsoft Joins Net Zero Innovation Hub for Data Centers",
-        "Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows",
-        "Nvidia, OpenAI, and Microsoft Form Consortium for AI Agents",
-        "Microsoft Urges US Congress to Pass Comprehensive AI Safety Legislation by Mid-2027"
+        "Microsoft Releases Emergency Security Update for Critical IIS Vulnerability",
+        "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
+        "Emergent Software Achieves Microsoft Frontier Partner Specialization",
+        "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+        "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations"
       ],
       "news_score": -2,
-      "price": 455.795,
-      "prior20_high": 529.51,
-      "ret5_pct": 1.2428,
-      "rsi14": 32.8544,
-      "sma20": 486.9775,
-      "sma50": 512.8305,
-      "zscore20": -1.4278
+      "price": 443.605,
+      "prior20_high": 527.55,
+      "ret5_pct": -3.3098,
+      "rsi14": 32.008,
+      "sma20": 482.08,
+      "sma50": 511.0773,
+      "zscore20": -1.6293
     },
     "NVDA": {
       "news_headlines": [
-        "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
-        "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
-        "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
-        "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
-        "NVIDIA and Nokia Advance Distributed Intelligence Networks"
+        "President Capital Adjusts NVIDIA Price Target to $185",
+        "NVIDIA CEO Jensen Huang Testifies Before Congress Regarding Chip Smuggling Scandal",
+        "CEO Jensen Huang Testifies Before House Intelligence Committee",
+        "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
+        "Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security"
       ],
-      "news_score": -2,
-      "price": 129.0,
+      "news_score": 0,
+      "price": 126.16,
       "prior20_high": 171.47,
-      "ret5_pct": -6.9667,
-      "rsi14": 42.5296,
-      "sma20": 147.77875,
-      "sma50": 186.9772,
-      "zscore20": -1.5369
+      "ret5_pct": -3.5253,
+      "rsi14": 50.0497,
+      "sma20": 145.61525,
+      "sma50": 184.8124,
+      "zscore20": -1.5463
     }
   },
   "schema_version": 2,
