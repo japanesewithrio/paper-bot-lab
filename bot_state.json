@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7506.86,
+    "last_equity": 7518.21,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 341.365,
-    "AMD": 412.005,
-    "MSFT": 437.785,
-    "NVDA": 124.44
+    "AAPL": 339.505,
+    "AMD": 414.0,
+    "MSFT": 439.94,
+    "NVDA": 125.13
   },
-  "last_run": "2026-12-11T10:00:31.413158-05:00",
+  "last_run": "2026-12-11T10:30:31.746274-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Launches Managed Financing for iPhone in South Africa"
       ],
       "news_score": 0,
-      "price": 341.365,
+      "price": 339.505,
       "prior20_high": 360.815,
-      "ret5_pct": -2.3025,
-      "rsi14": 47.6215,
-      "sma20": 350.46525,
-      "sma50": 346.0424,
-      "zscore20": -1.9495
+      "ret5_pct": -2.8348,
+      "rsi14": 45.7151,
+      "sma20": 350.36225,
+      "sma50": 346.0012,
+      "zscore20": -2.2194
     },
     "AMD": {
       "news_headlines": [
@@ -129,13 +129,13 @@
         "AMD Announces Executive Appointments and Organizational Changes"
       ],
       "news_score": -3,
-      "price": 412.005,
+      "price": 414.0,
       "prior20_high": 571.0,
-      "ret5_pct": -3.8764,
-      "rsi14": 46.6813,
-      "sma20": 453.46825,
-      "sma50": 511.2986,
-      "zscore20": -1.0187
+      "ret5_pct": -3.4109,
+      "rsi14": 48.3097,
+      "sma20": 453.94475,
+      "sma50": 511.4892,
+      "zscore20": -0.9941
     },
     "MSFT": {
       "news_headlines": [
@@ -146,13 +146,13 @@
         "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations"
       ],
       "news_score": -2,
-      "price": 437.785,
+      "price": 439.94,
       "prior20_high": 527.55,
-      "ret5_pct": -4.5783,
-      "rsi14": 31.7443,
-      "sma20": 482.026,
-      "sma50": 511.0557,
-      "zscore20": -1.8656
+      "ret5_pct": -4.1086,
+      "rsi14": 32.1192,
+      "sma20": 482.1025,
+      "sma50": 511.0863,
+      "zscore20": -1.7886
     },
     "NVDA": {
       "news_headlines": [
@@ -163,13 +163,13 @@
         "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers"
       ],
       "news_score": 1,
-      "price": 124.44,
+      "price": 125.13,
       "prior20_high": 171.47,
-      "ret5_pct": -4.8406,
-      "rsi14": 49.3789,
-      "sma20": 145.54725,
-      "sma50": 184.7852,
-      "zscore20": -1.663
+      "ret5_pct": -4.3129,
+      "rsi14": 49.7122,
+      "sma20": 145.58125,
+      "sma50": 184.7988,
+      "zscore20": -1.6185
     }
   },
   "schema_version": 2,
