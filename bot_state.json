@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7537.86,
+    "last_equity": 7610.16,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 338.73,
-    "AMD": 416.465,
-    "MSFT": 438.785,
-    "NVDA": 127.155
+    "AAPL": 339.175,
+    "AMD": 432.66,
+    "MSFT": 439.23,
+    "NVDA": 127.555
   },
-  "last_run": "2026-12-14T09:31:00.499743-05:00",
+  "last_run": "2026-12-14T10:00:32.247627-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,57 +113,55 @@
         "Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs"
       ],
       "news_score": 2,
-      "price": 338.73,
+      "price": 339.175,
       "prior20_high": 359.49,
-      "ret5_pct": -4.3365,
-      "rsi14": 38.726,
-      "sma20": 349.46475,
-      "sma50": 346.0952,
-      "zscore20": -2.0145
+      "ret5_pct": -4.2109,
+      "rsi14": 39.1849,
+      "sma20": 349.48225,
+      "sma50": 346.1022,
+      "zscore20": -1.9467
     },
     "AMD": {
       "news_headlines": [
         "BofA Global Research Adjusts AMD Price Target",
         "AMD Joins Tech Industry Lobbying Effort Against AI Model Restrictions",
-        "AMD and Sabi Announce Collaboration for Brain-AI Interface",
-        "Hunterbrook Investigation Identifies Potential Compliance Concerns in Servers Using AMD Chips"
+        "AMD and Sabi Announce Collaboration for Brain-AI Interface"
       ],
-      "news_score": -2,
-      "price": 416.465,
+      "news_score": -1,
+      "price": 432.66,
       "prior20_high": 554.99,
-      "ret5_pct": -0.6264,
-      "rsi14": 43.8056,
-      "sma20": 448.45625,
-      "sma50": 507.3019,
-      "zscore20": -0.886
+      "ret5_pct": 3.238,
+      "rsi14": 46.4421,
+      "sma20": 449.15675,
+      "sma50": 507.5821,
+      "zscore20": -0.4627
     },
     "MSFT": {
       "news_headlines": [
         "Microsoft Azure Experiences Major Service Outage"
       ],
       "news_score": 0,
-      "price": 438.785,
+      "price": 439.23,
       "prior20_high": 527.55,
-      "ret5_pct": -8.0057,
-      "rsi14": 27.8223,
-      "sma20": 477.866,
-      "sma50": 509.5291,
-      "zscore20": -1.6816
+      "ret5_pct": -7.9124,
+      "rsi14": 27.9458,
+      "sma20": 477.893,
+      "sma50": 509.5399,
+      "zscore20": -1.6669
     },
     "NVDA": {
       "news_headlines": [
         "NVIDIA Faces Securities Class Action Lawsuits",
-        "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks",
-        "Nvidia-Linked Megaspeed Reported to Have Conducted Business with Shuwei Shao"
+        "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks"
       ],
-      "news_score": -1,
-      "price": 127.155,
+      "news_score": -2,
+      "price": 127.555,
       "prior20_high": 171.47,
-      "ret5_pct": -2.0151,
-      "rsi14": 20.7141,
-      "sma20": 143.95675,
-      "sma50": 182.7258,
-      "zscore20": -1.3581
+      "ret5_pct": -1.7069,
+      "rsi14": 19.8839,
+      "sma20": 143.92125,
+      "sma50": 182.7116,
+      "zscore20": -1.3179
     }
   },
   "schema_version": 2,
