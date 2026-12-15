@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7610.16,
+    "last_equity": 7424.26,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-14",
+      "risk_date": "2026-12-15",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-14",
+      "risk_date": "2026-12-15",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-14",
+      "risk_date": "2026-12-15",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-14",
+      "risk_date": "2026-12-15",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,71 +97,79 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 339.175,
-    "AMD": 432.66,
-    "MSFT": 439.23,
-    "NVDA": 127.555
+    "AAPL": 331.73,
+    "AMD": 419.525,
+    "MSFT": 434.345,
+    "NVDA": 122.17
   },
-  "last_run": "2026-12-14T10:00:32.247627-05:00",
+  "last_run": "2026-12-15T09:31:00.625847-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
-        "Citigroup Raises Apple Price Target to $400",
-        "Apple Reportedly Planning Extensive 2027 Product Lineup",
-        "UK National Lottery Integrates Apple Pay",
-        "Apple Expands Operations in Ireland",
-        "Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs"
+        "Apple Begins Mac Mini Final Assembly in Houston",
+        "Apple Launches Apple Intelligence in China with Alibaba Integration",
+        "Apple Releases watchOS 27.3, iOS 27.3, and tvOS 27.3",
+        "Apple Reportedly Planning Major MacBook Pro Update for 2027",
+        "Apple Delays Release of AI Features for Apple Watch"
       ],
-      "news_score": 2,
-      "price": 339.175,
+      "news_score": 0,
+      "price": 331.73,
       "prior20_high": 359.49,
-      "ret5_pct": -4.2109,
-      "rsi14": 39.1849,
-      "sma20": 349.48225,
-      "sma50": 346.1022,
-      "zscore20": -1.9467
+      "ret5_pct": -5.8575,
+      "rsi14": 26.6492,
+      "sma20": 348.10825,
+      "sma50": 345.946,
+      "zscore20": -2.3172
     },
     "AMD": {
       "news_headlines": [
+        "DZ Bank Adjusts AMD Fair Value Target",
+        "Jefferies Maintains Buy Rating on AMD",
+        "Stifel Maintains Buy Rating and $725 Price Target for AMD",
         "BofA Global Research Adjusts AMD Price Target",
-        "AMD Joins Tech Industry Lobbying Effort Against AI Model Restrictions",
-        "AMD and Sabi Announce Collaboration for Brain-AI Interface"
+        "AMD Joins Tech Industry Lobbying Effort Against AI Model Restrictions"
       ],
-      "news_score": -1,
-      "price": 432.66,
+      "news_score": -2,
+      "price": 419.525,
       "prior20_high": 554.99,
-      "ret5_pct": 3.238,
-      "rsi14": 46.4421,
-      "sma20": 449.15675,
-      "sma50": 507.5821,
-      "zscore20": -0.4627
+      "ret5_pct": -4.2049,
+      "rsi14": 50.796,
+      "sma20": 443.62425,
+      "sma50": 502.8123,
+      "zscore20": -0.6933
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft to End Legacy BIOS Boot Support in Future Windows 11 Releases",
+        "Microsoft Releases Emergency Windows 11 Hotpatch",
+        "Haven Expands Security Capabilities Across Microsoft 365 Ecosystem",
         "Microsoft Azure Experiences Major Service Outage"
       ],
-      "news_score": 0,
-      "price": 439.23,
-      "prior20_high": 527.55,
-      "ret5_pct": -7.9124,
-      "rsi14": 27.9458,
-      "sma20": 477.893,
-      "sma50": 509.5399,
-      "zscore20": -1.6669
+      "news_score": -1,
+      "price": 434.345,
+      "prior20_high": 526.49,
+      "ret5_pct": -5.1296,
+      "rsi14": 27.2761,
+      "sma20": 473.152,
+      "sma50": 507.5079,
+      "zscore20": -1.6152
     },
     "NVDA": {
       "news_headlines": [
-        "NVIDIA Faces Securities Class Action Lawsuits",
-        "NVIDIA Files Delayed Q3 FY2027 Form 10-Q Disclosing Internal Control and Regulatory Risks"
+        "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
+        "NVIDIA Extends Payment Terms for Key Cloud Partners",
+        "NVIDIA Halts Shipments of Lower-End Chips to China",
+        "NVIDIA CEO Jensen Huang to Attend G20 Summit Dinner",
+        "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware"
       ],
-      "news_score": -2,
-      "price": 127.555,
+      "news_score": -1,
+      "price": 122.17,
       "prior20_high": 171.47,
-      "ret5_pct": -1.7069,
-      "rsi14": 19.8839,
-      "sma20": 143.92125,
-      "sma50": 182.7116,
-      "zscore20": -1.3179
+      "ret5_pct": -8.0668,
+      "rsi14": 21.4814,
+      "sma20": 142.0395,
+      "sma50": 180.3022,
+      "zscore20": -1.5081
     }
   },
   "schema_version": 2,
