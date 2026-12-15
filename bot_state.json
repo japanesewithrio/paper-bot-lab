@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7332.55,
+    "last_equity": 7316.36,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 328.995,
-    "AMD": 409.745,
-    "MSFT": 429.87,
-    "NVDA": 120.99
+    "AAPL": 328.9,
+    "AMD": 408.305,
+    "MSFT": 427.96,
+    "NVDA": 120.905
   },
-  "last_run": "2026-12-15T10:30:31.831451-05:00",
+  "last_run": "2026-12-15T11:00:32.132987-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Delays Release of AI Features for Apple Watch"
       ],
       "news_score": 0,
-      "price": 328.995,
+      "price": 328.9,
       "prior20_high": 359.49,
-      "ret5_pct": -6.6337,
-      "rsi14": 25.0964,
-      "sma20": 347.961,
-      "sma50": 345.8871,
-      "zscore20": -2.5548
+      "ret5_pct": -6.6606,
+      "rsi14": 24.8579,
+      "sma20": 347.93675,
+      "sma50": 345.8774,
+      "zscore20": -2.5431
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "AMD Joins Tech Industry Lobbying Effort Against AI Model Restrictions"
       ],
       "news_score": -2,
-      "price": 409.745,
+      "price": 408.305,
       "prior20_high": 554.99,
-      "ret5_pct": -6.4381,
-      "rsi14": 49.3187,
-      "sma20": 443.248,
-      "sma50": 502.6618,
-      "zscore20": -0.9549
+      "ret5_pct": -6.7669,
+      "rsi14": 48.9992,
+      "sma20": 443.1685,
+      "sma50": 502.63,
+      "zscore20": -0.9915
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +147,13 @@
         "Microsoft Azure Experiences Major Service Outage"
       ],
       "news_score": -1,
-      "price": 429.87,
+      "price": 427.96,
       "prior20_high": 526.49,
-      "ret5_pct": -6.1071,
-      "rsi14": 24.7513,
-      "sma20": 472.92425,
-      "sma50": 507.4168,
-      "zscore20": -1.7638
+      "ret5_pct": -6.5243,
+      "rsi14": 23.6092,
+      "sma20": 472.793,
+      "sma50": 507.3643,
+      "zscore20": -1.819
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "Exascale Labs Announces $59 Million GPU Compute Agreements Utilizing NVIDIA Hardware"
       ],
       "news_score": -1,
-      "price": 120.99,
+      "price": 120.905,
       "prior20_high": 171.47,
-      "ret5_pct": -8.9548,
-      "rsi14": 21.0473,
-      "sma20": 141.9795,
-      "sma50": 180.2782,
-      "zscore20": -1.5821
+      "ret5_pct": -9.0187,
+      "rsi14": 20.9013,
+      "sma20": 141.95875,
+      "sma50": 180.2699,
+      "zscore20": -1.583
     }
   },
   "schema_version": 2,
