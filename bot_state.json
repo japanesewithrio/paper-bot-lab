@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7334.91,
+    "last_equity": 7384.06,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 324.145,
-    "AMD": 432.32,
-    "MSFT": 418.81,
-    "NVDA": 121.295
+    "AAPL": 325.73,
+    "AMD": 442.99,
+    "MSFT": 420.165,
+    "NVDA": 120.315
   },
-  "last_run": "2026-12-16T10:00:32.038771-05:00",
+  "last_run": "2026-12-16T10:30:32.331650-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Launches Apple Intelligence in China with Alibaba Integration"
       ],
       "news_score": 0,
-      "price": 324.145,
+      "price": 325.73,
       "prior20_high": 359.49,
-      "ret5_pct": -5.0375,
-      "rsi14": 20.9356,
-      "sma20": 346.499,
-      "sma50": 345.6663,
-      "zscore20": -2.4471
+      "ret5_pct": -4.5732,
+      "rsi14": 21.657,
+      "sma20": 346.58925,
+      "sma50": 345.7024,
+      "zscore20": -2.3387
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "BofA Global Research Adjusts AMD Price Target"
       ],
       "news_score": -2,
-      "price": 432.32,
+      "price": 442.99,
       "prior20_high": 554.99,
-      "ret5_pct": 6.109,
-      "rsi14": 55.0079,
-      "sma20": 440.00725,
-      "sma50": 498.441,
-      "zscore20": -0.2398
+      "ret5_pct": 8.7279,
+      "rsi14": 56.7213,
+      "sma20": 440.53375,
+      "sma50": 498.6516,
+      "zscore20": 0.0767
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +147,13 @@
         "Microsoft Releases Security Update for Internet Information Services (IIS)"
       ],
       "news_score": 1,
-      "price": 418.81,
+      "price": 420.165,
       "prior20_high": 526.49,
-      "ret5_pct": -5.1414,
-      "rsi14": 23.494,
-      "sma20": 468.2665,
-      "sma50": 505.0874,
-      "zscore20": -1.8798
+      "ret5_pct": -4.8345,
+      "rsi14": 23.4288,
+      "sma20": 468.24825,
+      "sma50": 505.0801,
+      "zscore20": -1.8253
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings"
       ],
       "news_score": 0,
-      "price": 121.295,
+      "price": 120.315,
       "prior20_high": 171.47,
-      "ret5_pct": -3.3044,
-      "rsi14": 25.4463,
-      "sma20": 140.1745,
-      "sma50": 177.8826,
-      "zscore20": -1.3726
+      "ret5_pct": -4.0856,
+      "rsi14": 24.1115,
+      "sma20": 140.12425,
+      "sma50": 177.8625,
+      "zscore20": -1.4329
     }
   },
   "schema_version": 2,
