@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-12-16T10:30:32.331650-05:00
+Updated: 2026-12-16T11:00:32.369069-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -13,12 +13,12 @@ Updated: 2026-12-16T10:30:32.331650-05:00
 | 3 | BOT_C | ACTIVE | News + Momentum | $9,110.68 | -8.89% | $9,110.68 | $10,007.62 | $-889.32 | $0.00 | — |
 | 4 | BOT_B | COOLDOWN | Dip / Mean Reversion | $8,374.65 | -16.25% | $8,374.65 | $10,009.55 | $-1,625.35 | $0.00 | — |
 
-**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,384.06 (-26.16%)
+**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,350.67 (-26.49%)
 
-- BOT_D: -1.70% vs benchmark -26.16% → ahead by 24.46 points
-- BOT_A: -3.26% vs benchmark -26.16% → ahead by 22.90 points
-- BOT_C: -8.89% vs benchmark -26.16% → ahead by 17.27 points
-- BOT_B: -16.25% vs benchmark -26.16% → ahead by 9.91 points
+- BOT_D: -1.70% vs benchmark -26.49% → ahead by 24.79 points
+- BOT_A: -3.26% vs benchmark -26.49% → ahead by 23.24 points
+- BOT_C: -8.89% vs benchmark -26.49% → ahead by 17.60 points
+- BOT_B: -16.25% vs benchmark -26.49% → ahead by 10.24 points
 
 ## Portfolio risk rules
 
@@ -32,10 +32,10 @@ Updated: 2026-12-16T10:30:32.331650-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $325.73 | $346.59 | $345.70 | 21.7 | -4.57% | $359.49 | -2.34 | +0 |
-| NVDA | $120.31 | $140.12 | $177.86 | 24.1 | -4.09% | $171.47 | -1.43 | +0 |
-| AMD | $442.99 | $440.53 | $498.65 | 56.7 | 8.73% | $554.99 | 0.08 | -2 |
-| MSFT | $420.17 | $468.25 | $505.08 | 23.4 | -4.83% | $526.49 | -1.83 | +1 |
+| AAPL | $323.96 | $346.50 | $345.66 | 20.9 | -5.09% | $359.49 | -2.46 | +0 |
+| NVDA | $119.64 | $140.10 | $177.85 | 23.3 | -4.62% | $171.47 | -1.48 | +0 |
+| AMD | $440.17 | $440.27 | $498.54 | 55.9 | 8.04% | $554.99 | -0.00 | -2 |
+| MSFT | $419.69 | $468.25 | $505.08 | 23.4 | -4.94% | $526.49 | -1.84 | +1 |
 
 ## Actions this run
 
