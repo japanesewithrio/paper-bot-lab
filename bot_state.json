@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7309.87,
+    "last_equity": 7371.87,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 324.295,
-    "AMD": 430.27,
-    "MSFT": 421.475,
-    "NVDA": 118.37
+    "AAPL": 324.925,
+    "AMD": 438.685,
+    "MSFT": 423.975,
+    "NVDA": 119.6
   },
-  "last_run": "2026-12-16T11:30:32.675414-05:00",
+  "last_run": "2026-12-16T12:00:32.612041-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Begins Mac Mini Final Assembly in Houston"
       ],
       "news_score": 0,
-      "price": 324.295,
+      "price": 324.925,
       "prior20_high": 359.49,
-      "ret5_pct": -4.9936,
-      "rsi14": 21.0248,
-      "sma20": 346.5105,
-      "sma50": 345.6709,
-      "zscore20": -2.4394
+      "ret5_pct": -4.809,
+      "rsi14": 21.2612,
+      "sma20": 346.5405,
+      "sma50": 345.6829,
+      "zscore20": -2.3926
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "Stifel Maintains Buy Rating and $725 Price Target for AMD"
       ],
       "news_score": -2,
-      "price": 430.27,
+      "price": 438.685,
       "prior20_high": 554.99,
-      "ret5_pct": 5.6059,
-      "rsi14": 55.1714,
-      "sma20": 440.05575,
-      "sma50": 498.4604,
-      "zscore20": -0.3054
+      "ret5_pct": 7.6713,
+      "rsi14": 55.9324,
+      "sma20": 440.28625,
+      "sma50": 498.5526,
+      "zscore20": -0.05
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +147,13 @@
         "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure"
       ],
       "news_score": 1,
-      "price": 421.475,
+      "price": 423.975,
       "prior20_high": 526.49,
-      "ret5_pct": -4.5378,
-      "rsi14": 23.7274,
-      "sma20": 468.331,
-      "sma50": 505.1132,
-      "zscore20": -1.7889
+      "ret5_pct": -3.9716,
+      "rsi14": 24.5344,
+      "sma20": 468.42,
+      "sma50": 505.1488,
+      "zscore20": -1.707
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings"
       ],
       "news_score": 0,
-      "price": 118.37,
+      "price": 119.6,
       "prior20_high": 171.47,
-      "ret5_pct": -5.6362,
-      "rsi14": 22.4336,
-      "sma20": 140.0415,
-      "sma50": 177.8294,
-      "zscore20": -1.5537
+      "ret5_pct": -4.6556,
+      "rsi14": 23.0769,
+      "sma20": 140.0865,
+      "sma50": 177.8474,
+      "zscore20": -1.476
     }
   },
   "schema_version": 2,
