@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7350.67,
+    "last_equity": 7309.87,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,63 +97,63 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 323.96,
-    "AMD": 440.17,
-    "MSFT": 419.695,
-    "NVDA": 119.64
+    "AAPL": 324.295,
+    "AMD": 430.27,
+    "MSFT": 421.475,
+    "NVDA": 118.37
   },
-  "last_run": "2026-12-16T11:00:32.369069-05:00",
+  "last_run": "2026-12-16T11:30:32.675414-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
         "Apple Expands Siri AI Capabilities and Language Support",
         "UK Regulator Finds Apple Effectively Executing App Store Commitments",
         "Apple Begins Shipping Mac Mini Assembled in Houston",
-        "Apple Begins Mac Mini Final Assembly in Houston",
-        "Apple Launches Apple Intelligence in China with Alibaba Integration"
+        "Apple Begins Mac Mini Final Assembly in Houston"
       ],
       "news_score": 0,
-      "price": 323.96,
+      "price": 324.295,
       "prior20_high": 359.49,
-      "ret5_pct": -5.0917,
-      "rsi14": 20.9086,
-      "sma20": 346.4955,
-      "sma50": 345.6649,
-      "zscore20": -2.4646
+      "ret5_pct": -4.9936,
+      "rsi14": 21.0248,
+      "sma20": 346.5105,
+      "sma50": 345.6709,
+      "zscore20": -2.4394
     },
     "AMD": {
       "news_headlines": [
+        "Deloitte and AMD Announce Strategic Relationship",
         "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities",
         "DZ Bank Adjusts AMD Fair Value Target",
         "Jefferies Maintains Buy Rating on AMD",
-        "Stifel Maintains Buy Rating and $725 Price Target for AMD",
-        "BofA Global Research Adjusts AMD Price Target"
+        "Stifel Maintains Buy Rating and $725 Price Target for AMD"
       ],
       "news_score": -2,
-      "price": 440.17,
+      "price": 430.27,
       "prior20_high": 554.99,
-      "ret5_pct": 8.0357,
-      "rsi14": 55.869,
-      "sma20": 440.26675,
-      "sma50": 498.5448,
-      "zscore20": -0.003
+      "ret5_pct": 5.6059,
+      "rsi14": 55.1714,
+      "sma20": 440.05575,
+      "sma50": 498.4604,
+      "zscore20": -0.3054
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft Discloses Security Incidents Involving Azure AI Agents",
         "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
         "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign",
         "Oracle Leases AI Chips Previously Used by Microsoft at a Premium",
-        "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
-        "Microsoft Releases Security Update for Internet Information Services (IIS)"
+        "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure"
       ],
       "news_score": 1,
-      "price": 419.695,
+      "price": 421.475,
       "prior20_high": 526.49,
-      "ret5_pct": -4.941,
-      "rsi14": 23.419,
-      "sma20": 468.2455,
-      "sma50": 505.079,
-      "zscore20": -1.8427
+      "ret5_pct": -4.5378,
+      "rsi14": 23.7274,
+      "sma20": 468.331,
+      "sma50": 505.1132,
+      "zscore20": -1.7889
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings"
       ],
       "news_score": 0,
-      "price": 119.64,
+      "price": 118.37,
       "prior20_high": 171.47,
-      "ret5_pct": -4.6237,
-      "rsi14": 23.333,
-      "sma20": 140.09575,
-      "sma50": 177.8511,
-      "zscore20": -1.4752
+      "ret5_pct": -5.6362,
+      "rsi14": 22.4336,
+      "sma20": 140.0415,
+      "sma50": 177.8294,
+      "zscore20": -1.5537
     }
   },
   "schema_version": 2,
