@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7402.16,
+    "last_equity": 7334.91,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 325.225,
-    "AMD": 441.825,
-    "MSFT": 421.6,
-    "NVDA": 122.175
+    "AAPL": 324.145,
+    "AMD": 432.32,
+    "MSFT": 418.81,
+    "NVDA": 121.295
   },
-  "last_run": "2026-12-16T09:31:01.224908-05:00",
+  "last_run": "2026-12-16T10:00:32.038771-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Launches Apple Intelligence in China with Alibaba Integration"
       ],
       "news_score": 0,
-      "price": 325.225,
+      "price": 324.145,
       "prior20_high": 359.49,
-      "ret5_pct": -4.7211,
-      "rsi14": 21.3172,
-      "sma20": 346.5475,
-      "sma50": 345.6857,
-      "zscore20": -2.3646
+      "ret5_pct": -5.0375,
+      "rsi14": 20.9356,
+      "sma20": 346.499,
+      "sma50": 345.6663,
+      "zscore20": -2.4471
     },
     "AMD": {
       "news_headlines": [
@@ -130,47 +130,47 @@
         "BofA Global Research Adjusts AMD Price Target"
       ],
       "news_score": -2,
-      "price": 441.825,
+      "price": 432.32,
       "prior20_high": 554.99,
-      "ret5_pct": 8.4419,
-      "rsi14": 56.5453,
-      "sma20": 440.47775,
-      "sma50": 498.6292,
-      "zscore20": 0.0421
+      "ret5_pct": 6.109,
+      "rsi14": 55.0079,
+      "sma20": 440.00725,
+      "sma50": 498.441,
+      "zscore20": -0.2398
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
         "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign",
         "Oracle Leases AI Chips Previously Used by Microsoft at a Premium",
         "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
-        "Microsoft Releases Security Update for Internet Information Services (IIS)",
-        "Hyperquake Completes Experience Design for Microsoft Experience Center One"
+        "Microsoft Releases Security Update for Internet Information Services (IIS)"
       ],
-      "news_score": 0,
-      "price": 421.6,
+      "news_score": 1,
+      "price": 418.81,
       "prior20_high": 526.49,
-      "ret5_pct": -4.5095,
-      "rsi14": 23.7073,
-      "sma20": 468.3255,
-      "sma50": 505.111,
-      "zscore20": -1.7832
+      "ret5_pct": -5.1414,
+      "rsi14": 23.494,
+      "sma20": 468.2665,
+      "sma50": 505.0874,
+      "zscore20": -1.8798
     },
     "NVDA": {
       "news_headlines": [
+        "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
+        "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
+        "Tech Investor Dan Niles Liquidates NVIDIA Position",
         "Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips",
-        "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
-        "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
-        "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
-        "NVIDIA Extends Payment Terms for Key Cloud Partners"
+        "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings"
       ],
-      "news_score": -2,
-      "price": 122.175,
+      "news_score": 0,
+      "price": 121.295,
       "prior20_high": 171.47,
-      "ret5_pct": -2.6028,
-      "rsi14": 26.8356,
-      "sma20": 140.22875,
-      "sma50": 177.9043,
-      "zscore20": -1.3196
+      "ret5_pct": -3.3044,
+      "rsi14": 25.4463,
+      "sma20": 140.1745,
+      "sma50": 177.8826,
+      "zscore20": -1.3726
     }
   },
   "schema_version": 2,
