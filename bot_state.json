@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7784.51,
+    "last_equity": 7734.19,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 330.065,
-    "AMD": 478.035,
-    "MSFT": 442.63,
-    "NVDA": 132.335
+    "AAPL": 326.745,
+    "AMD": 480.735,
+    "MSFT": 431.655,
+    "NVDA": 133.825
   },
-  "last_run": "2026-12-17T09:31:52.290718-05:00",
+  "last_run": "2026-12-17T10:00:32.192242-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,64 +113,64 @@
         "Apple Begins Shipping Mac Mini Assembled in Houston"
       ],
       "news_score": 0,
-      "price": 330.065,
+      "price": 326.745,
       "prior20_high": 359.49,
-      "ret5_pct": -2.4919,
-      "rsi14": 16.8856,
-      "sma20": 345.296,
-      "sma50": 345.4995,
-      "zscore20": -1.5499
+      "ret5_pct": -3.4727,
+      "rsi14": 17.406,
+      "sma20": 345.34,
+      "sma50": 345.5171,
+      "zscore20": -1.9089
     },
     "AMD": {
       "news_headlines": [
+        "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
         "Deloitte and AMD Announce Strategic Relationship",
         "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities",
         "DZ Bank Adjusts AMD Fair Value Target",
-        "Jefferies Maintains Buy Rating on AMD",
-        "Stifel Maintains Buy Rating and $725 Price Target for AMD"
+        "Jefferies Maintains Buy Rating on AMD"
       ],
-      "news_score": -2,
-      "price": 478.035,
+      "news_score": -3,
+      "price": 480.735,
       "prior20_high": 554.99,
-      "ret5_pct": 13.7718,
-      "rsi14": 58.7345,
-      "sma20": 438.2845,
-      "sma50": 495.4427,
-      "zscore20": 1.5225
+      "ret5_pct": 14.4144,
+      "rsi14": 60.1764,
+      "sma20": 438.8095,
+      "sma50": 495.6527,
+      "zscore20": 1.5572
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
         "Microsoft Discloses Security Incidents Involving Azure AI Agents",
         "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
         "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign",
-        "Oracle Leases AI Chips Previously Used by Microsoft at a Premium",
-        "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure"
+        "Oracle Leases AI Chips Previously Used by Microsoft at a Premium"
       ],
-      "news_score": 1,
-      "price": 442.63,
+      "news_score": 2,
+      "price": 431.655,
       "prior20_high": 526.49,
-      "ret5_pct": 0.6595,
-      "rsi14": 28.8436,
-      "sma20": 464.5845,
-      "sma50": 503.1907,
-      "zscore20": -0.8599
+      "ret5_pct": -1.8364,
+      "rsi14": 29.6837,
+      "sma20": 464.66775,
+      "sma50": 503.224,
+      "zscore20": -1.298
     },
     "NVDA": {
       "news_headlines": [
+        "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
         "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
         "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
         "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
-        "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
-        "Tech Investor Dan Niles Liquidates NVIDIA Position"
+        "Rapid7 Integrates NVIDIA Garak into Metasploit Framework"
       ],
-      "news_score": 0,
-      "price": 132.335,
+      "news_score": -1,
+      "price": 133.825,
       "prior20_high": 171.47,
-      "ret5_pct": 3.8818,
-      "rsi14": 36.1606,
-      "sma20": 139.328,
-      "sma50": 175.8132,
-      "zscore20": -0.5173
+      "ret5_pct": 5.0514,
+      "rsi14": 37.6464,
+      "sma20": 139.4075,
+      "sma50": 175.845,
+      "zscore20": -0.4141
     }
   },
   "schema_version": 2,
