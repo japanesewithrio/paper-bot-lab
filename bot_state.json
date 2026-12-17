@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7358.91,
+    "last_equity": 7784.51,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-16",
+      "risk_date": "2026-12-17",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -45,7 +45,7 @@
       "positions": {},
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
-      "risk_date": "2026-12-16",
+      "risk_date": "2026-12-17",
       "starting_cash": 10000.0,
       "status": "COOLDOWN",
       "stop_reason": "peak drawdown >= 15%",
@@ -67,7 +67,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-16",
+      "risk_date": "2026-12-17",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -86,7 +86,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-16",
+      "risk_date": "2026-12-17",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -97,29 +97,29 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 324.54,
-    "AMD": 436.665,
-    "MSFT": 423.28,
-    "NVDA": 119.695
+    "AAPL": 330.065,
+    "AMD": 478.035,
+    "MSFT": 442.63,
+    "NVDA": 132.335
   },
-  "last_run": "2026-12-16T12:30:32.249938-05:00",
+  "last_run": "2026-12-17T09:31:52.290718-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes",
         "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
         "Apple Expands Siri AI Capabilities and Language Support",
         "UK Regulator Finds Apple Effectively Executing App Store Commitments",
-        "Apple Begins Shipping Mac Mini Assembled in Houston",
-        "Apple Begins Mac Mini Final Assembly in Houston"
+        "Apple Begins Shipping Mac Mini Assembled in Houston"
       ],
       "news_score": 0,
-      "price": 324.54,
+      "price": 330.065,
       "prior20_high": 359.49,
-      "ret5_pct": -4.9218,
-      "rsi14": 21.1424,
-      "sma20": 346.5255,
-      "sma50": 345.6769,
-      "zscore20": -2.4239
+      "ret5_pct": -2.4919,
+      "rsi14": 16.8856,
+      "sma20": 345.296,
+      "sma50": 345.4995,
+      "zscore20": -1.5499
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "Stifel Maintains Buy Rating and $725 Price Target for AMD"
       ],
       "news_score": -2,
-      "price": 436.665,
+      "price": 478.035,
       "prior20_high": 554.99,
-      "ret5_pct": 7.1755,
-      "rsi14": 55.6433,
-      "sma20": 440.19775,
-      "sma50": 498.5172,
-      "zscore20": -0.1103
+      "ret5_pct": 13.7718,
+      "rsi14": 58.7345,
+      "sma20": 438.2845,
+      "sma50": 495.4427,
+      "zscore20": 1.5225
     },
     "MSFT": {
       "news_headlines": [
@@ -147,30 +147,30 @@
         "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure"
       ],
       "news_score": 1,
-      "price": 423.28,
+      "price": 442.63,
       "prior20_high": 526.49,
-      "ret5_pct": -4.129,
-      "rsi14": 24.2149,
-      "sma20": 468.3925,
-      "sma50": 505.1378,
-      "zscore20": -1.7294
+      "ret5_pct": 0.6595,
+      "rsi14": 28.8436,
+      "sma20": 464.5845,
+      "sma50": 503.1907,
+      "zscore20": -0.8599
     },
     "NVDA": {
       "news_headlines": [
+        "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
+        "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
         "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
         "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
-        "Tech Investor Dan Niles Liquidates NVIDIA Position",
-        "Fontana Police Recover Over $200 Million in Stolen NVIDIA Chips",
-        "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings"
+        "Tech Investor Dan Niles Liquidates NVIDIA Position"
       ],
       "news_score": 0,
-      "price": 119.695,
+      "price": 132.335,
       "prior20_high": 171.47,
-      "ret5_pct": -4.5799,
-      "rsi14": 23.2778,
-      "sma20": 140.09375,
-      "sma50": 177.8503,
-      "zscore20": -1.4708
+      "ret5_pct": 3.8818,
+      "rsi14": 36.1606,
+      "sma20": 139.328,
+      "sma50": 175.8132,
+      "zscore20": -0.5173
     }
   },
   "schema_version": 2,
