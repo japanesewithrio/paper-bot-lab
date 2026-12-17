@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7890.67,
+    "last_equity": 7897.47,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,80 +97,80 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 328.8,
-    "AMD": 496.935,
-    "MSFT": 440.515,
-    "NVDA": 137.31
+    "AAPL": 328.825,
+    "AMD": 499.595,
+    "MSFT": 438.92,
+    "NVDA": 137.675
   },
-  "last_run": "2026-12-17T14:00:31.725579-05:00",
+  "last_run": "2026-12-17T14:30:32.434869-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple Launches Self Service Repair Program in India",
         "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes",
         "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
         "Apple Expands Siri AI Capabilities and Language Support",
-        "UK Regulator Finds Apple Effectively Executing App Store Commitments",
-        "Apple Begins Shipping Mac Mini Assembled in Houston"
+        "UK Regulator Finds Apple Effectively Executing App Store Commitments"
       ],
-      "news_score": 0,
-      "price": 328.8,
+      "news_score": 1,
+      "price": 328.825,
       "prior20_high": 359.49,
-      "ret5_pct": -2.8656,
-      "rsi14": 21.0994,
-      "sma20": 345.4545,
-      "sma50": 345.5629,
-      "zscore20": -1.7472
+      "ret5_pct": -2.8582,
+      "rsi14": 20.7434,
+      "sma20": 345.443,
+      "sma50": 345.5583,
+      "zscore20": -1.7397
     },
     "AMD": {
       "news_headlines": [
+        "Wells Fargo Maintains Buy Rating on Advanced Micro Devices",
         "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
         "Deloitte and AMD Announce Strategic Relationship",
         "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities",
-        "DZ Bank Adjusts AMD Fair Value Target",
-        "Jefferies Maintains Buy Rating on AMD"
+        "DZ Bank Adjusts AMD Fair Value Target"
       ],
       "news_score": -3,
-      "price": 496.935,
+      "price": 499.595,
       "prior20_high": 554.99,
-      "ret5_pct": 18.27,
-      "rsi14": 62.171,
-      "sma20": 439.60175,
-      "sma50": 495.9696,
-      "zscore20": 2.0145
+      "ret5_pct": 18.9031,
+      "rsi14": 62.0234,
+      "sma20": 439.54025,
+      "sma50": 495.945,
+      "zscore20": 2.1199
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft Joins US Government Voluntary AI Safety Agreement",
         "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
         "Microsoft Discloses Security Incidents Involving Azure AI Agents",
         "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
-        "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign",
-        "Oracle Leases AI Chips Previously Used by Microsoft at a Premium"
+        "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign"
       ],
       "news_score": 2,
-      "price": 440.515,
+      "price": 438.92,
       "prior20_high": 526.49,
-      "ret5_pct": 0.1785,
-      "rsi14": 32.1101,
-      "sma20": 464.91975,
-      "sma50": 503.3248,
-      "zscore20": -0.9698
+      "ret5_pct": -0.1842,
+      "rsi14": 31.5051,
+      "sma20": 464.85525,
+      "sma50": 503.299,
+      "zscore20": -1.0279
     },
     "NVDA": {
       "news_headlines": [
+        "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
         "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
         "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
         "House Judiciary Committee Democrat Demands Briefing on NVIDIA Investigation",
-        "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
-        "Rapid7 Integrates NVIDIA Garak into Metasploit Framework"
+        "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack"
       ],
-      "news_score": -1,
-      "price": 137.31,
+      "news_score": -2,
+      "price": 137.675,
       "prior20_high": 171.47,
-      "ret5_pct": 7.7871,
-      "rsi14": 40.8374,
-      "sma20": 139.59175,
-      "sma50": 175.9187,
-      "zscore20": -0.1699
+      "ret5_pct": 8.0736,
+      "rsi14": 41.0381,
+      "sma20": 139.604,
+      "sma50": 175.9236,
+      "zscore20": -0.1437
     }
   },
   "schema_version": 2,
