@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7895.06,
+    "last_equity": 7906.65,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 329.385,
-    "AMD": 498.99,
-    "MSFT": 440.4,
-    "NVDA": 136.61
+    "AAPL": 329.505,
+    "AMD": 496.785,
+    "MSFT": 441.14,
+    "NVDA": 138.105
   },
-  "last_run": "2026-12-17T13:00:32.064392-05:00",
+  "last_run": "2026-12-17T13:30:31.368511-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "Apple Begins Shipping Mac Mini Assembled in Houston"
       ],
       "news_score": 0,
-      "price": 329.385,
+      "price": 329.505,
       "prior20_high": 359.49,
-      "ret5_pct": -2.6928,
-      "rsi14": 21.6046,
-      "sma20": 345.471,
-      "sma50": 345.5695,
-      "zscore20": -1.6926
+      "ret5_pct": -2.6573,
+      "rsi14": 21.9152,
+      "sma20": 345.48125,
+      "sma50": 345.5736,
+      "zscore20": -1.6841
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "Jefferies Maintains Buy Rating on AMD"
       ],
       "news_score": -3,
-      "price": 498.99,
+      "price": 496.785,
       "prior20_high": 554.99,
-      "ret5_pct": 18.7591,
-      "rsi14": 61.8612,
-      "sma20": 439.47325,
-      "sma50": 495.9182,
-      "zscore20": 2.1114
+      "ret5_pct": 18.2343,
+      "rsi14": 62.2355,
+      "sma20": 439.62875,
+      "sma50": 495.9804,
+      "zscore20": 2.0042
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +147,13 @@
         "Oracle Leases AI Chips Previously Used by Microsoft at a Premium"
       ],
       "news_score": 2,
-      "price": 440.4,
+      "price": 441.14,
       "prior20_high": 526.49,
-      "ret5_pct": 0.1524,
-      "rsi14": 32.0217,
-      "sma20": 464.91025,
-      "sma50": 503.321,
-      "zscore20": -0.9736
+      "ret5_pct": 0.3207,
+      "rsi14": 32.3509,
+      "sma20": 464.94575,
+      "sma50": 503.3352,
+      "zscore20": -0.9469
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "Rapid7 Integrates NVIDIA Garak into Metasploit Framework"
       ],
       "news_score": -1,
-      "price": 136.61,
+      "price": 138.105,
       "prior20_high": 171.47,
-      "ret5_pct": 7.2376,
-      "rsi14": 40.038,
-      "sma20": 139.54375,
-      "sma50": 175.8995,
-      "zscore20": -0.2183
+      "ret5_pct": 8.4112,
+      "rsi14": 41.4352,
+      "sma20": 139.6285,
+      "sma50": 175.9334,
+      "zscore20": -0.1135
     }
   },
   "schema_version": 2,
