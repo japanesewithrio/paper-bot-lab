@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7923.29,
+    "last_equity": 7926.15,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -97,12 +97,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 328.53,
-    "AMD": 503.28,
-    "MSFT": 440.64,
-    "NVDA": 138.21
+    "AAPL": 328.505,
+    "AMD": 504.24,
+    "MSFT": 440.53,
+    "NVDA": 138.195
   },
-  "last_run": "2026-12-17T15:00:32.227948-05:00",
+  "last_run": "2026-12-17T15:25:08.327620-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -113,13 +113,13 @@
         "UK Regulator Finds Apple Effectively Executing App Store Commitments"
       ],
       "news_score": 1,
-      "price": 328.53,
+      "price": 328.505,
       "prior20_high": 359.49,
-      "ret5_pct": -2.9453,
-      "rsi14": 20.945,
-      "sma20": 345.4495,
-      "sma50": 345.5609,
-      "zscore20": -1.7734
+      "ret5_pct": -2.9527,
+      "rsi14": 20.6422,
+      "sma20": 345.43975,
+      "sma50": 345.557,
+      "zscore20": -1.7718
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "DZ Bank Adjusts AMD Fair Value Target"
       ],
       "news_score": -3,
-      "price": 503.28,
+      "price": 504.24,
       "prior20_high": 554.99,
-      "ret5_pct": 19.7801,
-      "rsi14": 62.4394,
-      "sma20": 439.71475,
-      "sma50": 496.0148,
-      "zscore20": 2.2143
+      "ret5_pct": 20.0086,
+      "rsi14": 62.5645,
+      "sma20": 439.768,
+      "sma50": 496.0361,
+      "zscore20": 2.2367
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +147,13 @@
         "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign"
       ],
       "news_score": 2,
-      "price": 440.64,
+      "price": 440.53,
       "prior20_high": 526.49,
-      "ret5_pct": 0.2069,
-      "rsi14": 32.3048,
-      "sma20": 464.94075,
-      "sma50": 503.3332,
-      "zscore20": -0.9664
+      "ret5_pct": 0.1819,
+      "rsi14": 32.2307,
+      "sma20": 464.93275,
+      "sma50": 503.33,
+      "zscore20": -0.9702
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack"
       ],
       "news_score": -2,
-      "price": 138.21,
+      "price": 138.195,
       "prior20_high": 171.47,
-      "ret5_pct": 8.4936,
-      "rsi14": 41.5397,
-      "sma20": 139.635,
-      "sma50": 175.936,
-      "zscore20": -0.1062
+      "ret5_pct": 8.4818,
+      "rsi14": 41.4875,
+      "sma20": 139.63175,
+      "sma50": 175.9347,
+      "zscore20": -0.1071
     }
   },
   "schema_version": 2,
