@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-12-17T15:30:32.178225-05:00
+Updated: 2026-12-18T09:31:01.964124-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -11,12 +11,12 @@ Updated: 2026-12-17T15:30:32.178225-05:00
 | 1 | BOT_D | ACTIVE | Conservative Confirmation | $9,830.15 | -1.70% | $9,830.15 | $10,051.61 | $-169.85 | $0.00 | — |
 | 2 | BOT_A | ACTIVE | Trend / Breakout | $9,674.23 | -3.26% | $9,674.23 | $10,000.00 | $-325.77 | $0.00 | — |
 | 3 | BOT_C | ACTIVE | News + Momentum | $9,110.68 | -8.89% | $9,110.68 | $10,007.62 | $-889.32 | $0.00 | — |
-| 4 | BOT_B | COOLDOWN | Dip / Mean Reversion | $8,374.65 | -16.25% | $8,374.65 | $10,009.55 | $-1,625.35 | $0.00 | — |
+| 4 | BOT_B | ACTIVE | Dip / Mean Reversion | $8,374.65 | -16.25% | $8,374.65 | $8,374.65 | $-1,625.35 | $0.00 | — |
 
-**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,925.63 (-20.74%)
+**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,925.93 (-20.74%)
 
-- BOT_D: -1.70% vs benchmark -20.74% → ahead by 19.05 points
-- BOT_A: -3.26% vs benchmark -20.74% → ahead by 17.49 points
+- BOT_D: -1.70% vs benchmark -20.74% → ahead by 19.04 points
+- BOT_A: -3.26% vs benchmark -20.74% → ahead by 17.48 points
 - BOT_C: -8.89% vs benchmark -20.74% → ahead by 11.85 points
 - BOT_B: -16.25% vs benchmark -20.74% → ahead by 4.49 points
 
@@ -32,14 +32,14 @@ Updated: 2026-12-17T15:30:32.178225-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $328.88 | $345.45 | $345.56 | 21.0 | -2.84% | $359.49 | -1.74 | +1 |
-| NVDA | $138.16 | $139.63 | $175.94 | 41.5 | 8.45% | $171.47 | -0.11 | -2 |
-| AMD | $503.99 | $439.77 | $496.04 | 62.6 | 19.95% | $554.99 | 2.23 | -3 |
-| MSFT | $440.11 | $464.91 | $503.32 | 32.0 | 0.09% | $526.49 | -0.99 | +2 |
+| AAPL | $329.66 | $344.51 | $345.36 | 26.5 | -0.88% | $359.49 | -1.48 | +2 |
+| NVDA | $136.28 | $139.13 | $174.04 | 38.9 | 10.32% | $171.47 | -0.21 | -3 |
+| AMD | $502.38 | $440.56 | $493.73 | 61.5 | 22.95% | $509.34 | 2.04 | -2 |
+| MSFT | $444.45 | $462.20 | $501.75 | 35.7 | 3.79% | $508.64 | -0.73 | +2 |
 
 ## Actions this run
 
-- No virtual trades this run.
+- BOT_B RESUMED after cooldown at $8,374.65
 
 ## Notes
 
