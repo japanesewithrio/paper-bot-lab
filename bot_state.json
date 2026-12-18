@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8084.79,
+    "last_equity": 8069.5,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,7 +36,7 @@
       "cash": 6280.98572353,
       "day_start_equity": 8374.64763137,
       "entry_paused_date": null,
-      "last_equity": 8414.57282734,
+      "last_equity": 8415.30050656,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
@@ -106,12 +106,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 337.185,
-    "AMD": 513.2,
-    "MSFT": 450.48,
-    "NVDA": 139.385
+    "AAPL": 337.3,
+    "AMD": 512.785,
+    "MSFT": 448.515,
+    "NVDA": 138.885
   },
-  "last_run": "2026-12-18T12:30:32.579089-05:00",
+  "last_run": "2026-12-18T13:00:32.450526-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -122,13 +122,13 @@
         "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory"
       ],
       "news_score": 2,
-      "price": 337.185,
+      "price": 337.3,
       "prior20_high": 359.49,
-      "ret5_pct": 1.3846,
-      "rsi14": 36.5982,
-      "sma20": 344.887,
-      "sma50": 345.509,
-      "zscore20": -0.7981
+      "ret5_pct": 1.4192,
+      "rsi14": 35.6736,
+      "sma20": 344.848,
+      "sma50": 345.4934,
+      "zscore20": -0.7798
     },
     "AMD": {
       "news_headlines": [
@@ -139,13 +139,13 @@
         "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities"
       ],
       "news_score": -2,
-      "price": 513.2,
+      "price": 512.785,
       "prior20_high": 514.86,
-      "ret5_pct": 25.5965,
-      "rsi14": 63.2418,
-      "sma20": 441.141,
-      "sma50": 493.9575,
-      "zscore20": 2.2786
+      "ret5_pct": 25.495,
+      "rsi14": 62.8827,
+      "sma20": 440.9835,
+      "sma50": 493.8945,
+      "zscore20": 2.2963
     },
     "MSFT": {
       "news_headlines": [
@@ -156,13 +156,13 @@
         "Microsoft Discloses Security Incidents Involving Azure AI Agents"
       ],
       "news_score": 2,
-      "price": 450.48,
+      "price": 448.515,
       "prior20_high": 508.64,
-      "ret5_pct": 5.1958,
-      "rsi14": 37.9172,
-      "sma20": 462.45425,
-      "sma50": 501.8534,
-      "zscore20": -0.4953
+      "ret5_pct": 4.7369,
+      "rsi14": 37.1847,
+      "sma20": 462.36725,
+      "sma50": 501.8186,
+      "zscore20": -0.5719
     },
     "NVDA": {
       "news_headlines": [
@@ -173,13 +173,13 @@
         "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls"
       ],
       "news_score": -3,
-      "price": 139.385,
+      "price": 138.885,
       "prior20_high": 171.47,
-      "ret5_pct": 12.8258,
-      "rsi14": 41.0381,
-      "sma20": 139.2835,
-      "sma50": 174.1037,
-      "zscore20": 0.0076
+      "ret5_pct": 12.4211,
+      "rsi14": 40.4612,
+      "sma20": 139.2485,
+      "sma50": 174.0897,
+      "zscore20": -0.0272
     }
   },
   "schema_version": 2,
