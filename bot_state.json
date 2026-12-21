@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8125.03,
+    "last_equity": 8163.86,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,12 +36,12 @@
       "cash": 6280.98572353,
       "day_start_equity": 8412.95927777,
       "entry_paused_date": null,
-      "last_equity": 8432.41678728,
+      "last_equity": 8436.24501273,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
       },
-      "peak_equity": 8432.41678728,
+      "peak_equity": 8436.24501273,
       "positions": {
         "AAPL": {
           "avg_price": 330.875355,
@@ -66,7 +66,7 @@
       "cash": 6833.00905171,
       "day_start_equity": 9110.67873561,
       "entry_paused_date": null,
-      "last_equity": 9109.54046991,
+      "last_equity": 9122.39680261,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-12-04",
@@ -114,36 +114,36 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 340.005,
-    "AMD": 498.685,
-    "MSFT": 462.165,
-    "NVDA": 141.315
+    "AAPL": 340.61,
+    "AMD": 499.19,
+    "MSFT": 464.775,
+    "NVDA": 143.22
   },
-  "last_run": "2026-12-21T10:00:32.034899-05:00",
+  "last_run": "2026-12-21T10:31:03.987732-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
         "Federal Judge Reduces Apple's Patent Damages Award to $2"
       ],
       "news_score": 0,
-      "price": 340.005,
+      "price": 340.61,
       "prior20_high": 359.49,
-      "ret5_pct": 3.766,
-      "rsi14": 39.6949,
-      "sma20": 344.70925,
-      "sma50": 345.5765,
-      "zscore20": -0.4845
+      "ret5_pct": 3.9507,
+      "rsi14": 40.5101,
+      "sma20": 344.74675,
+      "sma50": 345.5915,
+      "zscore20": -0.4268
     },
     "AMD": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 498.685,
+      "price": 499.19,
       "prior20_high": 515.63,
-      "ret5_pct": 19.9382,
-      "rsi14": 55.5949,
-      "sma20": 444.76175,
-      "sma50": 491.7346,
-      "zscore20": 1.6072
+      "ret5_pct": 20.0596,
+      "rsi14": 56.062,
+      "sma20": 444.88825,
+      "sma50": 491.7852,
+      "zscore20": 1.6087
     },
     "MSFT": {
       "news_headlines": [
@@ -154,13 +154,13 @@
         "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth"
       ],
       "news_score": 3,
-      "price": 462.165,
+      "price": 464.775,
       "prior20_high": 508.64,
-      "ret5_pct": 9.4296,
-      "rsi14": 45.5402,
-      "sma20": 461.396,
-      "sma50": 500.433,
-      "zscore20": 0.0327
+      "ret5_pct": 10.0476,
+      "rsi14": 46.5125,
+      "sma20": 461.5325,
+      "sma50": 500.4876,
+      "zscore20": 0.1376
     },
     "NVDA": {
       "news_headlines": [
@@ -171,13 +171,13 @@
         "US Senate Passes AI Chip Export-Control Package"
       ],
       "news_score": 0,
-      "price": 141.315,
+      "price": 143.22,
       "prior20_high": 171.47,
-      "ret5_pct": 18.533,
-      "rsi14": 38.7432,
-      "sma20": 140.1435,
-      "sma50": 172.3737,
-      "zscore20": 0.0903
+      "ret5_pct": 20.1309,
+      "rsi14": 40.4695,
+      "sma20": 140.2515,
+      "sma50": 172.4169,
+      "zscore20": 0.2285
     }
   },
   "schema_version": 2,
