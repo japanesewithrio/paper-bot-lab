@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8091.24,
+    "last_equity": 8175.88,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-18",
+      "risk_date": "2026-12-21",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -34,9 +34,9 @@
     },
     "BOT_B": {
       "cash": 6280.98572353,
-      "day_start_equity": 8374.64763137,
+      "day_start_equity": 8412.95927777,
       "entry_paused_date": null,
-      "last_equity": 8412.95927777,
+      "last_equity": 8421.43832257,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
@@ -54,7 +54,7 @@
       "realized_pl": -1625.3523687,
       "resume_on": "2026-12-18",
       "risk_base": 8374.64763137,
-      "risk_date": "2026-12-18",
+      "risk_date": "2026-12-21",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -76,7 +76,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -889.3212489,
-      "risk_date": "2026-12-18",
+      "risk_date": "2026-12-21",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -95,7 +95,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-18",
+      "risk_date": "2026-12-21",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -106,80 +106,70 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 336.93,
-    "AMD": 511.23,
-    "MSFT": 452.58,
-    "NVDA": 139.96
+    "AAPL": 338.27,
+    "AMD": 505.515,
+    "MSFT": 461.89,
+    "NVDA": 144.98
   },
-  "last_run": "2026-12-18T15:30:32.654021-05:00",
+  "last_run": "2026-12-21T09:31:00.934036-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
-        "Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
-        "00x Expands Research Farm Using Apple Mac mini M4 Computers",
-        "Apple Launches Self Service Repair Program in India",
-        "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes",
-        "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory"
+        "Federal Judge Reduces Apple's Patent Damages Award to $2"
       ],
-      "news_score": 2,
-      "price": 336.93,
+      "news_score": 0,
+      "price": 338.27,
       "prior20_high": 359.49,
-      "ret5_pct": 1.308,
-      "rsi14": 35.4987,
-      "sma20": 344.84075,
-      "sma50": 345.4905,
-      "zscore20": -0.8168
+      "ret5_pct": 3.2365,
+      "rsi14": 37.6323,
+      "sma20": 344.61875,
+      "sma50": 345.5403,
+      "zscore20": -0.6504
     },
     "AMD": {
-      "news_headlines": [
-        "Advanced Micro Devices Insider Sold Shares Worth $4,165,304",
-        "Wells Fargo Maintains Buy Rating on Advanced Micro Devices",
-        "AMD Shares Rally Following Reports of Potential Easing of U.S. Chip Export Restrictions to China",
-        "Deloitte and AMD Announce Strategic Relationship",
-        "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities"
-      ],
-      "news_score": -2,
-      "price": 511.23,
+      "news_headlines": [],
+      "news_score": 0,
+      "price": 505.515,
       "prior20_high": 515.63,
-      "ret5_pct": 25.1144,
-      "rsi14": 63.006,
-      "sma20": 441.03725,
-      "sma50": 493.916,
-      "zscore20": 2.2363
+      "ret5_pct": 21.5809,
+      "rsi14": 57.5174,
+      "sma20": 445.26925,
+      "sma50": 491.9376,
+      "zscore20": 1.7507
     },
     "MSFT": {
       "news_headlines": [
-        "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
-        "Microsoft Issues Security Guidance on Agentic AI Cyberattacks",
-        "Microsoft Joins US Government Voluntary AI Safety Agreement",
-        "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
-        "Microsoft Discloses Security Incidents Involving Azure AI Agents"
+        "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
+        "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models",
+        "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
+        "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter",
+        "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth"
       ],
-      "news_score": 2,
-      "price": 452.58,
+      "news_score": 3,
+      "price": 461.89,
       "prior20_high": 508.64,
-      "ret5_pct": 5.6862,
-      "rsi14": 39.0647,
-      "sma20": 462.59475,
-      "sma50": 501.9096,
-      "zscore20": -0.4154
+      "ret5_pct": 9.3645,
+      "rsi14": 45.5982,
+      "sma20": 461.404,
+      "sma50": 500.4362,
+      "zscore20": 0.0206
     },
     "NVDA": {
       "news_headlines": [
-        "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
-        "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
-        "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
-        "Commerce Department Discloses Timeline of NVIDIA-Megaspeed Investigation",
-        "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls"
+        "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+        "Activist Investors Propose Board Changes at NVIDIA",
+        "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+        "NVIDIA Partners with Sheba Medical Center to Launch AI Research Hub in Israel",
+        "US Senate Passes AI Chip Export-Control Package"
       ],
-      "news_score": -3,
-      "price": 139.96,
+      "news_score": 0,
+      "price": 144.98,
       "prior20_high": 171.47,
-      "ret5_pct": 13.2912,
-      "rsi14": 41.5758,
-      "sma20": 139.31675,
-      "sma50": 174.117,
-      "zscore20": 0.0482
+      "ret5_pct": 21.6071,
+      "rsi14": 41.9658,
+      "sma20": 140.34375,
+      "sma50": 172.4538,
+      "zscore20": 0.3562
     }
   },
   "schema_version": 2,
