@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8127.8,
+    "last_equity": 8129.86,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,7 +36,7 @@
       "cash": 6280.98572353,
       "day_start_equity": 8412.95927777,
       "entry_paused_date": null,
-      "last_equity": 8436.68794791,
+      "last_equity": 8437.66873294,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
@@ -106,36 +106,36 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 340.68,
-    "AMD": 498.635,
-    "MSFT": 461.25,
-    "NVDA": 141.53
+    "AAPL": 340.835,
+    "AMD": 496.65,
+    "MSFT": 461.91,
+    "NVDA": 142.05
   },
-  "last_run": "2026-12-21T12:30:31.878199-05:00",
+  "last_run": "2026-12-21T13:00:32.766445-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
         "Federal Judge Reduces Apple's Patent Damages Award to $2"
       ],
       "news_score": 0,
-      "price": 340.68,
+      "price": 340.835,
       "prior20_high": 359.49,
-      "ret5_pct": 3.972,
-      "rsi14": 39.122,
-      "sma20": 344.6835,
-      "sma50": 345.5662,
-      "zscore20": -0.4118
+      "ret5_pct": 4.0193,
+      "rsi14": 40.6918,
+      "sma20": 344.75525,
+      "sma50": 345.5949,
+      "zscore20": -0.4046
     },
     "AMD": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 498.635,
+      "price": 496.65,
       "prior20_high": 515.63,
-      "ret5_pct": 19.9262,
-      "rsi14": 55.6187,
-      "sma20": 444.76825,
-      "sma50": 491.7372,
-      "zscore20": 1.6051
+      "ret5_pct": 19.4488,
+      "rsi14": 55.6664,
+      "sma20": 444.78125,
+      "sma50": 491.7424,
+      "zscore20": 1.5446
     },
     "MSFT": {
       "news_headlines": [
@@ -145,13 +145,13 @@
         "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter"
       ],
       "news_score": 2,
-      "price": 461.25,
+      "price": 461.91,
       "prior20_high": 508.64,
-      "ret5_pct": 9.213,
-      "rsi14": 45.2669,
-      "sma20": 461.3585,
-      "sma50": 500.418,
-      "zscore20": -0.0046
+      "ret5_pct": 9.3692,
+      "rsi14": 45.5475,
+      "sma20": 461.397,
+      "sma50": 500.4334,
+      "zscore20": 0.0218
     },
     "NVDA": {
       "news_headlines": [
@@ -162,13 +162,13 @@
         "US Senate Passes AI Chip Export-Control Package"
       ],
       "news_score": 0,
-      "price": 141.53,
+      "price": 142.05,
       "prior20_high": 171.47,
-      "ret5_pct": 18.7133,
-      "rsi14": 39.1124,
-      "sma20": 140.17175,
-      "sma50": 172.385,
-      "zscore20": 0.1047
+      "ret5_pct": 19.1495,
+      "rsi14": 39.5873,
+      "sma20": 140.19925,
+      "sma50": 172.396,
+      "zscore20": 0.1426
     }
   },
   "schema_version": 2,
