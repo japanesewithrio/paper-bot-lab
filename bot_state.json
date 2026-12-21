@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8149.51,
+    "last_equity": 8132.9,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,12 +36,12 @@
       "cash": 6280.98572353,
       "day_start_equity": 8412.95927777,
       "entry_paused_date": null,
-      "last_equity": 8429.88572914,
+      "last_equity": 8437.66873294,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
       },
-      "peak_equity": 8436.24501273,
+      "peak_equity": 8437.66873294,
       "positions": {
         "AAPL": {
           "avg_price": 330.875355,
@@ -66,7 +66,7 @@
       "cash": 6833.00905171,
       "day_start_equity": 9110.67873561,
       "entry_paused_date": null,
-      "last_equity": 9123.70213907,
+      "last_equity": 9125.20450745,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-12-04",
@@ -114,53 +114,52 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 339.605,
-    "AMD": 499.565,
-    "MSFT": 465.04,
-    "NVDA": 142.31
+    "AAPL": 340.835,
+    "AMD": 494.635,
+    "MSFT": 465.345,
+    "NVDA": 141.54
   },
-  "last_run": "2026-12-21T11:00:33.105774-05:00",
+  "last_run": "2026-12-21T11:30:32.695538-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
         "Federal Judge Reduces Apple's Patent Damages Award to $2"
       ],
       "news_score": 0,
-      "price": 339.605,
+      "price": 340.835,
       "prior20_high": 359.49,
-      "ret5_pct": 3.644,
-      "rsi14": 41.3766,
-      "sma20": 344.78775,
-      "sma50": 345.6079,
-      "zscore20": -0.5356
+      "ret5_pct": 4.0193,
+      "rsi14": 40.7982,
+      "sma20": 344.76025,
+      "sma50": 345.5969,
+      "zscore20": -0.4052
     },
     "AMD": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 499.565,
+      "price": 494.635,
       "prior20_high": 515.63,
-      "ret5_pct": 20.1498,
-      "rsi14": 55.9412,
-      "sma20": 444.85575,
-      "sma50": 491.7722,
-      "zscore20": 1.6234
+      "ret5_pct": 18.9641,
+      "rsi14": 55.1499,
+      "sma20": 444.63925,
+      "sma50": 491.6856,
+      "zscore20": 1.4986
     },
     "MSFT": {
       "news_headlines": [
         "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models",
         "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
-        "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter",
-        "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth"
+        "Microsoft 365 Copilot Paid Seat Growth Slows in September Quarter"
       ],
-      "news_score": 3,
-      "price": 465.04,
+      "news_score": 2,
+      "price": 465.345,
       "prior20_high": 508.64,
-      "ret5_pct": 10.1103,
-      "rsi14": 46.7407,
-      "sma20": 461.56525,
-      "sma50": 500.5007,
-      "zscore20": 0.1475
+      "ret5_pct": 10.1826,
+      "rsi14": 46.7216,
+      "sma20": 461.5625,
+      "sma50": 500.4996,
+      "zscore20": 0.1605
     },
     "NVDA": {
       "news_headlines": [
@@ -171,13 +170,13 @@
         "US Senate Passes AI Chip Export-Control Package"
       ],
       "news_score": 0,
-      "price": 142.31,
+      "price": 141.54,
       "prior20_high": 171.47,
-      "ret5_pct": 19.3676,
-      "rsi14": 40.1012,
-      "sma20": 140.2295,
-      "sma50": 172.4081,
-      "zscore20": 0.1602
+      "ret5_pct": 18.7217,
+      "rsi14": 39.195,
+      "sma20": 140.1765,
+      "sma50": 172.3869,
+      "zscore20": 0.1051
     }
   },
   "schema_version": 2,
