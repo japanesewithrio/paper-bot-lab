@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7994.85,
+    "last_equity": 7959.92,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,7 +36,7 @@
       "cash": 6280.98572353,
       "day_start_equity": 8442.85740214,
       "entry_paused_date": null,
-      "last_equity": 8459.56238592,
+      "last_equity": 8448.71047411,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
@@ -63,34 +63,26 @@
       "trade_count": 17
     },
     "BOT_C": {
-      "cash": 6827.92301447,
+      "cash": 9095.15198651,
       "day_start_equity": 9103.89735262,
       "entry_paused_date": null,
-      "last_equity": 9114.20021541,
+      "last_equity": 9095.15198651,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-12-04",
-        "MSFT": "2026-12-21",
+        "MSFT": "2026-12-22",
         "NVDA": "2026-10-07"
       },
       "peak_equity": 10007.62053054,
-      "positions": {
-        "MSFT": {
-          "avg_price": 460.555162,
-          "entry_notional": 2275.97,
-          "entry_time": "2026-12-22T10:00:32.724565-05:00",
-          "imported": false,
-          "qty": 4.941806158
-        }
-      },
-      "realized_pl": -896.10262944,
+      "positions": {},
+      "realized_pl": -904.84799307,
       "risk_date": "2026-12-22",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
       "stopped_at": null,
       "strategy": "News + Momentum",
-      "trade_count": 35
+      "trade_count": 36
     },
     "BOT_D": {
       "cash": 9830.15339702,
@@ -114,12 +106,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.295,
-    "AMD": 470.89,
-    "MSFT": 462.64,
-    "NVDA": 135.93
+    "AAPL": 342.58,
+    "AMD": 470.585,
+    "MSFT": 459.015,
+    "NVDA": 135.56
   },
-  "last_run": "2026-12-22T10:30:32.263055-05:00",
+  "last_run": "2026-12-22T11:00:32.910677-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -129,13 +121,13 @@
         "Apple Expands AirPods Hearing Aid Support to Mexico"
       ],
       "news_score": 0,
-      "price": 344.295,
+      "price": 342.58,
       "prior20_high": 359.49,
-      "ret5_pct": 5.4438,
-      "rsi14": 44.2629,
-      "sma20": 344.55575,
-      "sma50": 345.6822,
-      "zscore20": -0.0271
+      "ret5_pct": 4.9185,
+      "rsi14": 42.1312,
+      "sma20": 344.447,
+      "sma50": 345.6387,
+      "zscore20": -0.194
     },
     "AMD": {
       "news_headlines": [
@@ -143,13 +135,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": -1,
-      "price": 470.89,
+      "price": 470.585,
       "prior20_high": 515.63,
-      "ret5_pct": 3.7363,
-      "rsi14": 52.0078,
-      "sma20": 446.004,
-      "sma50": 489.4051,
-      "zscore20": 0.7199
+      "ret5_pct": 3.6691,
+      "rsi14": 51.6569,
+      "sma20": 445.89375,
+      "sma50": 489.361,
+      "zscore20": 0.7159
     },
     "MSFT": {
       "news_headlines": [
@@ -158,13 +150,13 @@
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
       ],
       "news_score": 1,
-      "price": 462.64,
+      "price": 459.015,
       "prior20_high": 501.75,
-      "ret5_pct": 9.7239,
-      "rsi14": 44.9593,
-      "sma20": 459.68675,
-      "sma50": 498.7866,
-      "zscore20": 0.1318
+      "ret5_pct": 8.8642,
+      "rsi14": 43.8449,
+      "sma20": 459.53575,
+      "sma50": 498.7262,
+      "zscore20": -0.0232
     },
     "NVDA": {
       "news_headlines": [
@@ -175,13 +167,13 @@
         "Activist Investors Propose Board Changes at NVIDIA"
       ],
       "news_score": -2,
-      "price": 135.93,
+      "price": 135.56,
       "prior20_high": 159.975,
-      "ret5_pct": 10.4583,
-      "rsi14": 38.7564,
-      "sma20": 138.70875,
-      "sma50": 170.5743,
-      "zscore20": -0.2384
+      "ret5_pct": 10.1576,
+      "rsi14": 38.4047,
+      "sma20": 138.6765,
+      "sma50": 170.5614,
+      "zscore20": -0.2672
     }
   },
   "schema_version": 2,
@@ -955,6 +947,17 @@
       "reason": "News + Momentum entry rule satisfied",
       "symbol": "MSFT",
       "timestamp": "2026-12-22T10:00:32.724565-05:00"
+    },
+    {
+      "action": "SELL",
+      "bot": "BOT_C",
+      "fill_price": 458.785493,
+      "notional": 2267.23,
+      "qty": 4.941806158,
+      "realized_pl": -8.75,
+      "reason": "price<SMA20",
+      "symbol": "MSFT",
+      "timestamp": "2026-12-22T11:00:32.910677-05:00"
     }
   ]
 }
