@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7940.8,
+    "last_equity": 7898.68,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,7 +36,7 @@
       "cash": 6280.98572353,
       "day_start_equity": 8442.85740214,
       "entry_paused_date": null,
-      "last_equity": 8447.31839213,
+      "last_equity": 8435.6122482,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
@@ -106,12 +106,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 342.36,
-    "AMD": 469.52,
-    "MSFT": 456.785,
-    "NVDA": 135.29
+    "AAPL": 340.51,
+    "AMD": 466.075,
+    "MSFT": 456.275,
+    "NVDA": 134.09
   },
-  "last_run": "2026-12-22T12:00:33.905247-05:00",
+  "last_run": "2026-12-22T12:30:31.809470-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -121,13 +121,13 @@
         "Apple Expands AirPods Hearing Aid Support to Mexico"
       ],
       "news_score": 0,
-      "price": 342.36,
+      "price": 340.51,
       "prior20_high": 359.49,
-      "ret5_pct": 4.8512,
-      "rsi14": 42.0241,
-      "sma20": 344.44175,
-      "sma50": 345.6366,
-      "zscore20": -0.2162
+      "ret5_pct": 4.2846,
+      "rsi14": 41.1591,
+      "sma20": 344.38425,
+      "sma50": 345.6136,
+      "zscore20": -0.4017
     },
     "AMD": {
       "news_headlines": [
@@ -135,13 +135,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": -1,
-      "price": 469.52,
+      "price": 466.075,
       "prior20_high": 515.63,
-      "ret5_pct": 3.4345,
-      "rsi14": 51.9998,
-      "sma20": 446.0015,
-      "sma50": 489.4041,
-      "zscore20": 0.6804
+      "ret5_pct": 2.6755,
+      "rsi14": 51.2819,
+      "sma20": 445.77425,
+      "sma50": 489.3132,
+      "zscore20": 0.5898
     },
     "MSFT": {
       "news_headlines": [
@@ -150,13 +150,13 @@
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
       ],
       "news_score": 1,
-      "price": 456.785,
+      "price": 456.275,
       "prior20_high": 501.75,
-      "ret5_pct": 8.3353,
-      "rsi14": 43.281,
-      "sma20": 459.4405,
-      "sma50": 498.6881,
-      "zscore20": -0.1185
+      "ret5_pct": 8.2144,
+      "rsi14": 43.1195,
+      "sma20": 459.41275,
+      "sma50": 498.677,
+      "zscore20": -0.14
     },
     "NVDA": {
       "news_headlines": [
@@ -167,13 +167,13 @@
         "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China"
       ],
       "news_score": -2,
-      "price": 135.29,
+      "price": 134.09,
       "prior20_high": 159.975,
-      "ret5_pct": 9.9382,
-      "rsi14": 38.4074,
-      "sma20": 138.67675,
-      "sma50": 170.5615,
-      "zscore20": -0.2903
+      "ret5_pct": 8.9631,
+      "rsi14": 37.7463,
+      "sma20": 138.6145,
+      "sma50": 170.5366,
+      "zscore20": -0.3872
     }
   },
   "schema_version": 2,
