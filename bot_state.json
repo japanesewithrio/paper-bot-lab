@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7959.07,
+    "last_equity": 7949.55,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -36,7 +36,7 @@
       "cash": 6280.98572353,
       "day_start_equity": 8442.85740214,
       "entry_paused_date": null,
-      "last_equity": 8444.62914285,
+      "last_equity": 8437.19415954,
       "last_exit_date": {
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
@@ -106,28 +106,29 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 341.935,
-    "AMD": 472.93,
-    "MSFT": 458.06,
-    "NVDA": 135.5
+    "AAPL": 340.76,
+    "AMD": 473.63,
+    "MSFT": 457.585,
+    "NVDA": 135.38
   },
-  "last_run": "2026-12-22T14:00:32.215811-05:00",
+  "last_run": "2026-12-22T14:30:32.547863-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple Releases Security Updates for iOS and iPadOS",
         "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
         "Apple Siri Settlement Claims Open for iPhone Owners",
         "Apple Releases macOS Security Updates",
         "Apple Expands AirPods Hearing Aid Support to Mexico"
       ],
       "news_score": 0,
-      "price": 341.935,
+      "price": 340.76,
       "prior20_high": 359.49,
-      "ret5_pct": 4.721,
-      "rsi14": 41.8775,
-      "sma20": 344.43375,
-      "sma50": 345.6334,
-      "zscore20": -0.2595
+      "ret5_pct": 4.3611,
+      "rsi14": 41.5624,
+      "sma20": 344.41225,
+      "sma50": 345.6248,
+      "zscore20": -0.379
     },
     "AMD": {
       "news_headlines": [
@@ -135,28 +136,29 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": -1,
-      "price": 472.93,
+      "price": 473.63,
       "prior20_high": 515.63,
-      "ret5_pct": 4.1857,
-      "rsi14": 52.4529,
-      "sma20": 446.14175,
-      "sma50": 489.4602,
-      "zscore20": 0.7726
+      "ret5_pct": 4.3399,
+      "rsi14": 52.4709,
+      "sma20": 446.14725,
+      "sma50": 489.4624,
+      "zscore20": 0.7926
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft Reports Ongoing Xbox Live Outage",
         "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
         "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
       ],
       "news_score": 1,
-      "price": 458.06,
+      "price": 457.585,
       "prior20_high": 501.75,
-      "ret5_pct": 8.6377,
-      "rsi14": 43.6404,
-      "sma20": 459.5015,
-      "sma50": 498.7125,
-      "zscore20": -0.0643
+      "ret5_pct": 8.525,
+      "rsi14": 43.5042,
+      "sma20": 459.4785,
+      "sma50": 498.7033,
+      "zscore20": -0.0845
     },
     "NVDA": {
       "news_headlines": [
@@ -167,13 +169,13 @@
         "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China"
       ],
       "news_score": -2,
-      "price": 135.5,
+      "price": 135.38,
       "prior20_high": 159.975,
-      "ret5_pct": 10.1089,
-      "rsi14": 38.4887,
-      "sma20": 138.68425,
-      "sma50": 170.5645,
-      "zscore20": -0.273
+      "ret5_pct": 10.0114,
+      "rsi14": 38.4209,
+      "sma20": 138.678,
+      "sma50": 170.562,
+      "zscore20": -0.2827
     }
   },
   "schema_version": 2,
