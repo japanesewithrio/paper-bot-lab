@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7905.29,
+    "last_equity": 7991.45,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -56,10 +56,10 @@
       "trade_count": 18
     },
     "BOT_C": {
-      "cash": 9095.15198651,
+      "cash": 6821.36398988,
       "day_start_equity": 9095.15198651,
       "entry_paused_date": null,
-      "last_equity": 9095.15198651,
+      "last_equity": 9094.01566066,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-12-04",
@@ -67,7 +67,15 @@
         "NVDA": "2026-10-07"
       },
       "peak_equity": 10007.62053054,
-      "positions": {},
+      "positions": {
+        "MSFT": {
+          "avg_price": 459.08943,
+          "entry_notional": 2273.79,
+          "entry_time": "2026-12-23T10:00:31.637227-05:00",
+          "imported": false,
+          "qty": 4.9528214941
+        }
+      },
       "realized_pl": -904.84799307,
       "risk_date": "2026-12-23",
       "starting_cash": 10000.0,
@@ -75,7 +83,7 @@
       "stop_reason": null,
       "stopped_at": null,
       "strategy": "News + Momentum",
-      "trade_count": 36
+      "trade_count": 37
     },
     "BOT_D": {
       "cash": 9830.15339702,
@@ -99,12 +107,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 345.0,
-    "AMD": 471.255,
-    "MSFT": 446.84,
-    "NVDA": 133.875
+    "AAPL": 342.51,
+    "AMD": 477.815,
+    "MSFT": 458.86,
+    "NVDA": 136.015
   },
-  "last_run": "2026-12-23T09:31:00.570959-05:00",
+  "last_run": "2026-12-23T10:00:31.637227-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +123,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 345.0,
+      "price": 342.51,
       "prior20_high": 359.49,
-      "ret5_pct": 4.9653,
-      "rsi14": 44.1051,
-      "sma20": 343.73375,
-      "sma50": 345.6116,
-      "zscore20": 0.1348
+      "ret5_pct": 4.2077,
+      "rsi14": 45.9709,
+      "sma20": 343.83525,
+      "sma50": 345.6522,
+      "zscore20": -0.1414
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +138,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 471.255,
+      "price": 477.815,
       "prior20_high": 515.63,
-      "ret5_pct": -7.0778,
-      "rsi14": 46.6233,
-      "sma20": 449.13625,
-      "sma50": 486.8108,
-      "zscore20": 0.6452
+      "ret5_pct": -5.7843,
+      "rsi14": 47.5782,
+      "sma20": 449.423,
+      "sma50": 486.9255,
+      "zscore20": 0.8233
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +155,13 @@
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
       ],
       "news_score": 1,
-      "price": 446.84,
+      "price": 458.86,
       "prior20_high": 500.2,
-      "ret5_pct": 1.6793,
-      "rsi14": 45.7455,
-      "sma20": 457.49525,
-      "sma50": 496.9628,
-      "zscore20": -0.5128
+      "ret5_pct": 4.4145,
+      "rsi14": 47.1384,
+      "sma20": 457.69925,
+      "sma50": 497.0444,
+      "zscore20": 0.0559
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +172,13 @@
         "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook"
       ],
       "news_score": -2,
-      "price": 133.875,
+      "price": 136.015,
       "prior20_high": 159.975,
-      "ret5_pct": -2.8378,
-      "rsi14": 38.4995,
-      "sma20": 137.59025,
-      "sma50": 168.6665,
-      "zscore20": -0.3365
+      "ret5_pct": -1.2846,
+      "rsi14": 39.7908,
+      "sma20": 137.6785,
+      "sma50": 168.7018,
+      "zscore20": -0.1509
     }
   },
   "schema_version": 2,
@@ -966,6 +974,17 @@
       "reason": "mean reversion to SMA20",
       "symbol": "AAPL",
       "timestamp": "2026-12-23T09:31:00.570959-05:00"
+    },
+    {
+      "action": "BUY",
+      "bot": "BOT_C",
+      "fill_price": 459.08943,
+      "notional": 2273.79,
+      "qty": 4.9528214941,
+      "realized_pl": 0.0,
+      "reason": "News + Momentum entry rule satisfied",
+      "symbol": "MSFT",
+      "timestamp": "2026-12-23T10:00:31.637227-05:00"
     }
   ]
 }
