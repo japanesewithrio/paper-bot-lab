@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7938.37,
+    "last_equity": 7905.29,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-22",
+      "risk_date": "2026-12-23",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -33,38 +33,31 @@
       "trade_count": 6
     },
     "BOT_B": {
-      "cash": 6280.98572353,
-      "day_start_equity": 8442.85740214,
+      "cash": 8462.93185708,
+      "day_start_equity": 8443.83818718,
       "entry_paused_date": null,
-      "last_equity": 8443.83818718,
+      "last_equity": 8462.93185708,
       "last_exit_date": {
+        "AAPL": "2026-12-23",
         "AMD": "2026-11-05",
         "NVDA": "2026-11-20"
       },
-      "peak_equity": 8459.56238592,
-      "positions": {
-        "AAPL": {
-          "avg_price": 330.875355,
-          "entry_notional": 2093.66,
-          "entry_time": "2026-12-18T10:00:32.660135-05:00",
-          "imported": false,
-          "qty": 6.3276453692
-        }
-      },
-      "realized_pl": -1625.3523687,
+      "peak_equity": 8462.93185708,
+      "positions": {},
+      "realized_pl": -1537.068143,
       "resume_on": "2026-12-18",
       "risk_base": 8374.64763137,
-      "risk_date": "2026-12-22",
+      "risk_date": "2026-12-23",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
       "stopped_at": "2026-11-20T15:52:05.563367-05:00",
       "strategy": "Dip / Mean Reversion",
-      "trade_count": 17
+      "trade_count": 18
     },
     "BOT_C": {
       "cash": 9095.15198651,
-      "day_start_equity": 9103.89735262,
+      "day_start_equity": 9095.15198651,
       "entry_paused_date": null,
       "last_equity": 9095.15198651,
       "last_exit_date": {
@@ -76,7 +69,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -904.84799307,
-      "risk_date": "2026-12-22",
+      "risk_date": "2026-12-23",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -95,7 +88,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-22",
+      "risk_date": "2026-12-23",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -106,43 +99,44 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 341.81,
-    "AMD": 470.185,
-    "MSFT": 456.915,
-    "NVDA": 135.145
+    "AAPL": 345.0,
+    "AMD": 471.255,
+    "MSFT": 446.84,
+    "NVDA": 133.875
   },
-  "last_run": "2026-12-22T15:30:32.101795-05:00",
+  "last_run": "2026-12-23T09:31:00.570959-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
         "Apple Releases Security Updates for iOS and iPadOS",
         "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
         "Apple Siri Settlement Claims Open for iPhone Owners",
-        "Apple Releases macOS Security Updates",
-        "Apple Expands AirPods Hearing Aid Support to Mexico"
+        "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 341.81,
+      "price": 345.0,
       "prior20_high": 359.49,
-      "ret5_pct": 4.6827,
-      "rsi14": 41.767,
-      "sma20": 344.42625,
-      "sma50": 345.6304,
-      "zscore20": -0.2716
+      "ret5_pct": 4.9653,
+      "rsi14": 44.1051,
+      "sma20": 343.73375,
+      "sma50": 345.6116,
+      "zscore20": 0.1348
     },
     "AMD": {
       "news_headlines": [
+        "HCLTech Launches AMD AI Factory Hub in Chennai",
         "Mizuho Adjusts Price Target on Advanced Micro Devices to $620 From $610",
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
-      "news_score": -1,
-      "price": 470.185,
+      "news_score": 0,
+      "price": 471.255,
       "prior20_high": 515.63,
-      "ret5_pct": 3.5809,
-      "rsi14": 51.9398,
-      "sma20": 445.98275,
-      "sma50": 489.3966,
-      "zscore20": 0.7004
+      "ret5_pct": -7.0778,
+      "rsi14": 46.6233,
+      "sma20": 449.13625,
+      "sma50": 486.8108,
+      "zscore20": 0.6452
     },
     "MSFT": {
       "news_headlines": [
@@ -153,30 +147,30 @@
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
       ],
       "news_score": 1,
-      "price": 456.915,
-      "prior20_high": 501.75,
-      "ret5_pct": 8.3661,
-      "rsi14": 43.4512,
-      "sma20": 459.4695,
-      "sma50": 498.6997,
-      "zscore20": -0.114
+      "price": 446.84,
+      "prior20_high": 500.2,
+      "ret5_pct": 1.6793,
+      "rsi14": 45.7455,
+      "sma20": 457.49525,
+      "sma50": 496.9628,
+      "zscore20": -0.5128
     },
     "NVDA": {
       "news_headlines": [
-        "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
-        "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
-        "US Congress Passes New Export Restrictions on Advanced Semiconductors",
-        "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
-        "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects"
+        "NVIDIA Reports $70 Billion in 2026 AI Investments",
+        "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
+        "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
+        "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+        "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook"
       ],
-      "news_score": -3,
-      "price": 135.145,
+      "news_score": -2,
+      "price": 133.875,
       "prior20_high": 159.975,
-      "ret5_pct": 9.8204,
-      "rsi14": 38.2433,
-      "sma20": 138.6615,
-      "sma50": 170.5554,
-      "zscore20": -0.3013
+      "ret5_pct": -2.8378,
+      "rsi14": 38.4995,
+      "sma20": 137.59025,
+      "sma50": 168.6665,
+      "zscore20": -0.3365
     }
   },
   "schema_version": 2,
@@ -961,6 +955,17 @@
       "reason": "price<SMA20",
       "symbol": "MSFT",
       "timestamp": "2026-12-22T11:00:32.910677-05:00"
+    },
+    {
+      "action": "SELL",
+      "bot": "BOT_B",
+      "fill_price": 344.8275,
+      "notional": 2181.95,
+      "qty": 6.3276453692,
+      "realized_pl": 88.28,
+      "reason": "mean reversion to SMA20",
+      "symbol": "AAPL",
+      "timestamp": "2026-12-23T09:31:00.570959-05:00"
     }
   ]
 }
