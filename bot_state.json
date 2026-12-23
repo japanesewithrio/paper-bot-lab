@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7960.4,
+    "last_equity": 8000.33,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 340.885,
-    "AMD": 473.135,
-    "MSFT": 457.395,
-    "NVDA": 136.59
+    "AAPL": 341.785,
+    "AMD": 476.33,
+    "MSFT": 458.18,
+    "NVDA": 138.22
   },
-  "last_run": "2026-12-23T12:30:31.777105-05:00",
+  "last_run": "2026-12-23T13:00:31.658956-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +115,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 340.885,
+      "price": 341.785,
       "prior20_high": 359.49,
-      "ret5_pct": 3.7133,
-      "rsi14": 45.09,
-      "sma20": 343.79225,
-      "sma50": 345.635,
-      "zscore20": -0.31
+      "ret5_pct": 3.9872,
+      "rsi14": 45.1317,
+      "sma20": 343.79425,
+      "sma50": 345.6358,
+      "zscore20": -0.2143
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 473.135,
+      "price": 476.33,
       "prior20_high": 515.63,
-      "ret5_pct": -6.7071,
-      "rsi14": 47.1868,
-      "sma20": 449.31025,
-      "sma50": 486.8804,
-      "zscore20": 0.6926
+      "ret5_pct": -6.0771,
+      "rsi14": 47.5481,
+      "sma20": 449.41475,
+      "sma50": 486.9222,
+      "zscore20": 0.7807
     },
     "MSFT": {
       "news_headlines": [
@@ -147,13 +147,13 @@
         "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
       ],
       "news_score": 1,
-      "price": 457.395,
+      "price": 458.18,
       "prior20_high": 500.2,
-      "ret5_pct": 4.0811,
-      "rsi14": 46.4852,
-      "sma20": 457.60675,
-      "sma50": 497.0074,
-      "zscore20": -0.0102
+      "ret5_pct": 4.2598,
+      "rsi14": 46.6917,
+      "sma20": 457.63725,
+      "sma50": 497.0196,
+      "zscore20": 0.0261
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition"
       ],
       "news_score": -1,
-      "price": 136.59,
+      "price": 138.22,
       "prior20_high": 159.975,
-      "ret5_pct": -0.8673,
-      "rsi14": 40.3353,
-      "sma20": 137.711,
-      "sma50": 168.7148,
-      "zscore20": -0.1017
+      "ret5_pct": 0.3157,
+      "rsi14": 41.4631,
+      "sma20": 137.78025,
+      "sma50": 168.7425,
+      "zscore20": 0.0399
     }
   },
   "schema_version": 2,
