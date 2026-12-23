@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8034.06,
+    "last_equity": 8047.66,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 342.37,
-    "AMD": 478.575,
-    "MSFT": 459.085,
-    "NVDA": 139.78
+    "AAPL": 344.055,
+    "AMD": 479.13,
+    "MSFT": 459.15,
+    "NVDA": 139.65
   },
-  "last_run": "2026-12-23T15:00:31.669323-05:00",
+  "last_run": "2026-12-23T15:30:31.483576-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +115,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 342.37,
+      "price": 344.055,
       "prior20_high": 359.49,
-      "ret5_pct": 4.1651,
-      "rsi14": 45.8092,
-      "sma20": 343.82725,
-      "sma50": 345.649,
-      "zscore20": -0.1555
+      "ret5_pct": 4.6778,
+      "rsi14": 45.7127,
+      "sma20": 343.8225,
+      "sma50": 345.6471,
+      "zscore20": 0.0248
     },
     "AMD": {
       "news_headlines": [
@@ -130,30 +130,30 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 478.575,
+      "price": 479.13,
       "prior20_high": 515.63,
-      "ret5_pct": -5.6344,
-      "rsi14": 48.1482,
-      "sma20": 449.58125,
-      "sma50": 486.9888,
-      "zscore20": 0.8376
+      "ret5_pct": -5.525,
+      "rsi14": 48.3735,
+      "sma20": 449.64475,
+      "sma50": 487.0142,
+      "zscore20": 0.8504
     },
     "MSFT": {
       "news_headlines": [
+        "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
         "Microsoft Resolves Xbox Service Outage",
         "Microsoft Reports Ongoing Xbox Live Outage",
         "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
-        "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
-        "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models"
+        "Microsoft Announces Upcoming Security Exposure Management and Perception Tools"
       ],
-      "news_score": 1,
-      "price": 459.085,
+      "news_score": 0,
+      "price": 459.15,
       "prior20_high": 500.2,
-      "ret5_pct": 4.4657,
-      "rsi14": 47.0264,
-      "sma20": 457.68475,
-      "sma50": 497.0386,
-      "zscore20": 0.0674
+      "ret5_pct": 4.4805,
+      "rsi14": 47.0186,
+      "sma20": 457.68375,
+      "sma50": 497.0382,
+      "zscore20": 0.0706
     },
     "NVDA": {
       "news_headlines": [
@@ -164,13 +164,13 @@
         "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition"
       ],
       "news_score": -1,
-      "price": 139.78,
+      "price": 139.65,
       "prior20_high": 159.975,
-      "ret5_pct": 1.4479,
-      "rsi14": 42.7523,
-      "sma20": 137.86275,
-      "sma50": 168.7755,
-      "zscore20": 0.1739
+      "ret5_pct": 1.3536,
+      "rsi14": 42.7943,
+      "sma20": 137.8655,
+      "sma50": 168.7766,
+      "zscore20": 0.1619
     }
   },
   "schema_version": 2,
