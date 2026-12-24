@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8139.3,
+    "last_equity": 8139.75,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.255,
-    "AMD": 490.225,
-    "MSFT": 462.37,
-    "NVDA": 142.69
+    "AAPL": 344.605,
+    "AMD": 489.065,
+    "MSFT": 463.2,
+    "NVDA": 142.54
   },
-  "last_run": "2026-12-24T10:00:32.266256-05:00",
+  "last_run": "2026-12-24T10:30:32.446683-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +115,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 344.255,
+      "price": 344.605,
       "prior20_high": 359.49,
-      "ret5_pct": 1.8566,
-      "rsi14": 48.3168,
-      "sma20": 343.24,
-      "sma50": 345.6655,
-      "zscore20": 0.1131
+      "ret5_pct": 1.9602,
+      "rsi14": 49.0026,
+      "sma20": 343.27625,
+      "sma50": 345.68,
+      "zscore20": 0.1479
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 490.225,
+      "price": 489.065,
       "prior20_high": 515.63,
-      "ret5_pct": -4.4181,
-      "rsi14": 57.7246,
-      "sma20": 454.23875,
-      "sma50": 485.5478,
-      "zscore20": 1.0417
+      "ret5_pct": -4.6443,
+      "rsi14": 57.4018,
+      "sma20": 454.13925,
+      "sma50": 485.508,
+      "zscore20": 1.014
     },
     "MSFT": {
       "news_headlines": [
@@ -146,13 +146,13 @@
         "Alphabet and Microsoft Targeted by Italian Competition Authority Probe"
       ],
       "news_score": -1,
-      "price": 462.37,
+      "price": 463.2,
       "prior20_high": 500.2,
-      "ret5_pct": 2.2117,
-      "rsi14": 55.115,
-      "sma20": 456.38275,
-      "sma50": 495.6368,
-      "zscore20": 0.3075
+      "ret5_pct": 2.3952,
+      "rsi14": 55.548,
+      "sma20": 456.443,
+      "sma50": 495.6609,
+      "zscore20": 0.3466
     },
     "NVDA": {
       "news_headlines": [
@@ -163,13 +163,13 @@
         "NVIDIA CEO Announces New Supply Chain Control Measures"
       ],
       "news_score": -1,
-      "price": 142.69,
+      "price": 142.54,
       "prior20_high": 159.975,
-      "ret5_pct": 0.9551,
-      "rsi14": 53.1179,
-      "sma20": 137.59125,
-      "sma50": 167.2235,
-      "zscore20": 0.4727
+      "ret5_pct": 0.849,
+      "rsi14": 52.9617,
+      "sma20": 137.58025,
+      "sma50": 167.2191,
+      "zscore20": 0.4601
     }
   },
   "schema_version": 2,
