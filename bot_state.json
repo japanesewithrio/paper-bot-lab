@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8047.66,
+    "last_equity": 8089.04,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-23",
+      "risk_date": "2026-12-24",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -34,7 +34,7 @@
     },
     "BOT_B": {
       "cash": 8462.93185708,
-      "day_start_equity": 8443.83818718,
+      "day_start_equity": 8462.93185708,
       "entry_paused_date": null,
       "last_equity": 8462.93185708,
       "last_exit_date": {
@@ -47,7 +47,7 @@
       "realized_pl": -1537.068143,
       "resume_on": "2026-12-18",
       "risk_base": 8374.64763137,
-      "risk_date": "2026-12-23",
+      "risk_date": "2026-12-24",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -57,7 +57,7 @@
     },
     "BOT_C": {
       "cash": 9080.35496177,
-      "day_start_equity": 9095.15198651,
+      "day_start_equity": 9080.35496177,
       "entry_paused_date": null,
       "last_equity": 9080.35496177,
       "last_exit_date": {
@@ -69,7 +69,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -919.6450178,
-      "risk_date": "2026-12-23",
+      "risk_date": "2026-12-24",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -88,7 +88,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-23",
+      "risk_date": "2026-12-24",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.055,
-    "AMD": 479.13,
-    "MSFT": 459.15,
-    "NVDA": 139.65
+    "AAPL": 346.515,
+    "AMD": 474.685,
+    "MSFT": 465.605,
+    "NVDA": 140.585
   },
-  "last_run": "2026-12-23T15:30:31.483576-05:00",
+  "last_run": "2026-12-24T09:31:00.945432-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +115,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 344.055,
+      "price": 346.515,
       "prior20_high": 359.49,
-      "ret5_pct": 4.6778,
-      "rsi14": 45.7127,
-      "sma20": 343.8225,
-      "sma50": 345.6471,
-      "zscore20": 0.0248
+      "ret5_pct": 2.5253,
+      "rsi14": 47.7205,
+      "sma20": 343.20925,
+      "sma50": 345.6532,
+      "zscore20": 0.3683
     },
     "AMD": {
       "news_headlines": [
@@ -130,47 +130,46 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 479.13,
+      "price": 474.685,
       "prior20_high": 515.63,
-      "ret5_pct": -5.525,
-      "rsi14": 48.3735,
-      "sma20": 449.64475,
-      "sma50": 487.0142,
-      "zscore20": 0.8504
+      "ret5_pct": -7.4481,
+      "rsi14": 56.1036,
+      "sma20": 453.818,
+      "sma50": 485.3795,
+      "zscore20": 0.6112
     },
     "MSFT": {
       "news_headlines": [
         "UK CMA Continues Investigation into Microsoft's Business Software Ecosystem",
         "Microsoft Resolves Xbox Service Outage",
         "Microsoft Reports Ongoing Xbox Live Outage",
-        "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
-        "Microsoft Announces Upcoming Security Exposure Management and Perception Tools"
+        "Alphabet and Microsoft Targeted by Italian Competition Authority Probe"
       ],
-      "news_score": 0,
-      "price": 459.15,
+      "news_score": -1,
+      "price": 465.605,
       "prior20_high": 500.2,
-      "ret5_pct": 4.4805,
-      "rsi14": 47.0186,
-      "sma20": 457.68375,
-      "sma50": 497.0382,
-      "zscore20": 0.0706
+      "ret5_pct": 2.9268,
+      "rsi14": 55.936,
+      "sma20": 456.498,
+      "sma50": 495.6829,
+      "zscore20": 0.4666
     },
     "NVDA": {
       "news_headlines": [
+        "Tigress Financial Partners Adjusts NVIDIA Price Target",
+        "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
+        "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
         "NVIDIA CEO Announces New Supply Chain Control Measures",
-        "NVIDIA Reports $70 Billion in 2026 AI Investments",
-        "SpaceX to Acquire $250 Billion in NVIDIA Chips in 2027",
-        "NVIDIA-Linked Chip Smuggling Scandal Highlights Export Control Challenges",
-        "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition"
+        "NVIDIA Reports $70 Billion in 2026 AI Investments"
       ],
       "news_score": -1,
-      "price": 139.65,
+      "price": 140.585,
       "prior20_high": 159.975,
-      "ret5_pct": 1.3536,
-      "rsi14": 42.7943,
-      "sma20": 137.8655,
-      "sma50": 168.7766,
-      "zscore20": 0.1619
+      "ret5_pct": -0.5342,
+      "rsi14": 51.5482,
+      "sma20": 137.48425,
+      "sma50": 167.1807,
+      "zscore20": 0.2886
     }
   },
   "schema_version": 2,
