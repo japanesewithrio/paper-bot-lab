@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8137.46,
+    "last_equity": 8124.08,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.59,
-    "AMD": 486.895,
-    "MSFT": 464.575,
-    "NVDA": 142.515
+    "AAPL": 345.015,
+    "AMD": 485.75,
+    "MSFT": 462.645,
+    "NVDA": 142.23
   },
-  "last_run": "2026-12-24T12:00:31.607860-05:00",
+  "last_run": "2026-12-24T12:30:32.555038-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +115,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 344.59,
+      "price": 345.015,
       "prior20_high": 359.49,
-      "ret5_pct": 1.9557,
-      "rsi14": 49.0026,
-      "sma20": 343.27625,
-      "sma50": 345.68,
-      "zscore20": 0.1463
+      "ret5_pct": 2.0815,
+      "rsi14": 49.281,
+      "sma20": 343.29125,
+      "sma50": 345.686,
+      "zscore20": 0.1919
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 486.895,
+      "price": 485.75,
       "prior20_high": 515.63,
-      "ret5_pct": -5.0674,
-      "rsi14": 57.0158,
-      "sma20": 454.02875,
-      "sma50": 485.4638,
-      "zscore20": 0.9573
+      "ret5_pct": -5.2907,
+      "rsi14": 56.882,
+      "sma20": 453.99825,
+      "sma50": 485.4516,
+      "zscore20": 0.9256
     },
     "MSFT": {
       "news_headlines": [
@@ -146,13 +146,13 @@
         "Alphabet and Microsoft Targeted by Italian Competition Authority Probe"
       ],
       "news_score": -1,
-      "price": 464.575,
+      "price": 462.645,
       "prior20_high": 500.2,
-      "ret5_pct": 2.6991,
-      "rsi14": 55.6261,
-      "sma20": 456.454,
-      "sma50": 495.6653,
-      "zscore20": 0.4165
+      "ret5_pct": 2.2725,
+      "rsi14": 55.4838,
+      "sma20": 456.434,
+      "sma50": 495.6573,
+      "zscore20": 0.3187
     },
     "NVDA": {
       "news_headlines": [
@@ -163,13 +163,13 @@
         "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order"
       ],
       "news_score": -1,
-      "price": 142.515,
+      "price": 142.23,
       "prior20_high": 159.975,
-      "ret5_pct": 0.8313,
-      "rsi14": 52.8903,
-      "sma20": 137.57525,
-      "sma50": 167.2171,
-      "zscore20": 0.4583
+      "ret5_pct": 0.6297,
+      "rsi14": 52.8259,
+      "sma20": 137.57075,
+      "sma50": 167.2153,
+      "zscore20": 0.4324
     }
   },
   "schema_version": 2,
