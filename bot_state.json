@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8144.29,
+    "last_equity": 8156.71,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.65,
-    "AMD": 489.66,
-    "MSFT": 462.99,
-    "NVDA": 142.815
+    "AAPL": 345.07,
+    "AMD": 489.325,
+    "MSFT": 464.075,
+    "NVDA": 143.335
   },
-  "last_run": "2026-12-24T11:00:31.814530-05:00",
+  "last_run": "2026-12-24T11:30:32.591465-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,13 +115,13 @@
         "Apple Releases macOS Security Updates"
       ],
       "news_score": 0,
-      "price": 344.65,
+      "price": 345.07,
       "prior20_high": 359.49,
-      "ret5_pct": 1.9735,
-      "rsi14": 49.0119,
-      "sma20": 343.27675,
-      "sma50": 345.6802,
-      "zscore20": 0.1529
+      "ret5_pct": 2.0978,
+      "rsi14": 49.2441,
+      "sma20": 343.28925,
+      "sma50": 345.6852,
+      "zscore20": 0.1982
     },
     "AMD": {
       "news_headlines": [
@@ -130,13 +130,13 @@
         "US Congress Passes New Export Restrictions on Advanced Microchips"
       ],
       "news_score": 0,
-      "price": 489.66,
+      "price": 489.325,
       "prior20_high": 515.63,
-      "ret5_pct": -4.5283,
-      "rsi14": 57.3855,
-      "sma20": 454.13425,
-      "sma50": 485.506,
-      "zscore20": 1.0316
+      "ret5_pct": -4.5936,
+      "rsi14": 57.2007,
+      "sma20": 454.078,
+      "sma50": 485.4835,
+      "zscore20": 1.0252
     },
     "MSFT": {
       "news_headlines": [
@@ -146,30 +146,30 @@
         "Alphabet and Microsoft Targeted by Italian Competition Authority Probe"
       ],
       "news_score": -1,
-      "price": 462.99,
+      "price": 464.075,
       "prior20_high": 500.2,
-      "ret5_pct": 2.3488,
-      "rsi14": 55.4446,
-      "sma20": 456.4285,
-      "sma50": 495.6551,
-      "zscore20": 0.3367
+      "ret5_pct": 2.5886,
+      "rsi14": 55.4963,
+      "sma20": 456.43575,
+      "sma50": 495.658,
+      "zscore20": 0.3919
     },
     "NVDA": {
       "news_headlines": [
+        "NVIDIA Joins Frontier Model Forum",
         "Reports Detail Continued Chinese Contracts for Restricted NVIDIA Chips",
         "Tigress Financial Partners Adjusts NVIDIA Price Target",
         "NVIDIA Chips Involved in Singapore Criminal Proceeds Case",
-        "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order",
-        "NVIDIA CEO Announces New Supply Chain Control Measures"
+        "Freedom Holding Corp. Announces $400 Million NVIDIA Equipment Order"
       ],
       "news_score": -1,
-      "price": 142.815,
+      "price": 143.335,
       "prior20_high": 159.975,
-      "ret5_pct": 1.0436,
-      "rsi14": 53.0683,
-      "sma20": 137.58775,
-      "sma50": 167.2221,
-      "zscore20": 0.4847
+      "ret5_pct": 1.4115,
+      "rsi14": 53.3889,
+      "sma20": 137.6105,
+      "sma50": 167.2312,
+      "zscore20": 0.5303
     }
   },
   "schema_version": 2,
