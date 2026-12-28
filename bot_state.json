@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8070.13,
+    "last_equity": 8082.74,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,49 +99,49 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 344.895,
-    "AMD": 473.9,
-    "MSFT": 465.06,
-    "NVDA": 140.465
+    "AAPL": 344.675,
+    "AMD": 476.74,
+    "MSFT": 464.6,
+    "NVDA": 140.98
   },
-  "last_run": "2026-12-28T14:00:31.873494-05:00",
+  "last_run": "2026-12-28T14:30:31.294475-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 344.895,
+      "price": 344.675,
       "prior20_high": 359.385,
-      "ret5_pct": 0.8701,
-      "rsi14": 45.3163,
-      "sma20": 342.62675,
-      "sma50": 345.7534,
-      "zscore20": 0.2734
+      "ret5_pct": 0.8057,
+      "rsi14": 45.6228,
+      "sma20": 342.64475,
+      "sma50": 345.7606,
+      "zscore20": 0.2446
     },
     "AMD": {
       "news_headlines": [
         "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions"
       ],
       "news_score": -1,
-      "price": 473.9,
+      "price": 476.74,
       "prior20_high": 515.63,
-      "ret5_pct": -6.1417,
-      "rsi14": 59.3439,
-      "sma20": 456.3235,
-      "sma50": 483.6145,
-      "zscore20": 0.5221
+      "ret5_pct": -5.5792,
+      "rsi14": 59.8328,
+      "sma20": 456.42525,
+      "sma50": 483.6552,
+      "zscore20": 0.6023
     },
     "MSFT": {
       "news_headlines": [
         "Microsoft Unveils 2027 Foundational Outlook for Enterprise AI"
       ],
       "news_score": 0,
-      "price": 465.06,
+      "price": 464.6,
       "prior20_high": 495.82,
-      "ret5_pct": 1.3247,
-      "rsi14": 52.5349,
-      "sma20": 455.19225,
-      "sma50": 494.2266,
-      "zscore20": 0.5526
+      "ret5_pct": 1.2245,
+      "rsi14": 52.5697,
+      "sma20": 455.19625,
+      "sma50": 494.2282,
+      "zscore20": 0.5265
     },
     "NVDA": {
       "news_headlines": [
@@ -149,13 +149,13 @@
         "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing"
       ],
       "news_score": 0,
-      "price": 140.465,
+      "price": 140.98,
       "prior20_high": 159.975,
-      "ret5_pct": -0.6964,
-      "rsi14": 58.261,
-      "sma20": 137.03825,
-      "sma50": 165.6677,
-      "zscore20": 0.3305
+      "ret5_pct": -0.3323,
+      "rsi14": 58.7761,
+      "sma20": 137.064,
+      "sma50": 165.678,
+      "zscore20": 0.3773
     }
   },
   "schema_version": 2,
