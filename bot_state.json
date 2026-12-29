@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8032.02,
+    "last_equity": 8064.34,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,51 +99,51 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 343.21,
-    "AMD": 475.31,
-    "MSFT": 460.5,
-    "NVDA": 139.56
+    "AAPL": 343.15,
+    "AMD": 476.4,
+    "MSFT": 466.045,
+    "NVDA": 139.785
   },
-  "last_run": "2026-12-29T14:30:31.716824-05:00",
+  "last_run": "2026-12-29T15:00:31.202461-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
         "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy"
       ],
       "news_score": 0,
-      "price": 343.21,
+      "price": 343.15,
       "prior20_high": 354.63,
-      "ret5_pct": 0.4654,
-      "rsi14": 39.1534,
-      "sma20": 342.13025,
-      "sma50": 345.7384,
-      "zscore20": 0.1354
+      "ret5_pct": 0.4479,
+      "rsi14": 39.0443,
+      "sma20": 342.12325,
+      "sma50": 345.7356,
+      "zscore20": 0.1288
     },
     "AMD": {
       "news_headlines": [
         "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions"
       ],
       "news_score": -1,
-      "price": 475.31,
+      "price": 476.4,
       "prior20_high": 515.63,
-      "ret5_pct": -0.0421,
-      "rsi14": 61.6038,
-      "sma20": 459.18225,
-      "sma50": 482.7358,
-      "zscore20": 0.481
+      "ret5_pct": 0.1872,
+      "rsi14": 61.8622,
+      "sma20": 459.23325,
+      "sma50": 482.7562,
+      "zscore20": 0.5116
     },
     "MSFT": {
       "news_headlines": [
         "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus"
       ],
       "news_score": 0,
-      "price": 460.5,
+      "price": 466.045,
       "prior20_high": 484.72,
-      "ret5_pct": 0.3738,
-      "rsi14": 42.3857,
-      "sma20": 453.85975,
-      "sma50": 492.8366,
-      "zscore20": 0.4044
+      "ret5_pct": 1.5824,
+      "rsi14": 42.5528,
+      "sma20": 453.88075,
+      "sma50": 492.845,
+      "zscore20": 0.7404
     },
     "NVDA": {
       "news_headlines": [
@@ -152,13 +152,13 @@
         "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing"
       ],
       "news_score": 0,
-      "price": 139.56,
+      "price": 139.785,
       "prior20_high": 159.975,
-      "ret5_pct": 3.4467,
-      "rsi14": 58.3241,
-      "sma20": 136.46475,
-      "sma50": 164.2036,
-      "zscore20": 0.3154
+      "ret5_pct": 3.6135,
+      "rsi14": 58.4985,
+      "sma20": 136.4735,
+      "sma50": 164.2071,
+      "zscore20": 0.3374
     }
   },
   "schema_version": 2,
