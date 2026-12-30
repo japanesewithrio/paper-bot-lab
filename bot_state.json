@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 8047.16,
+    "last_equity": 7994.82,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -24,7 +24,7 @@
       "peak_equity": 10000.0,
       "positions": {},
       "realized_pl": -325.7743655,
-      "risk_date": "2026-12-29",
+      "risk_date": "2026-12-30",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -47,7 +47,7 @@
       "realized_pl": -1537.068143,
       "resume_on": "2026-12-18",
       "risk_base": 8374.64763137,
-      "risk_date": "2026-12-29",
+      "risk_date": "2026-12-30",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -69,7 +69,7 @@
       "peak_equity": 10007.62053054,
       "positions": {},
       "realized_pl": -919.6450178,
-      "risk_date": "2026-12-29",
+      "risk_date": "2026-12-30",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -88,7 +88,7 @@
       "peak_equity": 10051.60874843,
       "positions": {},
       "realized_pl": -169.84659718,
-      "risk_date": "2026-12-29",
+      "risk_date": "2026-12-30",
       "starting_cash": 10000.0,
       "status": "ACTIVE",
       "stop_reason": null,
@@ -99,67 +99,70 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 343.09,
-    "AMD": 477.55,
-    "MSFT": 461.335,
-    "NVDA": 139.885
+    "AAPL": 333.235,
+    "AMD": 482.805,
+    "MSFT": 460.64,
+    "NVDA": 140.245
   },
-  "last_run": "2026-12-29T15:30:31.032020-05:00",
+  "last_run": "2026-12-30T09:31:01.473730-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
+        "Yorkville Ives Reiterates Outperform Rating on Apple",
         "Apple Announces New Year's Promotion in Japan Featuring Limited-Edition AirTags",
         "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy"
       ],
-      "news_score": 0,
-      "price": 343.09,
+      "news_score": 1,
+      "price": 333.235,
       "prior20_high": 354.63,
-      "ret5_pct": 0.4303,
-      "rsi14": 39.0754,
-      "sma20": 342.12525,
-      "sma50": 345.7364,
-      "zscore20": 0.121
+      "ret5_pct": -2.6397,
+      "rsi14": 39.1886,
+      "sma20": 341.659,
+      "sma50": 345.7135,
+      "zscore20": -1.0938
     },
     "AMD": {
       "news_headlines": [
         "AMD Shares Decline Following President Trump's Decision on Chip Export Restrictions"
       ],
       "news_score": -1,
-      "price": 477.55,
+      "price": 482.805,
       "prior20_high": 515.63,
-      "ret5_pct": 0.429,
-      "rsi14": 62.1253,
-      "sma20": 459.28475,
-      "sma50": 482.7768,
-      "zscore20": 0.5438
+      "ret5_pct": -0.9529,
+      "rsi14": 60.1452,
+      "sma20": 460.31175,
+      "sma50": 481.7058,
+      "zscore20": 0.6611
     },
     "MSFT": {
       "news_headlines": [
+        "Microsoft Included in Barron's 'Forgotten Forty' List for 2027",
         "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus"
       ],
-      "news_score": 0,
-      "price": 461.335,
-      "prior20_high": 484.72,
-      "ret5_pct": 0.5558,
-      "rsi14": 42.689,
-      "sma20": 453.89775,
-      "sma50": 492.8518,
-      "zscore20": 0.4525
+      "news_score": 1,
+      "price": 460.64,
+      "prior20_high": 478.2,
+      "ret5_pct": 0.1185,
+      "rsi14": 51.6901,
+      "sma20": 453.19125,
+      "sma50": 491.402,
+      "zscore20": 0.4716
     },
     "NVDA": {
       "news_headlines": [
+        "Itau BBA Adjusts Price Target on NVIDIA Corporation",
         "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment",
         "US Policy Developments Regarding AI Chip Export Controls",
         "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing"
       ],
       "news_score": 0,
-      "price": 139.885,
-      "prior20_high": 159.975,
-      "ret5_pct": 3.6876,
-      "rsi14": 58.6839,
-      "sma20": 136.48275,
-      "sma50": 164.2108,
-      "zscore20": 0.3465
+      "price": 140.245,
+      "prior20_high": 153.415,
+      "ret5_pct": -0.3517,
+      "rsi14": 56.7668,
+      "sma20": 135.6745,
+      "sma50": 162.6808,
+      "zscore20": 0.5241
     }
   },
   "schema_version": 2,

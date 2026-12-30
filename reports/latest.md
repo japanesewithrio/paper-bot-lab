@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-12-29T15:30:31.032020-05:00
+Updated: 2026-12-30T09:31:01.473730-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -13,12 +13,12 @@ Updated: 2026-12-29T15:30:31.032020-05:00
 | 3 | BOT_C | ACTIVE | News + Momentum | $9,080.35 | -9.20% | $9,080.35 | $10,007.62 | $-919.65 | $0.00 | — |
 | 4 | BOT_B | ACTIVE | Dip / Mean Reversion | $8,462.93 | -15.37% | $8,462.93 | $8,462.93 | $-1,537.07 | $0.00 | — |
 
-**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $8,047.16 (-19.53%)
+**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,994.82 (-20.05%)
 
-- BOT_D: -1.70% vs benchmark -19.53% → ahead by 17.83 points
-- BOT_A: -3.26% vs benchmark -19.53% → ahead by 16.27 points
-- BOT_C: -9.20% vs benchmark -19.53% → ahead by 10.33 points
-- BOT_B: -15.37% vs benchmark -19.53% → ahead by 4.16 points
+- BOT_D: -1.70% vs benchmark -20.05% → ahead by 18.35 points
+- BOT_A: -3.26% vs benchmark -20.05% → ahead by 16.79 points
+- BOT_C: -9.20% vs benchmark -20.05% → ahead by 10.86 points
+- BOT_B: -15.37% vs benchmark -20.05% → ahead by 4.68 points
 
 ## Portfolio risk rules
 
@@ -32,10 +32,10 @@ Updated: 2026-12-29T15:30:31.032020-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $343.09 | $342.13 | $345.74 | 39.1 | 0.43% | $354.63 | 0.12 | +0 |
-| NVDA | $139.88 | $136.48 | $164.21 | 58.7 | 3.69% | $159.97 | 0.35 | +0 |
-| AMD | $477.55 | $459.28 | $482.78 | 62.1 | 0.43% | $515.63 | 0.54 | -1 |
-| MSFT | $461.33 | $453.90 | $492.85 | 42.7 | 0.56% | $484.72 | 0.45 | +0 |
+| AAPL | $333.24 | $341.66 | $345.71 | 39.2 | -2.64% | $354.63 | -1.09 | +1 |
+| NVDA | $140.25 | $135.67 | $162.68 | 56.8 | -0.35% | $153.41 | 0.52 | +0 |
+| AMD | $482.81 | $460.31 | $481.71 | 60.1 | -0.95% | $515.63 | 0.66 | -1 |
+| MSFT | $460.64 | $453.19 | $491.40 | 51.7 | 0.12% | $478.20 | 0.47 | +1 |
 
 ## Actions this run
 
