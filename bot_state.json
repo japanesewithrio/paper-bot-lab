@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7854.94,
+    "last_equity": 7854.97,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -59,7 +59,7 @@
       "cash": 6810.26622133,
       "day_start_equity": 9048.31268825,
       "entry_paused_date": null,
-      "last_equity": 9033.99313301,
+      "last_equity": 9030.30956769,
       "last_exit_date": {
         "AAPL": "2026-11-30",
         "AMD": "2026-12-04",
@@ -107,12 +107,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 336.0,
-    "AMD": 461.85,
-    "MSFT": 455.785,
-    "NVDA": 134.89
+    "AAPL": 336.355,
+    "AMD": 462.18,
+    "MSFT": 455.03,
+    "NVDA": 134.86
   },
-  "last_run": "2026-12-31T11:30:32.185643-05:00",
+  "last_run": "2026-12-31T12:00:32.548510-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -123,24 +123,24 @@
         "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy"
       ],
       "news_score": 1,
-      "price": 336.0,
+      "price": 336.355,
       "prior20_high": 354.63,
-      "ret5_pct": -2.8424,
-      "rsi14": 44.0575,
-      "sma20": 340.81775,
-      "sma50": 345.6053,
-      "zscore20": -0.6442
+      "ret5_pct": -2.7398,
+      "rsi14": 44.4268,
+      "sma20": 340.83625,
+      "sma50": 345.6127,
+      "zscore20": -0.6001
     },
     "AMD": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 461.85,
+      "price": 462.18,
       "prior20_high": 515.63,
-      "ret5_pct": -4.0969,
-      "rsi14": 62.9764,
-      "sma20": 459.9215,
-      "sma50": 480.0155,
-      "zscore20": 0.0572
+      "ret5_pct": -4.0284,
+      "rsi14": 63.1138,
+      "sma20": 459.94425,
+      "sma50": 480.0246,
+      "zscore20": 0.0664
     },
     "MSFT": {
       "news_headlines": [
@@ -150,13 +150,13 @@
         "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus"
       ],
       "news_score": 0,
-      "price": 455.785,
+      "price": 455.03,
       "prior20_high": 477.78,
-      "ret5_pct": -2.3565,
-      "rsi14": 58.9883,
-      "sma20": 452.19925,
-      "sma50": 489.8979,
-      "zscore20": 0.2405
+      "ret5_pct": -2.5183,
+      "rsi14": 58.7117,
+      "sma20": 452.181,
+      "sma50": 489.8906,
+      "zscore20": 0.1911
     },
     "NVDA": {
       "news_headlines": [
@@ -165,13 +165,13 @@
         "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment"
       ],
       "news_score": 0,
-      "price": 134.89,
+      "price": 134.86,
       "prior20_high": 152.325,
-      "ret5_pct": -4.9066,
-      "rsi14": 58.8319,
-      "sma20": 134.63375,
-      "sma50": 160.9729,
-      "zscore20": 0.0328
+      "ret5_pct": -4.9277,
+      "rsi14": 58.9098,
+      "sma20": 134.63725,
+      "sma50": 160.9743,
+      "zscore20": 0.0285
     }
   },
   "schema_version": 2,
