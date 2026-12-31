@@ -1,6 +1,6 @@
 {
   "benchmark": {
-    "last_equity": 7887.94,
+    "last_equity": 7878.54,
     "start_cash": 10000.0,
     "start_date": "2026-10-07",
     "start_prices": {
@@ -99,12 +99,12 @@
   },
   "created_at": "2026-10-07T00:00:00Z",
   "last_prices": {
-    "AAPL": 337.43,
-    "AMD": 466.33,
-    "MSFT": 456.54,
-    "NVDA": 135.03
+    "AAPL": 337.12,
+    "AMD": 464.7,
+    "MSFT": 456.785,
+    "NVDA": 134.845
   },
-  "last_run": "2026-12-31T15:20:48.542078-05:00",
+  "last_run": "2026-12-31T15:30:31.476385-05:00",
   "last_signals": {
     "AAPL": {
       "news_headlines": [
@@ -115,24 +115,24 @@
         "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy"
       ],
       "news_score": 1,
-      "price": 337.43,
+      "price": 337.12,
       "prior20_high": 354.63,
-      "ret5_pct": -2.4289,
-      "rsi14": 45.3306,
-      "sma20": 340.88025,
-      "sma50": 345.6303,
-      "zscore20": -0.4635
+      "ret5_pct": -2.5186,
+      "rsi14": 45.2052,
+      "sma20": 340.87425,
+      "sma50": 345.6279,
+      "zscore20": -0.5042
     },
     "AMD": {
       "news_headlines": [],
       "news_score": 0,
-      "price": 466.33,
+      "price": 464.7,
       "prior20_high": 515.63,
-      "ret5_pct": -3.1667,
-      "rsi14": 64.3545,
-      "sma20": 460.14525,
-      "sma50": 480.105,
-      "zscore20": 0.1834
+      "ret5_pct": -3.5051,
+      "rsi14": 64.254,
+      "sma20": 460.12925,
+      "sma50": 480.0986,
+      "zscore20": 0.1356
     },
     "MSFT": {
       "news_headlines": [
@@ -141,13 +141,13 @@
         "Microsoft Included in Barron's 'Forgotten Forty' List for 2027"
       ],
       "news_score": 0,
-      "price": 456.54,
+      "price": 456.785,
       "prior20_high": 477.78,
-      "ret5_pct": -2.1948,
-      "rsi14": 59.9554,
-      "sma20": 452.26175,
-      "sma50": 489.9229,
-      "zscore20": 0.2866
+      "ret5_pct": -2.1423,
+      "rsi14": 60.3831,
+      "sma20": 452.28875,
+      "sma50": 489.9337,
+      "zscore20": 0.301
     },
     "NVDA": {
       "news_headlines": [
@@ -156,13 +156,13 @@
         "Digi Power X Secures $21.4 Million Customer Deposit for NVIDIA GPU Deployment"
       ],
       "news_score": 0,
-      "price": 135.03,
+      "price": 134.845,
       "prior20_high": 152.325,
-      "ret5_pct": -4.8079,
-      "rsi14": 59.0439,
-      "sma20": 134.64325,
-      "sma50": 160.9767,
-      "zscore20": 0.0496
+      "ret5_pct": -4.9383,
+      "rsi14": 59.0831,
+      "sma20": 134.645,
+      "sma50": 160.9774,
+      "zscore20": 0.0256
     }
   },
   "schema_version": 2,
