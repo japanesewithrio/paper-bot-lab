@@ -1,6 +1,6 @@
 # Paper Bot Lab — Latest Report
 
-Updated: 2026-12-31T13:00:32.011126-05:00
+Updated: 2026-12-31T13:30:32.546137-05:00
 
 > Simulation only. No Alpaca brokerage orders are submitted.
 
@@ -13,12 +13,12 @@ Updated: 2026-12-31T13:00:32.011126-05:00
 | 3 | BOT_C | ACTIVE | News + Momentum | $9,014.96 | -9.85% | $9,014.96 | $10,007.62 | $-985.04 | $0.00 | — |
 | 4 | BOT_B | ACTIVE | Dip / Mean Reversion | $8,462.93 | -15.37% | $8,462.93 | $8,462.93 | $-1,537.07 | $0.00 | — |
 
-**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,833.33 (-21.67%)
+**Buy & hold benchmark** (equal split of $10,000 over AAPL, NVDA, AMD, MSFT since 2026-10-07): $7,849.53 (-21.50%)
 
-- BOT_D: -1.70% vs benchmark -21.67% → ahead by 19.97 points
-- BOT_A: -3.26% vs benchmark -21.67% → ahead by 18.41 points
-- BOT_C: -9.85% vs benchmark -21.67% → ahead by 11.82 points
-- BOT_B: -15.37% vs benchmark -21.67% → ahead by 6.30 points
+- BOT_D: -1.70% vs benchmark -21.50% → ahead by 19.81 points
+- BOT_A: -3.26% vs benchmark -21.50% → ahead by 18.25 points
+- BOT_C: -9.85% vs benchmark -21.50% → ahead by 11.65 points
+- BOT_B: -15.37% vs benchmark -21.50% → ahead by 6.13 points
 
 ## Portfolio risk rules
 
@@ -32,14 +32,14 @@ Updated: 2026-12-31T13:00:32.011126-05:00
 
 | Symbol | Price | SMA20 | SMA50 | RSI14 | 5D % | Prior 20D High | Z20 | News |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AAPL | $335.70 | $340.80 | $345.60 | 43.7 | -2.93% | $354.63 | -0.68 | +1 |
-| NVDA | $134.55 | $134.62 | $160.97 | 58.6 | -5.15% | $152.32 | -0.01 | +0 |
-| AMD | $462.25 | $460.00 | $480.05 | 63.4 | -4.01% | $515.63 | 0.07 | +0 |
-| MSFT | $452.11 | $452.13 | $489.87 | 58.0 | -3.14% | $477.78 | -0.00 | +0 |
+| AAPL | $336.31 | $340.83 | $345.61 | 44.3 | -2.75% | $354.63 | -0.60 | +1 |
+| NVDA | $134.28 | $134.61 | $160.96 | 58.2 | -5.33% | $152.32 | -0.04 | +0 |
+| AMD | $462.79 | $459.92 | $480.02 | 63.0 | -3.90% | $515.63 | 0.09 | +0 |
+| MSFT | $454.73 | $452.15 | $489.88 | 58.3 | -2.58% | $477.78 | 0.17 | +0 |
 
 ## Actions this run
 
-- BOT_C SELL MSFT @ 451.88 — price<SMA20
+- No virtual trades this run.
 
 ## Notes
 
